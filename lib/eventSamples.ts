@@ -7,6 +7,7 @@ import travelGuideMassage from '@/data/travel-guide-massage-20261108.json'
 import travelGuideNightMarket from '@/data/travel-guide-night-market-20261108.json'
 import symphonySeason3Touchpoints from '@/data/symphony-season3-touchpoints-20261109.json'
 import eventsIsland from '@/data/events-island-20261116.json'
+import newsEvents20261128 from '@/data/news-events-20261128.json'
 
 export type EventSampleStory = {
   id: string
@@ -25,6 +26,7 @@ export type EventSampleStory = {
 export const PUBLISHED_EVENTS: EventSampleStory[] = [
   ...(symphonySeason3Touchpoints as EventSampleStory[]),
   ...(eventsIsland as EventSampleStory[]),
+  ...(newsEvents20261128 as EventSampleStory[]),
   ...(sunWorldEditorial as EventSampleStory[]),
   ...(travelGuidePhuQuocStay as EventSampleStory[]),
   ...(travelGuideSunsetTownWorth as EventSampleStory[]),
