@@ -24,7 +24,7 @@ import businessesRegistry from '@/data/businesses-registry.json'
 import khemBusinesses from '@/data/khem-beach-businesses.json'
 import { categoryLabel, nearbyBadgeText, formatLocalizedAddress, HIDDEN_BUSINESS_SLUGS, isHiddenBusiness } from '@/lib/directory'
 import { JsonLd } from '@/components/JsonLd'
-import { businessTitle, withKeywordSuffix, sunsetKeyword, ZONE_KEYWORD } from '@/lib/seo/meta'
+import { businessTitle } from '@/lib/seo/meta'
 import { businessJsonLd } from '@/lib/seo/businessJsonld'
 import { getHotelPriceRangeForBusiness, HotelPriceBadge } from '@/lib/hotels' 
 import { stockGalleryFor } from '@/lib/stockImages'
@@ -203,16 +203,23 @@ export async function generateBusinessMetadata(
   const canonicalUrl = localeUrl(locale, barePath)
   const alternates = buildAlternates(barePath)
   const businessName = displayBusinessName(b, locale)
+  const isKhem = b.zone === 'khem-beach' || (b.id && String(b.id).startsWith('khem-'))
+  const pageTitle = businessTitle(
+    businessName,
+    categoryLabel(b.category, locale),
+    locale,
+    Boolean(isKhem)
+  )
 
   return {
-    title: `${businessName} | My Phu Quoc`,
+    title: pageTitle,
     description,
     alternates: {
       canonical: canonicalUrl,
       languages: alternates.languages,
     },
     openGraph: {
-      title: `${businessName} | My Phu Quoc`,
+      title: pageTitle,
       description,
       url: canonicalUrl,
       locale: ogLocaleFor(locale),
