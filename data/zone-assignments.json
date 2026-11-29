@@ -3368,5 +3368,115 @@
     "service_areas": [
       "sunset-town-adjacent"
     ]
+  },
+  "local-sunset-315": {
+    "place_id": "local-sunset-315",
+    "google_place_id": null,
+    "name": "타임즈 코너 스카이 바 (Times Corner Sky Bar)",
+    "zone": "sunset-town",
+    "public_category": "bars",
+    "service_areas": [
+      "sunset-town"
+    ]
+  },
+  "local-sunset-316": {
+    "place_id": "local-sunset-316",
+    "google_place_id": null,
+    "name": "옥 붕 빈 2 (Ốc Bùng Binh 2)",
+    "zone": "sunset-town",
+    "public_category": "dining",
+    "service_areas": [
+      "sunset-town-adjacent"
+    ]
+  },
+  "local-sunset-317": {
+    "place_id": "local-sunset-317",
+    "google_place_id": null,
+    "name": "에그욕 커피 (Eggyolk Coffee Phu Quoc)",
+    "zone": "sunset-town",
+    "public_category": "bars",
+    "service_areas": [
+      "sunset-town"
+    ]
+  },
+  "local-sunset-318": {
+    "place_id": "local-sunset-318",
+    "google_place_id": null,
+    "name": "수라 (SURA Korean BBQ)",
+    "zone": "sunset-town",
+    "public_category": "dining",
+    "service_areas": [
+      "sunset-town"
+    ]
+  },
+  "local-sunset-319": {
+    "place_id": "local-sunset-319",
+    "google_place_id": null,
+    "name": "한즈 선셋 스파 3호점 (Hanz Sunset Spa 3)",
+    "zone": "sunset-town",
+    "public_category": "wellness",
+    "service_areas": [
+      "sunset-town"
+    ]
+  },
+  "local-sunset-320": {
+    "place_id": "local-sunset-320",
+    "google_place_id": null,
+    "name": "십 오브 조이 카페 (Sip Of Joy Cafe & Social Hub)",
+    "zone": "sunset-town",
+    "public_category": "bars",
+    "service_areas": [
+      "sunset-town-adjacent"
+    ]
+  },
+  "local-sunset-321": {
+    "place_id": "local-sunset-321",
+    "google_place_id": null,
+    "name": "사파 카페 & 수비니어 (Sa Pa Cafe & Souvenir)",
+    "zone": "sunset-town",
+    "public_category": "bars",
+    "service_areas": [
+      "sunset-town"
+    ]
+  },
+  "local-sunset-322": {
+    "place_id": "local-sunset-322",
+    "google_place_id": null,
+    "name": "푸남 하우스 리조트 (Phu Nam House - Resort)",
+    "zone": "sunset-town",
+    "public_category": "hotels",
+    "service_areas": [
+      "sunset-town-adjacent"
+    ]
+  },
+  "local-sunset-323": {
+    "place_id": "local-sunset-323",
+    "google_place_id": null,
+    "name": "푸꾸옥 감옥 박물관 (Di tích Nhà tù Phú Quốc)",
+    "zone": "sunset-town",
+    "public_category": "activities",
+    "service_areas": [
+      "sunset-town-adjacent"
+    ]
+  },
+  "local-sunset-324": {
+    "place_id": "local-sunset-324",
+    "google_place_id": null,
+    "name": "호텔 델 알바 (Hotel Dell' Alba)",
+    "zone": "sunset-town",
+    "public_category": "hotels",
+    "service_areas": [
+      "sunset-town"
+    ]
+  },
+  "local-sunset-325": {
+    "place_id": "local-sunset-325",
+    "google_place_id": null,
+    "name": "멜론 오아시스 (MELLON Oasis)",
+    "zone": "sunset-town",
+    "public_category": "hotels",
+    "service_areas": [
+      "sunset-town"
+    ]
   }
 }
