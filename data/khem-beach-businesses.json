@@ -2917,5 +2917,523 @@
     "google_rating": 4.8,
     "google_review_count": 37,
     "rating_check_date": "2026-11-15"
+  },
+  {
+    "id": "khem-seed-037",
+    "public_name": "조스 쿠치나 (Jo's Cucina - Italian Restaurant)",
+    "name_en": "Jo's Cucina - Italian Restaurant",
+    "name_local": "Jo's Cucina - Italian Restaurant",
+    "slug": "jos-cucina-italian-restaurant-bai-khem",
+    "category": "dining",
+    "subcategory": "western",
+    "google_place_id": null,
+    "description_en": "Italian restaurant at JM Boutique Hotel (D2-09) in the Bãi Khem resort area, serving pizza, pasta and Italian mains a short walk from Khem Beach. Google Maps lists a typical spend of about ₫300,000–800,000 per person.",
+    "description_ko": "켐비치(바이켐) 리조트 단지 JM 부티크 호텔(D2-09)에 있는 이탈리안 레스토랑으로, 피자·파스타 등 이탈리아 요리를 켐비치에서 걸어서 가까운 곳에서 즐길 수 있습니다. 구글맵 기준 1인 예상 가격대는 약 30만~80만 동입니다.",
+    "description_vi": "Nhà hàng Ý tại JM Boutique Hotel (D2-09) trong khu nghỉ dưỡng Bãi Khem, phục vụ pizza, mì Ý và các món Ý, chỉ cách bãi biển Khem vài bước chân. Mức chi tiêu tham khảo trên Google Maps khoảng 300.000–800.000 ₫/người.",
+    "address": "D2-09, Bãi Khem, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Jo's Cucina - Italian Restaurant",
+    "google_maps_url": "https://www.google.com/maps/place/Jo%27s+Cucina+-+Italian+Restaurant/data=!4m2!3m1!1s0x31a7978ffda47bad:0xafeb85340b7357e0",
+    "phone": "+84 297 3986 988",
+    "website_url": "https://jmhotel.vn/en/jos-cucina/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.5,
+    "google_review_count": 1258,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/jos-cucina-italian-restaurant-bai-khem-1.webp",
+      "/covers-photo/jos-cucina-italian-restaurant-bai-khem-2.webp",
+      "/covers-photo/jos-cucina-italian-restaurant-bai-khem-3.webp",
+      "/covers-photo/jos-cucina-italian-restaurant-bai-khem-4.webp"
+    ],
+    "tags": [
+      "Italian",
+      "Pizza",
+      "Pasta",
+      "Khem Beach"
+    ],
+    "lat": 10.0361962,
+    "lng": 104.0287125,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/jos-cucina-italian-restaurant-bai-khem-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Jo%27s+Cucina+-+Italian+Restaurant/data=!4m2!3m1!1s0x31a7978ffda47bad:0xafeb85340b7357e0"
+      },
+      {
+        "image_url": "/covers-photo/jos-cucina-italian-restaurant-bai-khem-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Jo%27s+Cucina+-+Italian+Restaurant/data=!4m2!3m1!1s0x31a7978ffda47bad:0xafeb85340b7357e0"
+      },
+      {
+        "image_url": "/covers-photo/jos-cucina-italian-restaurant-bai-khem-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Jo%27s+Cucina+-+Italian+Restaurant/data=!4m2!3m1!1s0x31a7978ffda47bad:0xafeb85340b7357e0"
+      },
+      {
+        "image_url": "/covers-photo/jos-cucina-italian-restaurant-bai-khem-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Jo%27s+Cucina+-+Italian+Restaurant/data=!4m2!3m1!1s0x31a7978ffda47bad:0xafeb85340b7357e0"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/Jo%27s+Cucina+-+Italian+Restaurant/data=!4m2!3m1!1s0x31a7978ffda47bad:0xafeb85340b7357e0"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
+  },
+  {
+    "id": "khem-seed-038",
+    "public_name": "타임 비스트로 (Thyme Bistro Restaurant Phu Quoc)",
+    "name_en": "Thyme Bistro Restaurant Phu Quoc",
+    "name_local": "Thyme Bistro Restaurant Phu Quoc",
+    "slug": "thyme-bistro-restaurant-phu-quoc",
+    "category": "dining",
+    "subcategory": "western",
+    "google_place_id": null,
+    "description_en": "Small European bistro in the Bãi Khem shophouse row (R-175), a relaxed sit-down option for western dishes near the Khem Beach resorts. It opens from midday.",
+    "description_ko": "바이켐 숍하우스 거리(R-175)에 있는 아담한 유럽식 비스트로로, 켐비치 리조트 인근에서 서양 요리를 여유 있게 즐기기 좋은 곳입니다. 낮 12시부터 영업합니다.",
+    "description_vi": "Bistro phong cách châu Âu nhỏ xinh tại dãy shophouse Bãi Khem (R-175), lựa chọn thư thái cho các món Âu gần các khu nghỉ dưỡng Bãi Khem. Mở cửa từ buổi trưa.",
+    "address": "Shophouse R-175, Bãi Khem, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Thyme Bistro Restaurant Phu Quoc",
+    "google_maps_url": "https://www.google.com/maps/place/Thyme+Bistro+Restaurant+Phu+Quoc/data=!4m2!3m1!1s0x31a797004cc029c9:0xe04fd9a9e5de7f4",
+    "phone": "+84 939 473 831",
+    "website_url": null,
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.9,
+    "google_review_count": 287,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/thyme-bistro-restaurant-phu-quoc-1.webp",
+      "/covers-photo/thyme-bistro-restaurant-phu-quoc-2.webp",
+      "/covers-photo/thyme-bistro-restaurant-phu-quoc-3.webp",
+      "/covers-photo/thyme-bistro-restaurant-phu-quoc-4.webp"
+    ],
+    "tags": [
+      "European",
+      "Bistro",
+      "Khem Beach"
+    ],
+    "lat": 10.0388108,
+    "lng": 104.0254999,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/thyme-bistro-restaurant-phu-quoc-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Thyme+Bistro+Restaurant+Phu+Quoc/data=!4m2!3m1!1s0x31a797004cc029c9:0xe04fd9a9e5de7f4"
+      },
+      {
+        "image_url": "/covers-photo/thyme-bistro-restaurant-phu-quoc-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Thyme+Bistro+Restaurant+Phu+Quoc/data=!4m2!3m1!1s0x31a797004cc029c9:0xe04fd9a9e5de7f4"
+      },
+      {
+        "image_url": "/covers-photo/thyme-bistro-restaurant-phu-quoc-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Thyme+Bistro+Restaurant+Phu+Quoc/data=!4m2!3m1!1s0x31a797004cc029c9:0xe04fd9a9e5de7f4"
+      },
+      {
+        "image_url": "/covers-photo/thyme-bistro-restaurant-phu-quoc-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Thyme+Bistro+Restaurant+Phu+Quoc/data=!4m2!3m1!1s0x31a797004cc029c9:0xe04fd9a9e5de7f4"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/Thyme+Bistro+Restaurant+Phu+Quoc/data=!4m2!3m1!1s0x31a797004cc029c9:0xe04fd9a9e5de7f4"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
+  },
+  {
+    "id": "khem-seed-039",
+    "public_name": "냐항 까 방 (Nhà hàng Cá Vàng Phú Quốc)",
+    "name_en": "Nhà hàng Cá Vàng Phú Quốc",
+    "name_local": "Nhà hàng Cá Vàng Phú Quốc",
+    "slug": "nha-hang-ca-vang-phu-quoc",
+    "category": "dining",
+    "subcategory": "vietnamese",
+    "google_place_id": null,
+    "description_en": "Vietnamese restaurant in the Bãi Khem shophouse row (R163) serving local dishes and seafood, popular with visitors staying at the nearby Khem Beach resorts. Open until 10 PM.",
+    "description_ko": "바이켐 숍하우스 거리(R163)에 있는 베트남 음식점으로, 로컬 요리와 해산물을 선보이며 인근 켐비치 리조트 투숙객이 많이 찾습니다. 밤 10시까지 영업합니다.",
+    "description_vi": "Nhà hàng Việt tại dãy shophouse Bãi Khem (R163) phục vụ món địa phương và hải sản, được du khách lưu trú tại các resort Bãi Khem lân cận yêu thích. Mở cửa đến 22:00.",
+    "address": "Shophouse R163, Bãi Khem, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Nhà hàng Cá Vàng Phú Quốc",
+    "google_maps_url": "https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+C%C3%A1+V%C3%A0ng+Ph%C3%BA+Qu%E1%BB%91c/data=!4m2!3m1!1s0x31a7972656b43f35:0x44f05214982a04ca",
+    "phone": "+84 819 661 216",
+    "website_url": null,
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.7,
+    "google_review_count": 555,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/nha-hang-ca-vang-phu-quoc-1.webp",
+      "/covers-photo/nha-hang-ca-vang-phu-quoc-2.webp",
+      "/covers-photo/nha-hang-ca-vang-phu-quoc-3.webp",
+      "/covers-photo/nha-hang-ca-vang-phu-quoc-4.webp"
+    ],
+    "tags": [
+      "Vietnamese",
+      "Seafood",
+      "Khem Beach"
+    ],
+    "lat": 10.0384131,
+    "lng": 104.0256359,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/nha-hang-ca-vang-phu-quoc-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+C%C3%A1+V%C3%A0ng+Ph%C3%BA+Qu%E1%BB%91c/data=!4m2!3m1!1s0x31a7972656b43f35:0x44f05214982a04ca"
+      },
+      {
+        "image_url": "/covers-photo/nha-hang-ca-vang-phu-quoc-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+C%C3%A1+V%C3%A0ng+Ph%C3%BA+Qu%E1%BB%91c/data=!4m2!3m1!1s0x31a7972656b43f35:0x44f05214982a04ca"
+      },
+      {
+        "image_url": "/covers-photo/nha-hang-ca-vang-phu-quoc-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+C%C3%A1+V%C3%A0ng+Ph%C3%BA+Qu%E1%BB%91c/data=!4m2!3m1!1s0x31a7972656b43f35:0x44f05214982a04ca"
+      },
+      {
+        "image_url": "/covers-photo/nha-hang-ca-vang-phu-quoc-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+C%C3%A1+V%C3%A0ng+Ph%C3%BA+Qu%E1%BB%91c/data=!4m2!3m1!1s0x31a7972656b43f35:0x44f05214982a04ca"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+C%C3%A1+V%C3%A0ng+Ph%C3%BA+Qu%E1%BB%91c/data=!4m2!3m1!1s0x31a7972656b43f35:0x44f05214982a04ca"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
+  },
+  {
+    "id": "khem-seed-040",
+    "public_name": "줄라이 스파 (July Spa)",
+    "name_en": "July Spa",
+    "name_local": "July Spa",
+    "slug": "july-spa-sun-melodia",
+    "category": "wellness",
+    "subcategory": "spa",
+    "google_place_id": null,
+    "description_en": "Day spa in the Sun Melodia shophouse quarter (D147) near Khem Beach, offering massage and spa treatments with late opening until midnight.",
+    "description_ko": "켐비치 인근 선 멜로디아 숍하우스(D147)에 있는 데이 스파로, 마사지와 스파 케어를 받을 수 있으며 자정까지 늦게 영업합니다.",
+    "description_vi": "Spa trong khu shophouse Sun Melodia (D147) gần Bãi Khem, cung cấp dịch vụ massage và chăm sóc spa, mở cửa muộn đến nửa đêm.",
+    "address": "D147 KĐT Sun Melodia, Bãi Khem, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "July Spa",
+    "google_maps_url": "https://www.google.com/maps/place/July+Spa/data=!4m2!3m1!1s0x31a7971be9064ee3:0x9ac7c371749c2103",
+    "phone": "+84 983 366 219",
+    "website_url": "http://julyspaphuquoc.com/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.8,
+    "google_review_count": 290,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/july-spa-sun-melodia-1.webp",
+      "/covers-photo/july-spa-sun-melodia-2.webp",
+      "/covers-photo/july-spa-sun-melodia-3.webp"
+    ],
+    "tags": [
+      "Spa",
+      "Massage",
+      "Khem Beach"
+    ],
+    "lat": 10.0358569,
+    "lng": 104.0272108,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/july-spa-sun-melodia-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/July+Spa/data=!4m2!3m1!1s0x31a7971be9064ee3:0x9ac7c371749c2103"
+      },
+      {
+        "image_url": "/covers-photo/july-spa-sun-melodia-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/July+Spa/data=!4m2!3m1!1s0x31a7971be9064ee3:0x9ac7c371749c2103"
+      },
+      {
+        "image_url": "/covers-photo/july-spa-sun-melodia-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/July+Spa/data=!4m2!3m1!1s0x31a7971be9064ee3:0x9ac7c371749c2103"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/July+Spa/data=!4m2!3m1!1s0x31a7971be9064ee3:0x9ac7c371749c2103"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
+  },
+  {
+    "id": "khem-seed-041",
+    "public_name": "아난다 에스테틱 네일 & 스파 (Ananda Aesthetic Nail & Spa)",
+    "name_en": "Ananda Aesthetic Nail & Spa",
+    "name_local": "Ananda Aesthetic Nail & Spa",
+    "slug": "ananda-aesthetic-nail-spa-bai-khem",
+    "category": "wellness",
+    "subcategory": "spa",
+    "google_place_id": null,
+    "description_en": "Spa and nail salon in the Diamond 2 block of the Bãi Khem resort area, offering massage, aesthetic treatments, manicures and pedicures. Open until 9 PM.",
+    "description_ko": "바이켐 리조트 단지 다이아몬드 2 블록에 있는 스파 & 네일 살롱으로, 마사지·에스테틱 케어와 매니큐어·페디큐어를 받을 수 있습니다. 밤 9시까지 영업합니다.",
+    "description_vi": "Spa và tiệm nail tại khu Diamond 2, Bãi Khem, cung cấp massage, chăm sóc thẩm mỹ, làm móng tay và móng chân. Mở cửa đến 21:00.",
+    "address": "29 Diamond 2, KP6, Bãi Khem, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Ananda Aesthetic Nail & Spa",
+    "google_maps_url": "https://www.google.com/maps/place/Ananda+Aesthetic+Nail+%26+Spa/data=!4m2!3m1!1s0x31a7970742357a2d:0xe0c2e2378ac5ab4b",
+    "phone": "+84 297 3973 279",
+    "website_url": "https://anandaspa.vn/trang-chu/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.8,
+    "google_review_count": 501,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-1.webp",
+      "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-2.webp",
+      "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-3.webp",
+      "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-4.webp"
+    ],
+    "tags": [
+      "Spa",
+      "Massage",
+      "Nail Salon",
+      "Khem Beach"
+    ],
+    "lat": 10.0362161,
+    "lng": 104.0279599,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Ananda+Aesthetic+Nail+%26+Spa/data=!4m2!3m1!1s0x31a7970742357a2d:0xe0c2e2378ac5ab4b"
+      },
+      {
+        "image_url": "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Ananda+Aesthetic+Nail+%26+Spa/data=!4m2!3m1!1s0x31a7970742357a2d:0xe0c2e2378ac5ab4b"
+      },
+      {
+        "image_url": "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Ananda+Aesthetic+Nail+%26+Spa/data=!4m2!3m1!1s0x31a7970742357a2d:0xe0c2e2378ac5ab4b"
+      },
+      {
+        "image_url": "/covers-photo/ananda-aesthetic-nail-spa-bai-khem-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Ananda+Aesthetic+Nail+%26+Spa/data=!4m2!3m1!1s0x31a7970742357a2d:0xe0c2e2378ac5ab4b"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/Ananda+Aesthetic+Nail+%26+Spa/data=!4m2!3m1!1s0x31a7970742357a2d:0xe0c2e2378ac5ab4b"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
+  },
+  {
+    "id": "khem-seed-042",
+    "public_name": "센 스파 (Sen Spa)",
+    "name_en": "Sen Spa",
+    "name_local": "Sen Spa",
+    "slug": "sen-spa-bai-khem",
+    "category": "wellness",
+    "subcategory": "spa",
+    "google_place_id": null,
+    "description_en": "Spa in the Bãi Khem shophouse row (R171) with a large number of Google reviews, offering massage and spa treatments until 11 PM.",
+    "description_ko": "바이켐 숍하우스 거리(R171)에 있는 스파로 구글 리뷰가 많은 곳이며, 마사지와 스파 케어를 밤 11시까지 받을 수 있습니다.",
+    "description_vi": "Spa tại dãy shophouse Bãi Khem (R171) với rất nhiều đánh giá trên Google, cung cấp massage và spa đến 23:00.",
+    "address": "R171 Bãi Khem, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Sen Spa",
+    "google_maps_url": "https://www.google.com/maps/place/Sen+Spa/data=!4m2!3m1!1s0x31a7978e1af51b63:0xf9a26d8e9a06d78b",
+    "phone": "+84 932 184 106",
+    "website_url": null,
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.9,
+    "google_review_count": 1138,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/sen-spa-bai-khem-1.webp",
+      "/covers-photo/sen-spa-bai-khem-2.webp",
+      "/covers-photo/sen-spa-bai-khem-3.webp",
+      "/covers-photo/sen-spa-bai-khem-4.webp"
+    ],
+    "tags": [
+      "Spa",
+      "Massage",
+      "Khem Beach"
+    ],
+    "lat": 10.0387616,
+    "lng": 104.0255245,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/sen-spa-bai-khem-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sen+Spa/data=!4m2!3m1!1s0x31a7978e1af51b63:0xf9a26d8e9a06d78b"
+      },
+      {
+        "image_url": "/covers-photo/sen-spa-bai-khem-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sen+Spa/data=!4m2!3m1!1s0x31a7978e1af51b63:0xf9a26d8e9a06d78b"
+      },
+      {
+        "image_url": "/covers-photo/sen-spa-bai-khem-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sen+Spa/data=!4m2!3m1!1s0x31a7978e1af51b63:0xf9a26d8e9a06d78b"
+      },
+      {
+        "image_url": "/covers-photo/sen-spa-bai-khem-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sen+Spa/data=!4m2!3m1!1s0x31a7978e1af51b63:0xf9a26d8e9a06d78b"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/Sen+Spa/data=!4m2!3m1!1s0x31a7978e1af51b63:0xf9a26d8e9a06d78b"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
+  },
+  {
+    "id": "khem-seed-043",
+    "public_name": "비스타라고 호텔 (Vistalago Hotel)",
+    "name_en": "Vistalago Hotel",
+    "name_local": "Vistalago Hotel",
+    "slug": "vistalago-hotel-bai-khem",
+    "category": "hotels",
+    "subcategory": "hotel",
+    "google_place_id": null,
+    "description_en": "Hotel in the Bãi Khem eco-tourism shophouse area (D275–D281), within walking distance of Khem Beach and the local restaurants and spas around it.",
+    "description_ko": "바이켐 생태관광 단지 숍하우스(D275~D281)에 있는 호텔로, 켐비치와 주변 식당·스파까지 걸어서 이동할 수 있습니다.",
+    "description_vi": "Khách sạn tại khu du lịch sinh thái Bãi Khem (D275–D281), đi bộ được ra bãi Khem cùng các nhà hàng, spa xung quanh.",
+    "address": "D275-D281 Khu du lịch sinh thái Bãi Khem, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Vistalago Hotel",
+    "google_maps_url": "https://www.google.com/maps/place/Vistalago+Hotel/data=!4m2!3m1!1s0x31a797c7fad631a3:0xd6ed624e1e0ed7a8",
+    "phone": "+84 866 535 235",
+    "website_url": "https://www.facebook.com/share/1bBVSUzi6N/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.7,
+    "google_review_count": 120,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/vistalago-hotel-bai-khem-1.webp",
+      "/covers-photo/vistalago-hotel-bai-khem-2.webp",
+      "/covers-photo/vistalago-hotel-bai-khem-3.webp"
+    ],
+    "tags": [
+      "Hotel",
+      "Khem Beach"
+    ],
+    "lat": 10.0362247,
+    "lng": 104.0261294,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/vistalago-hotel-bai-khem-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Vistalago+Hotel/data=!4m2!3m1!1s0x31a797c7fad631a3:0xd6ed624e1e0ed7a8"
+      },
+      {
+        "image_url": "/covers-photo/vistalago-hotel-bai-khem-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Vistalago+Hotel/data=!4m2!3m1!1s0x31a797c7fad631a3:0xd6ed624e1e0ed7a8"
+      },
+      {
+        "image_url": "/covers-photo/vistalago-hotel-bai-khem-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Vistalago+Hotel/data=!4m2!3m1!1s0x31a797c7fad631a3:0xd6ed624e1e0ed7a8"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/Vistalago+Hotel/data=!4m2!3m1!1s0x31a797c7fad631a3:0xd6ed624e1e0ed7a8"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
+  },
+  {
+    "id": "khem-seed-044",
+    "public_name": "라푸타 호텔 (Laputa Hotel Phu Quoc)",
+    "name_en": "Laputa Hotel Phu Quoc",
+    "name_local": "Laputa Hotel Phu Quoc",
+    "slug": "laputa-hotel-phu-quoc",
+    "category": "hotels",
+    "subcategory": "hotel",
+    "google_place_id": null,
+    "description_en": "Hotel in the Bãi Khem eco-complex (D218–D220), a short walk from Khem Beach and the nearby shophouse restaurants and spas.",
+    "description_ko": "바이켐 생태 복합단지(D218~D220)에 있는 호텔로, 켐비치와 인근 숍하우스 식당·스파까지 걸어서 금방입니다.",
+    "description_vi": "Khách sạn tại khu phức hợp sinh thái Bãi Khem (D218–D220), đi bộ một đoạn ngắn ra bãi Khem và các nhà hàng, spa lân cận.",
+    "address": "D218-D220 Khu phức hợp sinh thái Bãi Khem, Tổ 5, KP6, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Laputa Hotel Phu Quoc",
+    "google_maps_url": "https://www.google.com/maps/place/Laputa+Hotel+Phu+Quoc/data=!4m2!3m1!1s0x31a796c8065aaaab:0xeaa8b8e2f7df61a",
+    "phone": "+84 962 566 956",
+    "website_url": "https://sites.google.com/view/laputahotel",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.4,
+    "google_review_count": 181,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/laputa-hotel-phu-quoc-1.webp",
+      "/covers-photo/laputa-hotel-phu-quoc-2.webp",
+      "/covers-photo/laputa-hotel-phu-quoc-3.webp"
+    ],
+    "tags": [
+      "Hotel",
+      "Khem Beach"
+    ],
+    "lat": 10.0359962,
+    "lng": 104.0282671,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/laputa-hotel-phu-quoc-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Laputa+Hotel+Phu+Quoc/data=!4m2!3m1!1s0x31a796c8065aaaab:0xeaa8b8e2f7df61a"
+      },
+      {
+        "image_url": "/covers-photo/laputa-hotel-phu-quoc-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Laputa+Hotel+Phu+Quoc/data=!4m2!3m1!1s0x31a796c8065aaaab:0xeaa8b8e2f7df61a"
+      },
+      {
+        "image_url": "/covers-photo/laputa-hotel-phu-quoc-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Laputa+Hotel+Phu+Quoc/data=!4m2!3m1!1s0x31a796c8065aaaab:0xeaa8b8e2f7df61a"
+      }
+    ],
+    "zone": "khem-beach",
+    "display_mode": "full",
+    "source_urls": [
+      "https://www.google.com/maps/place/Laputa+Hotel+Phu+Quoc/data=!4m2!3m1!1s0x31a796c8065aaaab:0xeaa8b8e2f7df61a"
+    ],
+    "verified_at": "2026-11-29T00:00:00+07:00"
   }
 ]

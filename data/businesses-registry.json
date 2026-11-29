@@ -20350,5 +20350,679 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJuYW74Y2XpzERIbXTGTiotEU"
       }
     ]
+  },
+  {
+    "id": "local-sunset-315",
+    "public_name": "타임즈 코너 스카이 바 (Times Corner Sky Bar)",
+    "name_en": "Times Corner Sky Bar - Rooftop Sunset & Fireworks View",
+    "name_local": "Times Corner Sky Bar - Rooftop Sunset & Fireworks View",
+    "slug": "times-corner-sky-bar-sunset-town",
+    "category": "bars",
+    "subcategory": "bar",
+    "google_place_id": null,
+    "description_en": "Rooftop bar of the Times Corner hotel on Amalfi Street, with views over Sunset Town for the sunset and the nightly fireworks. It opens in the afternoon from 3 PM.",
+    "description_ko": "아말피 거리 타임즈 코너 호텔 루프톱에 있는 바로, 선셋타운의 일몰과 야간 불꽃놀이를 내려다보며 음료를 즐길 수 있습니다. 오후 3시부터 영업합니다.",
+    "description_vi": "Quầy bar sân thượng của khách sạn Times Corner trên đường Amalfi, ngắm hoàng hôn và pháo hoa đêm của Sunset Town. Mở cửa từ 15:00.",
+    "address": "52 Đường Amalfi, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Times Corner Sky Bar - Rooftop Sunset & Fireworks View",
+    "google_maps_url": "https://www.google.com/maps/place/Times+Corner+Sky+Bar+-+Rooftop+Sunset+%26+Fireworks+View/data=!4m2!3m1!1s0x31a7970012027603:0x9732fc4485098f0f",
+    "phone": "+84 855 655 569",
+    "website_url": "http://timescornerphuquoc.com/dining/skybar",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.8,
+    "google_review_count": 489,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/times-corner-sky-bar-sunset-town-1.webp",
+      "/covers-photo/times-corner-sky-bar-sunset-town-2.webp",
+      "/covers-photo/times-corner-sky-bar-sunset-town-3.webp",
+      "/covers-photo/times-corner-sky-bar-sunset-town-4.webp"
+    ],
+    "tags": [
+      "Rooftop Bar",
+      "Cocktail Bar",
+      "Sunset View",
+      "Fireworks View",
+      "Sunset Town"
+    ],
+    "lat": 10.0285947,
+    "lng": 104.0085258,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/times-corner-sky-bar-sunset-town-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Times+Corner+Sky+Bar+-+Rooftop+Sunset+%26+Fireworks+View/data=!4m2!3m1!1s0x31a7970012027603:0x9732fc4485098f0f"
+      },
+      {
+        "image_url": "/covers-photo/times-corner-sky-bar-sunset-town-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Times+Corner+Sky+Bar+-+Rooftop+Sunset+%26+Fireworks+View/data=!4m2!3m1!1s0x31a7970012027603:0x9732fc4485098f0f"
+      },
+      {
+        "image_url": "/covers-photo/times-corner-sky-bar-sunset-town-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Times+Corner+Sky+Bar+-+Rooftop+Sunset+%26+Fireworks+View/data=!4m2!3m1!1s0x31a7970012027603:0x9732fc4485098f0f"
+      },
+      {
+        "image_url": "/covers-photo/times-corner-sky-bar-sunset-town-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Times+Corner+Sky+Bar+-+Rooftop+Sunset+%26+Fireworks+View/data=!4m2!3m1!1s0x31a7970012027603:0x9732fc4485098f0f"
+      }
+    ]
+  },
+  {
+    "id": "local-sunset-316",
+    "public_name": "옥 붕 빈 2 (Ốc Bùng Binh 2)",
+    "name_en": "ỐC BÙNG BINH 2",
+    "name_local": "ỐC BÙNG BINH 2",
+    "slug": "oc-bung-binh-2-an-thoi",
+    "category": "dining",
+    "subcategory": "seafood",
+    "google_place_id": null,
+    "description_en": "Local seafood and snail (ốc) eatery on Nguyễn Văn Cừ Street in An Thới, a casual spot for Vietnamese-style shellfish dishes that stays open late, until 1 AM.",
+    "description_ko": "안터이 응우옌반꾸 거리에 있는 로컬 해산물·달팽이(옥, Ốc) 요리 전문점으로, 베트남식 조개·고둥 요리를 편하게 즐길 수 있으며 새벽 1시까지 영업합니다.",
+    "description_vi": "Quán ốc và hải sản bình dân trên đường Nguyễn Văn Cừ, An Thới, chuyên các món ốc kiểu Việt, mở cửa đến 1 giờ sáng.",
+    "address": "332 Đường Nguyễn Văn Cừ, Ấp 6, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "ỐC BÙNG BINH 2",
+    "google_maps_url": "https://www.google.com/maps/place/%E1%BB%90C+B%C3%99NG+BINH+2/data=!4m2!3m1!1s0x31a79700525bc879:0xe5819aacbacd4c93",
+    "phone": "+84 989 170 072",
+    "website_url": "https://www.facebook.com/share/1EUave6SLS/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.4,
+    "google_review_count": 103,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/oc-bung-binh-2-an-thoi-1.webp",
+      "/covers-photo/oc-bung-binh-2-an-thoi-2.webp",
+      "/covers-photo/oc-bung-binh-2-an-thoi-3.webp",
+      "/covers-photo/oc-bung-binh-2-an-thoi-4.webp"
+    ],
+    "tags": [
+      "Seafood",
+      "Snails (Ốc)",
+      "Local Eatery",
+      "Nearby (An Thoi)"
+    ],
+    "lat": 10.0312081,
+    "lng": 104.0173955,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/oc-bung-binh-2-an-thoi-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/%E1%BB%90C+B%C3%99NG+BINH+2/data=!4m2!3m1!1s0x31a79700525bc879:0xe5819aacbacd4c93"
+      },
+      {
+        "image_url": "/covers-photo/oc-bung-binh-2-an-thoi-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/%E1%BB%90C+B%C3%99NG+BINH+2/data=!4m2!3m1!1s0x31a79700525bc879:0xe5819aacbacd4c93"
+      },
+      {
+        "image_url": "/covers-photo/oc-bung-binh-2-an-thoi-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/%E1%BB%90C+B%C3%99NG+BINH+2/data=!4m2!3m1!1s0x31a79700525bc879:0xe5819aacbacd4c93"
+      },
+      {
+        "image_url": "/covers-photo/oc-bung-binh-2-an-thoi-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/%E1%BB%90C+B%C3%99NG+BINH+2/data=!4m2!3m1!1s0x31a79700525bc879:0xe5819aacbacd4c93"
+      }
+    ],
+    "badges": [
+      "Nearby (An Thoi)"
+    ]
+  },
+  {
+    "id": "local-sunset-317",
+    "public_name": "에그욕 커피 (Eggyolk Coffee Phu Quoc)",
+    "name_en": "Eggyolk Coffee Phu Quoc",
+    "name_local": "Eggyolk Coffee Phu Quoc",
+    "slug": "eggyolk-coffee-phu-quoc-sunset-town",
+    "category": "bars",
+    "subcategory": "cafe",
+    "google_place_id": null,
+    "description_en": "Coffee shop at the south wing of Kiss Bridge in Sunset Town, known for Vietnamese egg coffee and a handy stop while visiting the bridge. Open until 8:30 PM.",
+    "description_ko": "선셋타운 키스 브릿지 남쪽 윙에 있는 카페로, 베트남식 에그 커피로 알려져 있어 키스 브릿지 방문 중 들르기 좋습니다. 저녁 8시 30분까지 영업합니다.",
+    "description_vi": "Quán cà phê tại cánh nam Cầu Hôn (Kiss Bridge), Sunset Town, nổi tiếng với cà phê trứng, điểm dừng chân tiện lợi khi tham quan cầu. Mở cửa đến 20:30.",
+    "address": "Kiss Bridge (South Wing), Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Eggyolk Coffee Phu Quoc",
+    "google_maps_url": "https://www.google.com/maps/place/Eggyolk+Coffee+Phu+Quoc/data=!4m2!3m1!1s0x31a7954cfc572495:0xf0fbf907645fe636",
+    "phone": "+84 944 112 655",
+    "website_url": "https://eggyolk.vn/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.4,
+    "google_review_count": 109,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-1.webp",
+      "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-2.webp",
+      "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-3.webp",
+      "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-4.webp"
+    ],
+    "tags": [
+      "Cafe",
+      "Egg Coffee",
+      "Kiss Bridge",
+      "Sunset Town"
+    ],
+    "lat": 10.0270361,
+    "lng": 104.0051946,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Eggyolk+Coffee+Phu+Quoc/data=!4m2!3m1!1s0x31a7954cfc572495:0xf0fbf907645fe636"
+      },
+      {
+        "image_url": "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Eggyolk+Coffee+Phu+Quoc/data=!4m2!3m1!1s0x31a7954cfc572495:0xf0fbf907645fe636"
+      },
+      {
+        "image_url": "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Eggyolk+Coffee+Phu+Quoc/data=!4m2!3m1!1s0x31a7954cfc572495:0xf0fbf907645fe636"
+      },
+      {
+        "image_url": "/covers-photo/eggyolk-coffee-phu-quoc-sunset-town-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Eggyolk+Coffee+Phu+Quoc/data=!4m2!3m1!1s0x31a7954cfc572495:0xf0fbf907645fe636"
+      }
+    ]
+  },
+  {
+    "id": "local-sunset-318",
+    "public_name": "수라 (SURA Korean BBQ)",
+    "name_en": "SURA",
+    "name_local": "SURA",
+    "slug": "sura-korean-bbq-sunset-town",
+    "category": "dining",
+    "subcategory": "korean",
+    "google_place_id": null,
+    "description_en": "Korean barbecue restaurant on Venice Street (66 Địa Trung Hải) in Sunset Town, grilling Korean-style meats at the table. Open until 10 PM.",
+    "description_ko": "선셋타운 베니스 거리(66 Địa Trung Hải)에 있는 한식 바비큐 전문점으로, 테이블에서 직접 구워 먹는 한국식 고기구이를 즐길 수 있습니다. 밤 10시까지 영업합니다.",
+    "description_vi": "Nhà hàng thịt nướng Hàn Quốc trên đường Venice (66 Địa Trung Hải), Sunset Town, nướng thịt kiểu Hàn ngay tại bàn. Mở cửa đến 22:00.",
+    "address": "66 Địa Trung Hải / Đường Venice, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "SURA",
+    "google_maps_url": "https://www.google.com/maps/place/SURA/data=!4m2!3m1!1s0x31a7950045f9ece9:0x469d08ed653517ae",
+    "phone": "+84 768 851 943",
+    "website_url": null,
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.7,
+    "google_review_count": 596,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/sura-korean-bbq-sunset-town-1.webp",
+      "/covers-photo/sura-korean-bbq-sunset-town-2.webp",
+      "/covers-photo/sura-korean-bbq-sunset-town-3.webp",
+      "/covers-photo/sura-korean-bbq-sunset-town-4.webp"
+    ],
+    "tags": [
+      "Korean",
+      "Korean BBQ",
+      "Sunset Town"
+    ],
+    "lat": 10.032124,
+    "lng": 104.0045311,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/sura-korean-bbq-sunset-town-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/SURA/data=!4m2!3m1!1s0x31a7950045f9ece9:0x469d08ed653517ae"
+      },
+      {
+        "image_url": "/covers-photo/sura-korean-bbq-sunset-town-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/SURA/data=!4m2!3m1!1s0x31a7950045f9ece9:0x469d08ed653517ae"
+      },
+      {
+        "image_url": "/covers-photo/sura-korean-bbq-sunset-town-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/SURA/data=!4m2!3m1!1s0x31a7950045f9ece9:0x469d08ed653517ae"
+      },
+      {
+        "image_url": "/covers-photo/sura-korean-bbq-sunset-town-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/SURA/data=!4m2!3m1!1s0x31a7950045f9ece9:0x469d08ed653517ae"
+      }
+    ]
+  },
+  {
+    "id": "local-sunset-319",
+    "public_name": "한즈 선셋 스파 3호점 (Hanz Sunset Spa 3)",
+    "name_en": "Hanz Sunset Spa 3",
+    "name_local": "Hanz Sunset Spa 3",
+    "slug": "hanz-sunset-spa-3-positano",
+    "category": "wellness",
+    "subcategory": "spa",
+    "google_place_id": null,
+    "description_en": "Third branch of Hanz Sunset Spa, on Positano Street in Sunset Town, offering massage and spa treatments until 11:30 PM.",
+    "description_ko": "선셋타운 포지타노 거리에 있는 한즈 선셋 스파의 3호점으로, 마사지와 스파 케어를 밤 11시 30분까지 받을 수 있습니다.",
+    "description_vi": "Chi nhánh thứ ba của Hanz Sunset Spa trên đường Positano, Sunset Town, cung cấp massage và spa đến 23:30.",
+    "address": "07 Đường Positano, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Hanz Sunset Spa 3",
+    "google_maps_url": "https://www.google.com/maps/place/Hanz+Sunset+Spa+3/data=!4m2!3m1!1s0x31a7952ac170d965:0xc7f2a772c7d091c0",
+    "phone": "+84 918 096 336",
+    "website_url": "http://hanzsunsetspa.com/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 5.0,
+    "google_review_count": 130,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/hanz-sunset-spa-3-positano-1.webp",
+      "/covers-photo/hanz-sunset-spa-3-positano-2.webp",
+      "/covers-photo/hanz-sunset-spa-3-positano-3.webp",
+      "/covers-photo/hanz-sunset-spa-3-positano-4.webp"
+    ],
+    "tags": [
+      "Spa",
+      "Massage",
+      "Sunset Town"
+    ],
+    "lat": 10.0302735,
+    "lng": 104.00635,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/hanz-sunset-spa-3-positano-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Hanz+Sunset+Spa+3/data=!4m2!3m1!1s0x31a7952ac170d965:0xc7f2a772c7d091c0"
+      },
+      {
+        "image_url": "/covers-photo/hanz-sunset-spa-3-positano-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Hanz+Sunset+Spa+3/data=!4m2!3m1!1s0x31a7952ac170d965:0xc7f2a772c7d091c0"
+      },
+      {
+        "image_url": "/covers-photo/hanz-sunset-spa-3-positano-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Hanz+Sunset+Spa+3/data=!4m2!3m1!1s0x31a7952ac170d965:0xc7f2a772c7d091c0"
+      },
+      {
+        "image_url": "/covers-photo/hanz-sunset-spa-3-positano-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Hanz+Sunset+Spa+3/data=!4m2!3m1!1s0x31a7952ac170d965:0xc7f2a772c7d091c0"
+      }
+    ]
+  },
+  {
+    "id": "local-sunset-320",
+    "public_name": "십 오브 조이 카페 (Sip Of Joy Cafe & Social Hub)",
+    "name_en": "Sip Of Joy Cafe & Social Hub",
+    "name_local": "Sip Of Joy Cafe & Social Hub",
+    "slug": "sip-of-joy-cafe-social-hub",
+    "category": "bars",
+    "subcategory": "cafe",
+    "google_place_id": null,
+    "description_en": "Cafe and social hub in the New An Thới Limoni 1 block (L1.105), just north of Sunset Town, a comfortable place for coffee, drinks and meeting people. Open until 10 PM.",
+    "description_ko": "선셋타운 바로 북쪽 뉴 안터이 리모니 1 블록(L1.105)에 있는 카페 겸 소셜 허브로, 커피와 음료를 즐기며 쉬거나 사람들과 어울리기 좋습니다. 밤 10시까지 영업합니다.",
+    "description_vi": "Quán cà phê kiêm không gian giao lưu tại khu Limoni 1 (L1.105), New An Thới, ngay phía bắc Sunset Town, nơi thoải mái để uống cà phê và gặp gỡ. Mở cửa đến 22:00.",
+    "address": "L1.105 Limoni 1, Khu đô thị New An Thới, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Sip Of Joy Cafe & Social Hub",
+    "google_maps_url": "https://www.google.com/maps/place/Sip+Of+Joy+Cafe+%26+Social+Hub/data=!4m2!3m1!1s0x31a7950041b44dad:0x2706ced65e0dd647",
+    "phone": null,
+    "website_url": "https://www.instagram.com/sipofjoyphuquoc",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.8,
+    "google_review_count": 247,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/sip-of-joy-cafe-social-hub-1.webp",
+      "/covers-photo/sip-of-joy-cafe-social-hub-2.webp",
+      "/covers-photo/sip-of-joy-cafe-social-hub-3.webp",
+      "/covers-photo/sip-of-joy-cafe-social-hub-4.webp"
+    ],
+    "tags": [
+      "Cafe",
+      "Coworking Friendly",
+      "Nearby (An Thoi)"
+    ],
+    "lat": 10.0360101,
+    "lng": 104.0061078,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/sip-of-joy-cafe-social-hub-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sip+Of+Joy+Cafe+%26+Social+Hub/data=!4m2!3m1!1s0x31a7950041b44dad:0x2706ced65e0dd647"
+      },
+      {
+        "image_url": "/covers-photo/sip-of-joy-cafe-social-hub-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sip+Of+Joy+Cafe+%26+Social+Hub/data=!4m2!3m1!1s0x31a7950041b44dad:0x2706ced65e0dd647"
+      },
+      {
+        "image_url": "/covers-photo/sip-of-joy-cafe-social-hub-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sip+Of+Joy+Cafe+%26+Social+Hub/data=!4m2!3m1!1s0x31a7950041b44dad:0x2706ced65e0dd647"
+      },
+      {
+        "image_url": "/covers-photo/sip-of-joy-cafe-social-hub-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sip+Of+Joy+Cafe+%26+Social+Hub/data=!4m2!3m1!1s0x31a7950041b44dad:0x2706ced65e0dd647"
+      }
+    ],
+    "badges": [
+      "Nearby (An Thoi)"
+    ]
+  },
+  {
+    "id": "local-sunset-321",
+    "public_name": "사파 카페 & 수비니어 (Sa Pa Cafe & Souvenir)",
+    "name_en": "Sa Pa Cafe & Souvenir",
+    "name_local": "Sa Pa Cafe & Souvenir",
+    "slug": "sa-pa-cafe-souvenir-sunset-town",
+    "category": "bars",
+    "subcategory": "cafe",
+    "google_place_id": null,
+    "description_en": "Cafe with a souvenir corner on Amalfi Street (89-93) in Sunset Town, combining a coffee stop with gift shopping. Open until 8 PM.",
+    "description_ko": "선셋타운 아말피 거리(89-93)에 있는 기념품 코너를 겸한 카페로, 커피를 마시며 선물용 기념품도 함께 둘러볼 수 있습니다. 저녁 8시까지 영업합니다.",
+    "description_vi": "Quán cà phê kèm góc quà lưu niệm trên đường Amalfi (89-93), Sunset Town, vừa uống cà phê vừa mua quà. Mở cửa đến 20:00.",
+    "address": "89-91-93 Đường Amalfi, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Sa Pa Cafe & Souvenir",
+    "google_maps_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3",
+    "phone": "+84 898 309 609",
+    "website_url": "https://skyethgroup.com/sa-pa-cafe/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.9,
+    "google_review_count": 48,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/sa-pa-cafe-souvenir-sunset-town-1.webp",
+      "/covers-photo/sa-pa-cafe-souvenir-sunset-town-2.webp",
+      "/covers-photo/sa-pa-cafe-souvenir-sunset-town-3.webp",
+      "/covers-photo/sa-pa-cafe-souvenir-sunset-town-4.webp"
+    ],
+    "tags": [
+      "Cafe",
+      "Souvenirs",
+      "Sunset Town"
+    ],
+    "lat": 10.0333022,
+    "lng": 104.0045896,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/sa-pa-cafe-souvenir-sunset-town-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3"
+      },
+      {
+        "image_url": "/covers-photo/sa-pa-cafe-souvenir-sunset-town-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3"
+      },
+      {
+        "image_url": "/covers-photo/sa-pa-cafe-souvenir-sunset-town-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3"
+      },
+      {
+        "image_url": "/covers-photo/sa-pa-cafe-souvenir-sunset-town-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3"
+      }
+    ]
+  },
+  {
+    "id": "local-sunset-322",
+    "public_name": "푸남 하우스 리조트 (Phu Nam House - Resort)",
+    "name_en": "PHU NAM HOUSE - RESORT",
+    "name_local": "PHU NAM HOUSE - RESORT",
+    "slug": "phu-nam-house-resort",
+    "category": "hotels",
+    "subcategory": "boutique_hotel",
+    "google_place_id": null,
+    "description_en": "Small resort-style stay on Nguyễn Văn Cừ Road north of Khem Beach, a quieter base about 10 minutes' drive from Sunset Town.",
+    "description_ko": "켐비치 북쪽 응우옌반꾸 도로변에 있는 소규모 리조트형 숙소로, 선셋타운까지 차로 약 10분 거리의 조용한 곳에 머물기 좋습니다.",
+    "description_vi": "Khu nghỉ dạng resort nhỏ trên đường Nguyễn Văn Cừ, phía bắc Bãi Khem, yên tĩnh, cách Sunset Town khoảng 10 phút lái xe.",
+    "address": "Đường Nguyễn Văn Cừ, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "PHU NAM HOUSE - RESORT",
+    "google_maps_url": "https://www.google.com/maps/place/PHU+NAM+HOUSE+-+RESORT/data=!4m2!3m1!1s0x31a79149856fb437:0xe1f304a1365c167f",
+    "phone": "+84 836 721 726",
+    "website_url": null,
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.6,
+    "google_review_count": 132,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/phu-nam-house-resort-1.webp",
+      "/covers-photo/phu-nam-house-resort-2.webp",
+      "/covers-photo/phu-nam-house-resort-3.webp",
+      "/covers-photo/phu-nam-house-resort-4.webp"
+    ],
+    "tags": [
+      "boutique_hotel",
+      "Resort",
+      "Nearby (An Thoi)"
+    ],
+    "lat": 10.0536286,
+    "lng": 104.0279759,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/phu-nam-house-resort-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/PHU+NAM+HOUSE+-+RESORT/data=!4m2!3m1!1s0x31a79149856fb437:0xe1f304a1365c167f"
+      },
+      {
+        "image_url": "/covers-photo/phu-nam-house-resort-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/PHU+NAM+HOUSE+-+RESORT/data=!4m2!3m1!1s0x31a79149856fb437:0xe1f304a1365c167f"
+      },
+      {
+        "image_url": "/covers-photo/phu-nam-house-resort-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/PHU+NAM+HOUSE+-+RESORT/data=!4m2!3m1!1s0x31a79149856fb437:0xe1f304a1365c167f"
+      },
+      {
+        "image_url": "/covers-photo/phu-nam-house-resort-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/PHU+NAM+HOUSE+-+RESORT/data=!4m2!3m1!1s0x31a79149856fb437:0xe1f304a1365c167f"
+      }
+    ],
+    "badges": [
+      "Nearby (An Thoi)"
+    ]
+  },
+  {
+    "id": "local-sunset-323",
+    "public_name": "푸꾸옥 감옥 박물관 (Di tích Nhà tù Phú Quốc)",
+    "name_en": "Phu Quoc Prison History Museum",
+    "name_local": "Phu Quoc Prison History Museum",
+    "slug": "phu-quoc-prison-history-museum",
+    "category": "activities",
+    "subcategory": "attraction",
+    "google_place_id": null,
+    "description_en": "National historic site on Nguyễn Văn Cừ Road in An Thới, preserving the former Phú Quốc prison (Coconut Tree Prison) and its exhibits on the war-era detention camp. Open daily until 5 PM.",
+    "description_ko": "안터이 응우옌반꾸 도로변에 있는 국가 사적지로, 전쟁 시기 수용소였던 옛 푸꾸옥 감옥(코코넛 트리 감옥)과 관련 전시를 보존하고 있습니다. 매일 오후 5시까지 개방합니다.",
+    "description_vi": "Di tích lịch sử quốc gia trên đường Nguyễn Văn Cừ, An Thới, lưu giữ Nhà tù Phú Quốc (Nhà lao Cây Dừa) cùng các hiện vật trưng bày về trại giam thời chiến. Mở cửa hằng ngày đến 17:00.",
+    "address": "350 Đường Nguyễn Văn Cừ, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Phu Quoc Prison History Museum",
+    "google_maps_url": "https://www.google.com/maps/place/Phu+Quoc+Prison+History+Museum/data=!4m2!3m1!1s0x31a79798731f35f3:0x67cb351d65412a49",
+    "phone": null,
+    "website_url": null,
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.3,
+    "google_review_count": 9979,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/phu-quoc-prison-history-museum-1.webp",
+      "/covers-photo/phu-quoc-prison-history-museum-2.webp",
+      "/covers-photo/phu-quoc-prison-history-museum-3.webp",
+      "/covers-photo/phu-quoc-prison-history-museum-4.webp"
+    ],
+    "tags": [
+      "attraction",
+      "History",
+      "Museum",
+      "Nearby (An Thoi)"
+    ],
+    "lat": 10.0443585,
+    "lng": 104.0180085,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/phu-quoc-prison-history-museum-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Phu+Quoc+Prison+History+Museum/data=!4m2!3m1!1s0x31a79798731f35f3:0x67cb351d65412a49"
+      },
+      {
+        "image_url": "/covers-photo/phu-quoc-prison-history-museum-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Phu+Quoc+Prison+History+Museum/data=!4m2!3m1!1s0x31a79798731f35f3:0x67cb351d65412a49"
+      },
+      {
+        "image_url": "/covers-photo/phu-quoc-prison-history-museum-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Phu+Quoc+Prison+History+Museum/data=!4m2!3m1!1s0x31a79798731f35f3:0x67cb351d65412a49"
+      },
+      {
+        "image_url": "/covers-photo/phu-quoc-prison-history-museum-4.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Phu+Quoc+Prison+History+Museum/data=!4m2!3m1!1s0x31a79798731f35f3:0x67cb351d65412a49"
+      }
+    ],
+    "badges": [
+      "Nearby (An Thoi)"
+    ]
+  },
+  {
+    "id": "local-sunset-324",
+    "public_name": "호텔 델 알바 (Hotel Dell' Alba)",
+    "name_en": "Hotel Dell Alba",
+    "name_local": "Hotel Dell Alba",
+    "slug": "hotel-dell-alba-sunset-town",
+    "category": "hotels",
+    "subcategory": "boutique_hotel",
+    "google_place_id": null,
+    "description_en": "Boutique hotel on Milan Street (58) in Sunset Town, within walking distance of Kiss Bridge, the night market and the seafront promenade.",
+    "description_ko": "선셋타운 밀라노 거리(58)에 있는 부티크 호텔로, 키스 브릿지와 야시장, 해안 산책로까지 걸어서 이동할 수 있습니다.",
+    "description_vi": "Khách sạn boutique trên đường Milan (58), Sunset Town, đi bộ được đến Cầu Hôn, chợ đêm và đường dạo biển.",
+    "address": "58 Đường Milan, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "Hotel Dell Alba",
+    "google_maps_url": "https://www.google.com/maps/place/Hotel+Dell+Alba/data=!4m2!3m1!1s0x31a797006cdec165:0x7dcac7f78ceb24ed",
+    "phone": null,
+    "website_url": "http://hoteldellalba.com/",
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.9,
+    "google_review_count": 50,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/hotel-dell-alba-sunset-town-1.webp",
+      "/covers-photo/hotel-dell-alba-sunset-town-2.webp",
+      "/covers-photo/hotel-dell-alba-sunset-town-3.webp"
+    ],
+    "tags": [
+      "boutique_hotel",
+      "Sunset Town"
+    ],
+    "lat": 10.0311168,
+    "lng": 104.0075117,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/hotel-dell-alba-sunset-town-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Hotel+Dell+Alba/data=!4m2!3m1!1s0x31a797006cdec165:0x7dcac7f78ceb24ed"
+      },
+      {
+        "image_url": "/covers-photo/hotel-dell-alba-sunset-town-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Hotel+Dell+Alba/data=!4m2!3m1!1s0x31a797006cdec165:0x7dcac7f78ceb24ed"
+      },
+      {
+        "image_url": "/covers-photo/hotel-dell-alba-sunset-town-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/Hotel+Dell+Alba/data=!4m2!3m1!1s0x31a797006cdec165:0x7dcac7f78ceb24ed"
+      }
+    ]
+  },
+  {
+    "id": "local-sunset-325",
+    "public_name": "멜론 오아시스 (MELLON Oasis)",
+    "name_en": "MELLON Oasis",
+    "name_local": "MELLON Oasis",
+    "slug": "mellon-oasis-sunset-town",
+    "category": "hotels",
+    "subcategory": "boutique_hotel",
+    "google_place_id": null,
+    "description_en": "Boutique stay in the Địa Trung Hải (Mediterranean) quarter of Sunset Town on Positano Street, close to the cafes and restaurants of the Amalfi and Venice streets.",
+    "description_ko": "선셋타운 지중해(Địa Trung Hải) 구역 포지타노 거리에 있는 부티크 숙소로, 아말피·베니스 거리의 카페와 식당이 가깝습니다.",
+    "description_vi": "Nơi lưu trú boutique tại khu Địa Trung Hải, đường Positano, Sunset Town, gần các quán cà phê và nhà hàng trên đường Amalfi và Venice.",
+    "address": "91 Đường Positano (Địa Trung Hải), Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
+    "google_maps_name": "MELLON Oasis",
+    "google_maps_url": "https://www.google.com/maps/place/MELLON+Oasis/data=!4m2!3m1!1s0x31a7953a6ce1aff9:0x7c2f89a960043eb7",
+    "phone": "+84 889 372 500",
+    "website_url": null,
+    "status": "published",
+    "verification_status": "verified",
+    "verification_note": "Google Maps profile checked 2026-11-29 (new business discovery: name, address, phone, open status, rating, coordinates)",
+    "google_rating": 4.9,
+    "google_review_count": 142,
+    "rating_check_date": "2026-11-29",
+    "gallery_urls": [
+      "/covers-photo/mellon-oasis-sunset-town-1.webp",
+      "/covers-photo/mellon-oasis-sunset-town-2.webp",
+      "/covers-photo/mellon-oasis-sunset-town-3.webp"
+    ],
+    "tags": [
+      "boutique_hotel",
+      "Sunset Town"
+    ],
+    "lat": 10.0331392,
+    "lng": 104.0041591,
+    "media_note": "Google Maps",
+    "photo_permission": "google_maps_verified",
+    "image_credits": [
+      {
+        "image_url": "/covers-photo/mellon-oasis-sunset-town-1.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/MELLON+Oasis/data=!4m2!3m1!1s0x31a7953a6ce1aff9:0x7c2f89a960043eb7"
+      },
+      {
+        "image_url": "/covers-photo/mellon-oasis-sunset-town-2.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/MELLON+Oasis/data=!4m2!3m1!1s0x31a7953a6ce1aff9:0x7c2f89a960043eb7"
+      },
+      {
+        "image_url": "/covers-photo/mellon-oasis-sunset-town-3.webp",
+        "credit_text": "Google Maps",
+        "source_page_url": "https://www.google.com/maps/place/MELLON+Oasis/data=!4m2!3m1!1s0x31a7953a6ce1aff9:0x7c2f89a960043eb7"
+      }
+    ]
   }
 ]
