@@ -615,6 +615,38 @@ export function isHiddenBusiness(b: { slug?: string | null; id?: string | null; 
   return false
 }
 
+export interface PublishedRegistryBusiness {
+  slug: string
+  category?: string | null
+  updated_at?: string | null
+  verified_at?: string | null
+  rating_check_date?: string | null
+}
+
+/**
+ * 레지스트리(businesses-registry.json, khem-beach-businesses.json)의 공개 업체 목록 반환
+ * - status === 'published' 이고 isHiddenBusiness(b)가 아닌 업체만 포함
+ * - slug 기준 중복 제거 (선셋타운 레지스트리 우선)
+ */
+export function getPublishedRegistryBusinesses(): PublishedRegistryBusiness[] {
+  const seen = new Set<string>()
+  const result: PublishedRegistryBusiness[] = []
+  for (const b of [...REGISTRY_BUSINESSES, ...KHEM_BUSINESSES]) {
+    if (!b || b.status !== 'published' || isHiddenBusiness(b)) continue
+    const slug = typeof b.slug === 'string' ? b.slug.trim() : ''
+    if (!slug || seen.has(slug)) continue
+    seen.add(slug)
+    result.push({
+      slug,
+      category: b.category ?? null,
+      updated_at: b.updated_at ?? null,
+      verified_at: b.verified_at ?? null,
+      rating_check_date: b.rating_check_date ?? null,
+    })
+  }
+  return result
+}
+
 /**
  * 카테고리별 현재 공개 업체 수(count) 동적 계산
  * - count === 0인 카테고리(현재 essentials, transport)는 홈·메뉴·푸터·검색 등에서 자동으로 숨겨지며,

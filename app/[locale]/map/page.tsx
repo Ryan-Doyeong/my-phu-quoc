@@ -6,7 +6,7 @@ import { Logo } from '@/components/Logo'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { MobileMenu } from '@/components/MobileMenu'
 import Link from 'next/link'
-import { localePath, type Locale } from '@/lib/i18n/config'
+import { buildAlternates, localePath, localeUrl, ogLocaleFor, type Locale } from '@/lib/i18n/config'
 import { DIRECTORY_CATEGORY_KEYS, getCategoryPublishedCount, categoryLabel, HIDDEN_BUSINESS_SLUGS } from '@/lib/directory'
 import { getDictionary, displayBusinessName } from '@/lib/i18n/dictionaries'
 import { createPublicClient } from '@/lib/supabase/public'
@@ -24,13 +24,30 @@ interface MapPageProps {
 export async function generateMetadata({ params }: MapPageProps): Promise<Metadata> {
   const { locale } = await params
   const isKo = locale === 'ko'
+  const title = isKo
+    ? '선셋타운 안내 지도 — 거리별 명소 & 12대 랜드마크 안내 | My Phu Quoc'
+    : 'Sunset Town Guide Map — Street Navigation & 12 Iconic Landmarks | My Phu Quoc'
+  const description = isKo
+    ? '선셋타운 마스터플랜 일러스트 지도를 기반으로 키스브릿지, 75m 시계탑, 해상 케이블카, 부이페스트 야시장, 6대 구역 및 주요 거리를 한눈에 탐색하세요.'
+    : 'Explore Sunset Town with our illustrated guide map, featuring Kiss Bridge, Clock Tower, 3-rope Cable Car, Vui-Fest Bazaar and 6 distinct quarters.'
+  const barePath = '/map'
+  const canonical = localeUrl(locale, barePath)
+  const alternates = buildAlternates(barePath)
   return {
-    title: isKo
-      ? '선셋타운 안내 지도 — 거리별 명소 & 12대 랜드마크 안내 | My Phu Quoc'
-      : 'Sunset Town Guide Map — Street Navigation & 12 Iconic Landmarks | My Phu Quoc',
-    description: isKo
-      ? '선셋타운 마스터플랜 일러스트 지도를 기반으로 키스브릿지, 75m 시계탑, 해상 케이블카, 부이페스트 야시장, 6대 구역 및 주요 거리를 한눈에 탐색하세요.'
-      : 'Explore Sunset Town with our illustrated guide map, featuring Kiss Bridge, Clock Tower, 3-rope Cable Car, Vui-Fest Bazaar and 6 distinct quarters.',
+    title,
+    description,
+    alternates: {
+      canonical,
+      languages: alternates.languages,
+    },
+    openGraph: {
+      title,
+      description,
+      url: canonical,
+      siteName: 'My Phu Quoc',
+      locale: ogLocaleFor(locale),
+      type: 'website',
+    },
   }
 }
 

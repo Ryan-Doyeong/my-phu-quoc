@@ -90,6 +90,7 @@ export async function generateSearchMetadata(locale: Locale = 'en'): Promise<Met
   return {
     title: dict.search.metaTitle,
     description: dict.search.metaDesc,
+    robots: { index: false, follow: true },
     alternates: {
       canonical: canonicalUrl,
       languages: alternates.languages,
