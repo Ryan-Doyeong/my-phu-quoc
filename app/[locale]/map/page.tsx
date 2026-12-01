@@ -13,6 +13,8 @@ import { createPublicClient } from '@/lib/supabase/public'
 import baseMapJson from '@/data/sunset-illust-map-data.json'
 import type { MapDataPayload } from '@/components/map/SunsetIllustMap'
 import { MapTabContainer } from '@/components/map/MapTabContainer'
+import { JsonLd } from '@/components/JsonLd'
+import { mapPageJsonLd } from '@/lib/seo/mapJsonld'
 
 // Ryan 지시: Next.js ISR 300초(5분) 캐시 갱신
 export const revalidate = 300
@@ -187,6 +189,7 @@ export default async function MapPage({ params }: MapPageProps) {
 
   return (
     <div className="siteRoot" style={{ minHeight: '100vh', background: '#F8FAFC' }}>
+      <JsonLd data={mapPageJsonLd(locale, dict.nav.home, t.subtitle)} />
       {/* 사이트 상단 공통 헤더 */}
       <SiteHeader locale={locale} />
 

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { EmergencyLandingPage } from '@/components/EmergencyLandingPage'
+import { JsonLd } from '@/components/JsonLd'
 import {
   buildAlternates,
   localeUrl,
@@ -7,6 +8,7 @@ import {
   type Locale,
 } from '@/lib/i18n/config'
 import { EMERGENCY_DESCRIPTION, EMERGENCY_TITLE, withKeyword } from '@/lib/seo/meta'
+import { emergencyJsonLd } from '@/lib/seo/emergencyJsonld'
 
 export function generateEmergencyMetadata(locale: Locale = 'en'): Metadata {
   const path = '/emergency'
@@ -34,5 +36,10 @@ export function generateEmergencyMetadata(locale: Locale = 'en'): Metadata {
 }
 
 export function renderEmergencyRoute(locale: Locale = 'en') {
-  return <EmergencyLandingPage locale={locale} />
+  return (
+    <>
+      <JsonLd data={emergencyJsonLd(locale)} />
+      <EmergencyLandingPage locale={locale} />
+    </>
+  )
 }

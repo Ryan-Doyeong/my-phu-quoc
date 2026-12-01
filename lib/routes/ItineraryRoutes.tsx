@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import { ItinerariesLandingPage } from '@/components/ItinerariesLandingPage'
+import { JsonLd } from '@/components/JsonLd'
 import {
   buildAlternates,
   localeUrl,
   ogLocaleFor,
   type Locale,
 } from '@/lib/i18n/config'
+import { itinerariesJsonLd } from '@/lib/seo/itinerariesJsonld'
 
 export function generateItinerariesMetadata(locale: Locale = 'en'): Metadata {
   const path = '/itineraries'
@@ -51,5 +53,10 @@ export function generateItinerariesMetadata(locale: Locale = 'en'): Metadata {
 }
 
 export function renderItinerariesRoute(locale: Locale = 'en') {
-  return <ItinerariesLandingPage locale={locale} />
+  return (
+    <>
+      <JsonLd data={itinerariesJsonLd(locale)} />
+      <ItinerariesLandingPage locale={locale} />
+    </>
+  )
 }

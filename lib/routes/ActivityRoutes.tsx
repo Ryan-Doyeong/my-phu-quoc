@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { ActivitiesLandingPage } from '@/components/ActivitiesLandingPage'
+import { JsonLd } from '@/components/JsonLd'
 import {
   buildAlternates,
   localeUrl,
@@ -7,6 +8,7 @@ import {
   type Locale,
 } from '@/lib/i18n/config'
 import { ACTIVITIES_DESCRIPTION, ACTIVITIES_TITLE, withKeyword } from '@/lib/seo/meta'
+import { activitiesJsonLd } from '@/lib/seo/activitiesJsonld'
 
 export function generateActivitiesMetadata(locale: Locale = 'en'): Metadata {
   const path = '/activities'
@@ -34,5 +36,10 @@ export function generateActivitiesMetadata(locale: Locale = 'en'): Metadata {
 }
 
 export function renderActivitiesRoute(locale: Locale = 'en') {
-  return <ActivitiesLandingPage locale={locale} />
+  return (
+    <>
+      <JsonLd data={activitiesJsonLd(locale)} />
+      <ActivitiesLandingPage locale={locale} />
+    </>
+  )
 }
