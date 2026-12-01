@@ -7,6 +7,7 @@ import { Logo } from '@/components/Logo'
 import { SponsorCarousel } from '@/components/SponsorCarousel'
 import { MrtBannerCarousel } from '@/components/MrtBannerCarousel'
 import { SouthGlanceSection } from '@/components/SouthGlanceSection'
+import { HomeTravelGuidesBlock } from '@/components/HomeTravelGuidesBlock'
 import { BookingServiceOverviewSection } from '@/components/BookingServiceSections'
 import { NewsletterForm } from '@/components/NewsletterForm'
 import { HeroSearch } from '@/components/SiteSearch'
@@ -754,6 +755,9 @@ export function HomePage({
 
         {/* 메인 v6 시안: 신규 남부 한눈에 (개요 지도 도식 + 구역 카드 2장) */}
         <SouthGlanceSection locale={locale} />
+
+        {/* SEO 1차: 선셋타운 여행 가이드 6편 링크 블록 (ko·en) */}
+        <HomeTravelGuidesBlock locale={locale} />
 
         {/* Claude 5차/6차: 타오디엔 레거시 섹션 비활성화 */
         false && homeSections.purpose.visible && (

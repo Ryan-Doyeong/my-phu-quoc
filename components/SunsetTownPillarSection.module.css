@@ -1,0 +1,179 @@
+.pillarWrap {
+  margin-top: 8px;
+  padding-top: 22px;
+  border-top: 2px solid #d8e7e5;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.introBox {
+  background: #f3f8f7;
+  border: 1px solid #d8e7e5;
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #c86d2d;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.introTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: #12333b;
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+
+.introNote {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #4a6b72;
+  margin: 0 0 14px;
+}
+
+.tocNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tocLink {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #12333b;
+  background: #ffffff;
+  border: 1px solid #d8e7e5;
+  border-radius: 999px;
+  padding: 5px 12px;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.tocLink:hover {
+  border-color: #c86d2d;
+  color: #c86d2d;
+}
+
+.sectionCard {
+  background: #ffffff;
+  border: 1px solid #e2ecea;
+  border-radius: 14px;
+  padding: 20px 22px;
+  scroll-margin-top: 96px;
+}
+
+.sectionHeading {
+  font-size: 19px;
+  font-weight: 800;
+  color: #12333b;
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e6f0ee;
+  line-height: 1.35;
+}
+
+.paragraph {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #2c4a52;
+  margin: 0 0 12px;
+}
+
+.paragraph:last-of-type {
+  margin-bottom: 10px;
+}
+
+.bulletList {
+  margin: 8px 0 14px;
+  padding-left: 20px;
+  color: #2c4a52;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.bulletList li {
+  margin-bottom: 6px;
+}
+
+.linksRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #d8e7e5;
+}
+
+.linksLabel {
+  font-size: 12px;
+  font-weight: 800;
+  color: #5d7a80;
+  margin-right: 4px;
+}
+
+.guideLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0b7a8a;
+  background: #eef7f8;
+  border: 1px solid #cde5e8;
+  border-radius: 8px;
+  padding: 5px 11px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.guideLink:hover {
+  background: #e1f1f3;
+  border-color: #0b7a8a;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faqItem {
+  background: #f8fbfa;
+  border: 1px solid #d8e7e5;
+  border-radius: 10px;
+  padding: 12px 15px;
+}
+
+.faqItem summary {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #12333b;
+  cursor: pointer;
+  line-height: 1.45;
+}
+
+.faqItem p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #35545c;
+  margin: 10px 0 2px;
+}
+
+@media (max-width: 640px) {
+  .sectionCard {
+    padding: 16px;
+  }
+
+  .sectionHeading {
+    font-size: 17px;
+  }
+}

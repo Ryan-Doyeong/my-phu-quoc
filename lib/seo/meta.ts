@@ -271,6 +271,11 @@ export function withKeywordSuffix(desc: string, keyword: string, max = 155): str
 /** "{name} – {category} in Sunset Town Phu Quoc | My Phu Quoc" per locale. */
 export function businessTitle(name: string, category: string, locale: Locale, isKhem: boolean): string {
   const place = isKhem ? pick(ZONE_KEYWORD['khem-beach'], locale) : pick(SUNSET_KEYWORD, locale)
+  // 업체명에 이미 지역명(선셋타운·켐비치)이 들어 있으면 반복하지 않는다.
+  if (/sunset\s*town|선셋\s*타운|khem|켐\s*비치|bãi khem/i.test(name)) {
+    const brand = locale === 'ko' ? '마이 푸꾸옥' : 'My Phu Quoc'
+    return `${name} – ${category} | ${brand}`
+  }
   switch (locale) {
     case 'ko': return `${name} – ${place} ${category} | 마이 푸꾸옥`
     case 'zh': return `${name} – ${place}${category} | My Phu Quoc`

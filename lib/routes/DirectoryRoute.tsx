@@ -6,6 +6,7 @@ import { createPublicClient } from '@/lib/supabase/public'
 import { Logo } from '@/components/Logo'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { DirectoryBrowser } from '@/components/DirectoryBrowser'
+import { DirectorySeoIntro, DirectorySeoFaq } from '@/components/DirectorySeoSection'
 import { BankingDirectory } from '@/components/BankingDirectory'
 import { JsonLd } from '@/components/JsonLd'
 import { bankingDirectoryJsonLd, directoryJsonLd } from '@/lib/seo/directoryJsonld'
@@ -369,6 +370,7 @@ export async function renderDirectoryRoute(
         </article>
       </section>
       <section className="shell directoryFull">
+        <DirectorySeoIntro category={category} locale={locale} />
         <DirectoryBrowser
           category={category}
           items={items as any}
@@ -376,6 +378,7 @@ export async function renderDirectoryRoute(
           locale={locale}
           initialZone={initialZone}
         />
+        <DirectorySeoFaq category={category} locale={locale} />
       </section>
     </main>
   )
