@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   description: 'MyPhuQuoc.NET — Your curated local guide to Sunset Town, Kiss Bridge, fireworks, dining, and southern Phu Quoc, An Giang.',
   verification: {
     google: '6FfEKv96WlVRG5ro9J6eMUi2LRTki7l5_MkFYm0fhVs',
+    other: {
+      'naver-site-verification': '32aa92df5f769ac9cff8a514223a35b258451fec',
+    },
   },
 }
 
