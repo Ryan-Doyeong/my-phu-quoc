@@ -103,7 +103,7 @@ const ko: ShowsHubCopy = {
 
 const zh: ShowsHubCopy = {
   title: '富国岛日落小镇烟花时间・演出时间表｜My Phu Quoc',
-  meta: '富国岛日落小镇烟花与演出时间：Symphony of the Sea 19:45、Kiss of the Sea 21:00 开始（截至 2026-11-07 的官方信息），附观演小贴士。',
+  meta: '富国岛日落小镇烟花时间与演出时间：Symphony of the Sea 19:45、Kiss of the Sea 21:00 开始（截至 2026-11-07 的官方信息），附观演小贴士。',
   h1: '富国岛日落小镇演出时间表',
   lastChecked: '最后核实日期：2026-11-07',
   sourceNote: '信息来源：Sun World 官方预订网站及 Sunset Town 官方网站。演出时间可能调整，出行前请在官方预订页面查询所选日期的安排。',
