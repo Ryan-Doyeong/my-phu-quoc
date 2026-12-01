@@ -7,6 +7,8 @@ import { Logo } from '@/components/Logo'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { DirectoryBrowser } from '@/components/DirectoryBrowser'
 import { BankingDirectory } from '@/components/BankingDirectory'
+import { JsonLd } from '@/components/JsonLd'
+import { bankingDirectoryJsonLd, directoryJsonLd } from '@/lib/seo/directoryJsonld'
 import {
   DIRECTORY_CATEGORIES,
   DIRECTORY_CATEGORY_KEYS,
@@ -132,7 +134,12 @@ export async function renderDirectoryRoute(
     redirect(localePath(locale, '/activities'))
   }
   if (category === 'banking') {
-    return <BankingDirectory locale={locale} />
+    return (
+      <>
+        <JsonLd data={bankingDirectoryJsonLd(locale)} />
+        <BankingDirectory locale={locale} />
+      </>
+    )
   }
   if (!isDirectoryCategory(category)) notFound()
   const dict = getDictionary(locale)
@@ -260,6 +267,7 @@ export async function renderDirectoryRoute(
 
   return (
     <main className="directoryPage">
+      <JsonLd data={directoryJsonLd({ category, locale, items })} />
       <SiteHeader locale={locale} />
       <section
         className={`directoryHero categoryDirectoryHero theme-${theme}`}

@@ -1,4 +1,4 @@
-import { KEY_PAGES, SITE_CONTACT, SITE_NAME, SITE_TAGLINE, SUPPORTED_LANGUAGES, siteOrigin } from '@/lib/siteAgent'
+import { KEY_PAGES, KOREAN_KEY_PAGES, SITE_CONTACT, SITE_NAME, SITE_TAGLINE, SUPPORTED_LANGUAGES, siteOrigin } from '@/lib/siteAgent'
 
 export const dynamic = 'force-static'
 
@@ -11,6 +11,9 @@ export function GET() {
     '',
     '## Key pages',
     ...KEY_PAGES.map((p) => `- [${p.title}](${o}${p.path === '/' ? '' : p.path}): ${p.description}`),
+    '',
+    '## 한국어 핵심 페이지 (Korean)',
+    ...KOREAN_KEY_PAGES.map((p) => `- [${p.title}](${o}${p.path}): ${p.description}`),
     '',
     '## Machine-readable',
     `- [Sitemap](${o}/sitemap.xml)`,

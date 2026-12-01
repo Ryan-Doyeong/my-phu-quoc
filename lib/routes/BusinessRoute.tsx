@@ -420,57 +420,46 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
   const categoryGuide = !isNameOnly && !isDiningOrFood && !isKhem ? getKnowledgeGuideForBusiness(b, menuData) : null
   const reviewAnalysis = !isNameOnly ? analyzeGoogleReviews(b, locale) : null
 
-  const jsonLd: any = {
-    '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    name: businessDisplayName,
-  }
-  if (b.address) jsonLd.address = b.address
-  if (b.phone) jsonLd.telephone = b.phone
-  if (b.website_url) jsonLd.url = b.website_url
-  if (b.opening_hours && typeof b.opening_hours === 'object' && !Array.isArray(b.opening_hours)) {
-    const parsedHours: string[] = []
-    for (const [key, val] of Object.entries(b.opening_hours)) {
-      if (!val) continue
-      const k = key.trim()
-      const v = String(val).trim()
-      let candidate = ''
-
-      if (k.toLowerCase() === 'raw') {
-        candidate = v
-      } else {
-        const lowerK = k.toLowerCase()
-        let schemaDay = ''
-        if (lowerK.startsWith('mo')) schemaDay = 'Mo'
-        else if (lowerK.startsWith('tu')) schemaDay = 'Tu'
-        else if (lowerK.startsWith('we')) schemaDay = 'We'
-        else if (lowerK.startsWith('th')) schemaDay = 'Th'
-        else if (lowerK.startsWith('fr')) schemaDay = 'Fr'
-        else if (lowerK.startsWith('sa')) schemaDay = 'Sa'
-        else if (lowerK.startsWith('su')) schemaDay = 'Su'
-
-        if (schemaDay) candidate = `${schemaDay} ${v}`
-        else candidate = `${k} ${v}`
-      }
-
-      if (/^(Mo|Tu|We|Th|Fr|Sa|Su)/.test(candidate) && /\d{1,2}:\d{2}/.test(candidate)) {
-        parsedHours.push(candidate)
-      }
-    }
-    if (parsedHours.length > 0) {
-      jsonLd.openingHours = parsedHours
-    }
-  }
-
   const isHotel = b.category === 'hotel' || b.category === 'hotels'
   const hotelPriceRange = isHotel ? getHotelPriceRangeForBusiness(b) : undefined
 
+  const realPhotoUrl =
+    (Array.isArray(b.gallery_urls)
+      ? b.gallery_urls.find((u: string) => !isStockOrFallbackUrl(u))
+      : undefined) ||
+    (coverEntry?.image_url && !isStockOrFallbackUrl(coverEntry.image_url)
+      ? coverEntry.image_url
+      : undefined)
+
+  const jsonLdSource = regItem
+    ? {
+        ...b,
+        phone: b.phone || regItem.phone,
+        google_maps_url: b.google_maps_url || regItem.google_maps_url,
+        website_url: b.website_url || regItem.website_url,
+        facebook_url: b.facebook_url || (regItem as any).facebook_url,
+        instagram_url: b.instagram_url || regItem.instagram_url,
+        tiktok_url: b.tiktok_url || (regItem as any).tiktok_url,
+        hours: b.hours || (regItem as any).hours,
+        opening_hours: b.opening_hours || (regItem as any).opening_hours,
+        price_level: b.price_level ?? (regItem as any).price_level,
+      }
+    : b
+
+  const jsonLd = businessJsonLd({
+    b: jsonLdSource,
+    locale,
+    name: businessDisplayName,
+    description: !isNameOnly ? selectBusinessDescription(b, locale) || undefined : undefined,
+    imageUrl: realPhotoUrl,
+    priceRange: hotelPriceRange,
+    categoryLabel: catLabel,
+    homeLabel: dict.nav.home,
+  })
+
   return (
     <main className="businessDetailPage">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <SiteHeader locale={locale} />
       <section className="shell businessDetail">
         {(() => {

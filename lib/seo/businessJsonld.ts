@@ -7,37 +7,103 @@ const CUISINE: Record<string, string> = {
   seafood: 'Seafood',
   western: 'Western',
   international: 'International',
+  japanese: 'Japanese',
+  indian: 'Indian',
+  chinese: 'Chinese',
+  russian: 'Russian',
+  vegetarian: 'Vegetarian',
+  street_food: 'Street Food',
 }
 
 export function schemaTypeFor(category: string, subcategory?: string | null): string {
+  const cat = (category || '').toLowerCase()
   const sub = (subcategory || '').toLowerCase()
-  switch (category) {
+  switch (cat) {
     case 'dining':
-      return sub === 'cafe' ? 'CafeOrCoffeeShop' : 'Restaurant'
+      return 'Restaurant'
     case 'bars':
-      return sub === 'cafe' ? 'CafeOrCoffeeShop' : 'BarOrPub'
-    case 'hotels':
-      return 'LodgingBusiness'
+      return sub.includes('cafe') || sub.includes('coffee') ? 'CafeOrCoffeeShop' : 'BarOrPub'
     case 'wellness':
-      return 'HealthAndBeautyBusiness'
+      return 'DaySpa'
     case 'shopping':
       return 'Store'
+    case 'banking':
+      return sub === 'atm' || sub.includes('atm') ? 'AutomatedTeller' : 'FinancialService'
     default:
       return 'LocalBusiness'
   }
 }
 
+export function parseBusinessOpeningHours(b: any): string[] | undefined {
+  const parsed: string[] = []
+  if (b?.opening_hours && typeof b.opening_hours === 'object' && !Array.isArray(b.opening_hours)) {
+    for (const [key, val] of Object.entries(b.opening_hours)) {
+      if (!val) continue
+      const k = key.trim()
+      const v = String(val).trim()
+      let candidate = ''
+
+      if (k.toLowerCase() === 'raw') {
+        candidate = v
+      } else {
+        const lowerK = k.toLowerCase()
+        let schemaDay = ''
+        if (lowerK.startsWith('mo')) schemaDay = 'Mo'
+        else if (lowerK.startsWith('tu')) schemaDay = 'Tu'
+        else if (lowerK.startsWith('we')) schemaDay = 'We'
+        else if (lowerK.startsWith('th')) schemaDay = 'Th'
+        else if (lowerK.startsWith('fr')) schemaDay = 'Fr'
+        else if (lowerK.startsWith('sa')) schemaDay = 'Sa'
+        else if (lowerK.startsWith('su')) schemaDay = 'Su'
+
+        candidate = schemaDay ? `${schemaDay} ${v}` : `${k} ${v}`
+      }
+
+      if (/^(Mo|Tu|We|Th|Fr|Sa|Su)/.test(candidate) && /\d{1,2}:\d{2}/.test(candidate)) {
+        parsed.push(candidate)
+      }
+    }
+  }
+
+  if (parsed.length === 0 && typeof b?.hours === 'string') {
+    const raw = b.hours.trim()
+    if (raw && !/미확인|check-in|체크인/i.test(raw)) {
+      if (/^(24시간|연중무휴|24\s*hours)/i.test(raw)) {
+        parsed.push('Mo-Su 00:00-24:00')
+      } else {
+        const stripped = raw.replace(/\([^)]*\)/g, '').trim()
+        const re = /(\d{1,2}:\d{2})\s*[-–~]\s*(\d{1,2}:\d{2})/g
+        let m: RegExpExecArray | null
+        while ((m = re.exec(stripped)) !== null) {
+          parsed.push(`Mo-Su ${m[1]}-${m[2]}`)
+        }
+      }
+    }
+  }
+
+  return parsed.length > 0 ? parsed : undefined
+}
+
+function resolvePriceRange(priceLevel: unknown, fallback?: string): string | undefined {
+  if (typeof fallback === 'string' && fallback.trim()) return fallback.trim()
+  if (typeof priceLevel === 'string' && priceLevel.trim()) return priceLevel.trim()
+  if (typeof priceLevel === 'number' && Number.isFinite(priceLevel) && priceLevel >= 1 && priceLevel <= 5) {
+    return '$'.repeat(Math.round(priceLevel))
+  }
+  return undefined
+}
+
 /** Split a raw address string into a PostalAddress. Strips Vietnam / 베트남 and the locality tail. */
 export function buildPostalAddress(raw?: string | null) {
   if (!raw) return undefined
-  let addr = raw.replace(/베트남/g, '').replace(/\(.*?\)\s*$/, '').trim()
+  const addr = raw.replace(/베트남/g, '').replace(/\(.*?\)\s*$/, '').trim()
   const parts = addr.split(',').map((p) => p.trim()).filter(Boolean)
   let postalCode: string | undefined
   while (parts.length > 1) {
     const last = parts[parts.length - 1]
     const m = last.match(/(\d{5,6})\s*$/)
     if (/^(vietnam|việt nam)$/i.test(last)) { parts.pop(); continue }
-    if (/^(an giang|phú quốc|phu quoc|thành phố phú quốc)(\s+\d{5,6})?$/i.test(last)) {
+    if (/^(an giang|kiên giang|kien giang|phú quốc|phu quoc|tp\.?\s*phú quốc|thành phố phú quốc|đặc khu phú quốc)(\s+\d{5,6})?$/i.test(last)) {
       if (m) postalCode = m[1]
       parts.pop()
       continue
@@ -63,17 +129,27 @@ export function businessJsonLd(opts: {
   description?: string
   imageUrl?: string | null
   openingHours?: string[]
+  priceRange?: string
   categoryLabel: string
   homeLabel: string
 }) {
   const { b, locale, name } = opts
   const pageUrl = localeUrl(locale, `/business/${b.slug}`)
-  const lat = Number(b.lat ?? b.latitude)
-  const lng = Number(b.lng ?? b.longitude)
-  const hasGeo = b.lat != null && b.lng != null && Number.isFinite(lat) && Number.isFinite(lng)
-  const sameAs = [b.website_url, b.facebook_url, b.instagram_url, b.tiktok_url]
-    .filter((u): u is string => typeof u === 'string' && /^https?:\/\//i.test(u))
+  const rawLat = b.lat ?? b.latitude
+  const rawLng = b.lng ?? b.longitude
+  const lat = rawLat != null && rawLat !== '' ? Number(rawLat) : NaN
+  const lng = rawLng != null && rawLng !== '' ? Number(rawLng) : NaN
+  const hasGeo = Number.isFinite(lat) && Number.isFinite(lng)
+  const sameAs = Array.from(
+    new Set(
+      [b.google_maps_url, b.website_url, b.facebook_url, b.instagram_url, b.tiktok_url].filter(
+        (u): u is string => typeof u === 'string' && /^https?:\/\//i.test(u.trim())
+      ).map((u) => u.trim())
+    )
+  )
   const cuisine = b.category === 'dining' ? CUISINE[String(b.subcategory || '').toLowerCase()] : undefined
+  const openingHours = opts.openingHours ?? parseBusinessOpeningHours(b)
+  const priceRange = resolvePriceRange(b.price_level, opts.priceRange)
   const node = {
     '@type': schemaTypeFor(b.category, b.subcategory),
     '@id': `${pageUrl}#business`,
@@ -84,8 +160,9 @@ export function businessJsonLd(opts: {
     telephone: b.phone || undefined,
     address: buildPostalAddress(b.address),
     geo: hasGeo ? { '@type': 'GeoCoordinates', latitude: lat, longitude: lng } : undefined,
-    hasMap: b.google_maps_url || undefined,
-    openingHours: opts.openingHours,
+    priceRange,
+    hasMap: typeof b.google_maps_url === 'string' && /^https?:\/\//i.test(b.google_maps_url) ? b.google_maps_url : undefined,
+    openingHours,
     servesCuisine: cuisine,
     sameAs,
     inLanguage: inLanguage(locale),

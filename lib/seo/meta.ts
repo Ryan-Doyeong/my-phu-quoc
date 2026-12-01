@@ -218,6 +218,46 @@ export const NEWS_TITLE: L = {
   vi: 'Tin tức, sự kiện & cẩm nang địa phương Sunset Town Phú Quốc | My Phu Quoc',
 }
 
+export const ACTIVITIES_TITLE: L = {
+  en: 'Phu Quoc South Activities & Tours with Prices: Island Hopping, Yachts, Cable Car | My Phu Quoc',
+  ko: '푸꾸옥 남부 액티비티·투어 가격 비교: 호핑투어·요트·케이블카 | 마이 푸꾸옥',
+  zh: '富国岛南部活动与行程价格比较：跳岛游·游艇·跨海缆车 | My Phu Quoc',
+  ru: 'Экскурсии и развлечения на юге Фукуока с ценами: острова, яхты, канатная дорога | My Phu Quoc',
+  ja: 'フーコック南部アクティビティ・ツアー料金比較：ホッピング・ヨット・ケーブルカー | My Phu Quoc',
+  hi: 'दक्षिण फू क्वोक गतिविधियाँ और टूर कीमतें: आइलैंड हॉपिंग, यॉट, केबल कार | My Phu Quoc',
+  vi: 'Hoạt động & Tour Nam Phú Quốc kèm giá: Tour đảo, du thuyền, cáp treo | My Phu Quoc',
+}
+
+export const ACTIVITIES_DESCRIPTION: L = {
+  en: 'Compare Sunset Town Phu Quoc & south island activities with VND prices: 3-island & 4-island hopping, private yachts, Hon Thom cable car and fishing.',
+  ko: '푸꾸옥 선셋타운·남부 액티비티와 투어 VND 공시가 비교: 남부 3섬·4섬 호핑투어, 프라이빗 요트, 혼똠섬 케이블카, 낚시 투어 안내.',
+  zh: '富国岛日落小镇及南部活动与行程越南盾价格比较：3岛·4岛跳岛浮潜、私人游艇、香岛跨海缆车与海钓体验。',
+  ru: 'Сансет Таун Фукуок и южные экскурсии с ценами в VND: снорклинг на 3–4 островах, аренда яхт, канатная дорога на Хон Тхом и рыбалка.',
+  ja: 'フーコック サンセットタウン・南部のアクティビティ料金比較（VND）：3島・4島ホッピング、貸切ヨット、ホントム島ケーブルカー、釣りツアー。',
+  hi: 'सनसेट टाउन फू क्वोक और दक्षिण द्वीप की गतिविधियाँ VND कीमतों के साथ: 3-4 द्वीप हॉपिंग, प्राइवेट यॉट, हॉन थॉम केबल कार और फ़िशिंग टूर।',
+  vi: 'So sánh giá VND các hoạt động và tour tại Sunset Town Phú Quốc: tour 3-4 đảo, du thuyền riêng, cáp treo Hòn Thơm và câu cá.',
+}
+
+export const EMERGENCY_TITLE: L = {
+  en: 'Sunset Town Phu Quoc Hospitals, Pharmacies & Emergency Contacts | My Phu Quoc',
+  ko: '푸꾸옥 선셋타운 병원·약국·응급 연락처 안내 | 마이 푸꾸옥',
+  zh: '富国岛日落小镇医院·药房·紧急联系方式指南 | My Phu Quoc',
+  ru: 'Больницы, аптеки и экстренные контакты в Сансет Таун Фукуок | My Phu Quoc',
+  ja: 'フーコック サンセットタウンの病院・薬局・緊急連絡先案内 | My Phu Quoc',
+  hi: 'सनसेट टाउन फू क्वोक अस्पताल, फ़ार्मेसी और आपातकालीन संपर्क | My Phu Quoc',
+  vi: 'Bệnh viện, nhà thuốc & liên hệ khẩn cấp tại Sunset Town Phú Quốc | My Phu Quoc',
+}
+
+export const EMERGENCY_DESCRIPTION: L = {
+  en: 'Sunset Town Phu Quoc & An Thoi emergency guide: 115 ambulance, 113 police, 114 fire, nearby hospitals, clinics, pharmacies, phone numbers and map pins.',
+  ko: '푸꾸옥 선셋타운·안터이 병원·의원·약국 위치와 전화번호, 베트남 응급번호(115 구급·113 경찰·114 소방) 및 푸꾸옥 주요 병원 안내.',
+  zh: '富国岛日落小镇与安泰医院、诊所、药房地址和电话，以及越南紧急号码（115急救·113报警·114火警）与主要医院信息。',
+  ru: 'Сансет Таун Фукуок и Ан Тхой: экстренные номера (115 скорая, 113 полиция, 114 пожарная), ближайшие больницы, клиники, аптеки и контакты.',
+  ja: 'フーコック サンセットタウン・アントイの病院・クリニック・薬局の場所と電話番号、ベトナム緊急番号（115救急・113警察・114消防）案内。',
+  hi: 'सनसेट टाउन फू क्वोक व आन थोई के अस्पताल, क्लिनिक, फ़ार्मेसी और वियतनाम आपातकालीन नंबर (115 एम्बुलेंस, 113 पुलिस, 114 फायर) की जानकारी।',
+  vi: 'Hướng dẫn khẩn cấp tại Sunset Town Phú Quốc & An Thới: số 115 cấp cứu, 113 công an, 114 cứu hỏa, bệnh viện, phòng khám và nhà thuốc gần nhất.',
+}
+
 /** Keep the real description first and append the keyword if it is missing (total <= max). */
 export function withKeywordSuffix(desc: string, keyword: string, max = 155): string {
   const d = (desc || '').replace(/\s+/g, ' ').trim()

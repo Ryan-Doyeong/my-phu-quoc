@@ -1,6 +1,11 @@
 import { MetadataRoute } from 'next'
 import { createPublicClient } from '@/lib/supabase/public'
-import { DIRECTORY_CATEGORY_KEYS, getCategoryPublishedCount, HIDDEN_BUSINESS_SLUGS } from '@/lib/directory'
+import {
+  DIRECTORY_CATEGORY_KEYS,
+  getCategoryPublishedCount,
+  getPublishedRegistryBusinesses,
+  HIDDEN_BUSINESS_SLUGS,
+} from '@/lib/directory'
 import { PUBLISHED_EVENTS } from '@/lib/eventSamples'
 import { storyAvailableLocales } from '@/lib/i18n/dictionaries'
 import { LOCALES, buildAlternates, localeUrl, type Locale } from '@/lib/i18n/config'
@@ -21,6 +26,7 @@ const STATIC_PATH_LASTMOD: Record<string, Date> = {
   '/buggy-tour': new Date('2026-11-22T00:00:00Z'),
   '/itineraries': new Date('2026-11-22T00:00:00Z'),
   '/map': new Date('2026-11-15T00:00:00Z'),
+  '/emergency': new Date('2026-12-01T00:00:00Z'),
   '/activities': new Date('2026-11-19T00:00:00Z'),
   '/news': new Date('2026-11-16T00:00:00Z'),
   '/events': new Date('2026-11-19T00:00:00Z'),
@@ -38,6 +44,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/buggy-tour',
     '/itineraries',
     '/map',
+    '/emergency',
     ...DIRECTORY_CATEGORY_KEYS.filter((key) => key !== 'hotels' && getCategoryPublishedCount(key) > 0).map((key) =>
       key === 'activities' ? '/activities' : `/directory/${key}`
     ),
@@ -48,6 +55,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ]
 
   const routes: MetadataRoute.Sitemap = []
+  const seenBusinessSlugs = new Set<string>()
 
   // 1) Static & Category routes exist in all active locales (6 locales; /vi temporarily hidden)
   for (const barePath of staticPaths) {
@@ -82,6 +90,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         if (bSlug === "l-a-hillside-aparment-sunset-town-phu-quoc") bSlug = "l-a-hillside-apartment-sunset-town-phu-quoc"
         if (bSlug === "sunset-place-9") bSlug = "solana-spa-sunset-town-phu-quoc"
         if (bSlug && !HIDDEN_BUSINESS_SLUGS.has(bSlug)) {
+          if (seenBusinessSlugs.has(bSlug)) return
+          seenBusinessSlugs.add(bSlug)
           const barePath = `/business/${bSlug}`
           const lastModified = b.updated_at ? new Date(b.updated_at) : DEFAULT_STATIC_LASTMOD
           const alternates = buildAlternates(barePath, LOCALES)
@@ -195,6 +205,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   } catch (error) {
     console.error('Sitemap generation error, falling back to static routes:', error)
+  }
+
+  // 2b) 레지스트리(businesses-registry.json, khem-beach-businesses.json) 전용 공개 업체 병합
+  // Supabase businesses 테이블에 없는 켐비치·신규 선셋타운 공개 업체를 lib/directory.ts와 동일 기준으로 포함
+  for (const b of getPublishedRegistryBusinesses()) {
+    if (b.category === 'hotels' || b.category === 'activities') continue
+    if (!b.slug || HIDDEN_BUSINESS_SLUGS.has(b.slug) || seenBusinessSlugs.has(b.slug)) continue
+    seenBusinessSlugs.add(b.slug)
+    const barePath = `/business/${b.slug}`
+    const rawDate = b.updated_at || b.verified_at || b.rating_check_date
+    const parsedDate = rawDate ? new Date(rawDate) : null
+    const lastModified =
+      parsedDate && !Number.isNaN(parsedDate.getTime()) ? parsedDate : DEFAULT_STATIC_LASTMOD
+    const alternates = buildAlternates(barePath, LOCALES)
+    for (const loc of LOCALES) {
+      routes.push({
+        url: localeUrl(loc, barePath),
+        lastModified,
+        alternates: {
+          languages: alternates.languages,
+        },
+      })
+    }
   }
 
   return routes

@@ -31,16 +31,32 @@ export const KEY_PAGES: { path: string; title: string; description: string }[] =
   { path: '/', title: 'Home', description: 'Overview of Sunset Town and Khem Beach travel info' },
   { path: '/zones/sunset-town', title: 'Sunset Town guide', description: 'Zone guide, map and top attractions of Sunset Town' },
   { path: '/zones/khem-beach', title: 'Khem Beach guide', description: 'Resorts and beach pubs on Khem Beach' },
+  { path: '/sunset-town-shows', title: 'Sunset Town shows', description: 'Kiss of the Sea, Symphony of the Sea, and nightly fireworks show guide' },
   { path: '/hotels', title: 'Hotels', description: 'Curated Sunset Town and Khem Beach hotels with price tiers and Agoda booking links' },
   { path: '/directory/dining', title: 'Dining', description: 'Restaurants in Sunset Town with menus' },
   { path: '/directory/bars', title: 'Cafes & bars', description: 'Cafes, bars and beach pubs' },
   { path: '/activities', title: 'Activities', description: 'Yacht, hopping and partner tours with listed VND prices' },
+  { path: '/itineraries', title: 'Itineraries', description: 'Curated South Phu Quoc travel itineraries for couples, families, and groups' },
   { path: '/map', title: 'Town map', description: 'Interactive Sunset Town map with 12 key attractions' },
+  { path: '/emergency', title: 'Emergency guide', description: 'Hospitals, clinics, pharmacies, and Vietnam emergency numbers near Sunset Town' },
   { path: '/news', title: 'News', description: 'Phu Quoc news' },
   { path: '/events', title: 'Events', description: 'Sunset Town events and shows' },
   { path: '/about', title: 'About', description: 'About My Phu Quoc, editorial principles' },
   { path: '/contact', title: 'Contact', description: 'Email, phone and WhatsApp' },
   { path: '/terms', title: 'Terms & disclaimer', description: 'Terms of use and booking disclaimer' },
+]
+
+export const KOREAN_KEY_PAGES: { path: string; title: string; description: string }[] = [
+  { path: '/ko', title: '홈 (한국어)', description: '푸꾸옥 선셋타운·켐비치 남부 여행 종합 가이드 홈' },
+  { path: '/ko/zones/sunset-town', title: '선셋타운 가이드', description: '푸꾸옥 선셋타운 구역 소개·주요 명소·이동 팁' },
+  { path: '/ko/sunset-town-shows', title: '선셋타운 쇼·불꽃놀이', description: '키스 오브 더 씨·심포니 오브 더 씨·불꽃쇼 공연 일정과 관람 안내' },
+  { path: '/ko/hotels', title: '호텔·리조트', description: '선셋타운·켐비치 호텔·리조트 가격대 비교 및 예약 링크' },
+  { path: '/ko/directory/dining', title: '맛집·식당', description: '선셋타운·켐비치 해산물·베트남 요리·한식 식당과 메뉴 안내' },
+  { path: '/ko/activities', title: '액티비티·투어', description: '푸꾸옥 남부 호핑투어·프라이빗 요트·혼똠섬 케이블카 가격 비교' },
+  { path: '/ko/itineraries', title: '추천 여행 일정', description: '커플·가족·친구 여행 스타일별 푸꾸옥 남부 추천 코스' },
+  { path: '/ko/map', title: '선셋타운 지도', description: '키스브릿지·시계탑·케이블카역 등 선셋타운 12대 명소 인터랙티브 지도' },
+  { path: '/ko/emergency', title: '병원·약국·응급 안내', description: '선셋타운·안터이 병원·의원·약국 위치와 베트남 응급 연락처 안내' },
+  { path: '/ko/news', title: '푸꾸옥 뉴스·가이드', description: '푸꾸옥 현지 뉴스·생활 가이드·최신 소식' },
 ]
 
 export const SUPPORTED_LANGUAGES = ['en', 'ko', 'zh', 'ru', 'ja', 'hi']

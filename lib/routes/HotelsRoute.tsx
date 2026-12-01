@@ -1,8 +1,11 @@
 import type { Metadata } from 'next'
 import { getAllHotels } from '@/lib/hotels'
 import { HotelsPage } from '@/components/HotelsPage'
+import { JsonLd } from '@/components/JsonLd'
 import { buildAlternates, localeUrl, type Locale } from '@/lib/i18n/config'
+import { getDictionary } from '@/lib/i18n/dictionaries'
 import { HOTEL_TRANSLATIONS, localizeHotel } from '@/lib/i18n/hotelTranslations'
+import { hotelsJsonLd } from '@/lib/seo/hotelsJsonld'
 
 const HOTELS_SEO: Partial<Record<Locale, { title: string; description: string }>> = {
   ko: {
@@ -50,5 +53,12 @@ export function generateHotelsMetadata(locale: Locale = 'en'): Metadata {
 
 export function renderHotelsRoute(locale: Locale = 'en') {
   const hotels = getAllHotels().map(h => localizeHotel(h, locale))
-  return <HotelsPage hotels={hotels} locale={locale} />
+  const t = HOTEL_TRANSLATIONS[locale] || HOTEL_TRANSLATIONS.en
+  const dict = getDictionary(locale)
+  return (
+    <>
+      <JsonLd data={hotelsJsonLd(locale, undefined, t.pageTitle, dict.nav.home)} />
+      <HotelsPage hotels={hotels} locale={locale} />
+    </>
+  )
 }

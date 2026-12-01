@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { TourLandingPage } from '@/components/TourLandingPage'
+import { JsonLd } from '@/components/JsonLd'
 import {
   buildAlternates,
   localeUrl,
@@ -9,6 +10,7 @@ import {
 import { getDictionary } from '@/lib/i18n/dictionaries'
 import { SITE_URL } from '@/lib/supabase/config'
 import { VEHICLE_FARES } from '@/lib/vehiclePricing'
+import { buggyTourJsonLd, taxiTourJsonLd } from '@/lib/seo/toursJsonld'
 
 function getAirportToSouthFareFormatted(seats: 4 | 7 | 16): string {
   const row = VEHICLE_FARES.find((f) => f.seats === seats)
@@ -82,5 +84,10 @@ export function generateTourMetadata(
 }
 
 export function renderTourRoute(type: 'buggy' | 'taxi', locale: Locale = 'en') {
-  return <TourLandingPage type={type} locale={locale} />
+  return (
+    <>
+      <JsonLd data={type === 'buggy' ? buggyTourJsonLd(locale) : taxiTourJsonLd(locale)} />
+      <TourLandingPage type={type} locale={locale} />
+    </>
+  )
 }
