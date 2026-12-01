@@ -216,7 +216,7 @@ const EN_PILLAR: SunsetTownPillarContent = {
   eyebrow: 'SUNSET TOWN COMPLETE GUIDE · VERIFIED 2026-12',
   introTitle: 'Everything You Need to Plan Your Sunset Town Visit',
   introNote:
-    'This pillar guide compiles official Sun World and Vietcombank information verified in November–December 2026, measured restaurant menus, and real traveler reviews on My Phu Quoc. Schedules and fares may change seasonally, so confirm live details on official channels before visiting.',
+    'This guide compiles official Sun World and Vietcombank information verified in November–December 2026, measured restaurant menus, and real traveler reviews on My Phu Quoc. Schedules and fares may change seasonally, so confirm live details on official channels before visiting.',
   tocTitle: 'Jump to a Section',
   relatedLinksLabel: 'Detailed Guides & Tools',
   sections: [
@@ -286,7 +286,7 @@ const EN_PILLAR: SunsetTownPillarContent = {
       heading: 'How to Choose Restaurants & Dining in Sunset Town',
       paragraphs: [
         'Our Sunset Town dining directory lists 50 published venues across seafood, Vietnamese, Korean, Western/Italian, Indian, and casual dining. Key clusters include Venice Street near the cable car station, sea-facing Amalfi and Positano streets, New Boulevard for spacious dining halls, and VUI-Fest Night Market for open-air stalls.',
-        'Based on our verified menu registry (Grade A/B) and estimated ranges (Grade C), Vietnamese eateries typically run 40,000–499,000 VND (e.g., Phở Thìn Phú Quốc beef pho from 75,000₫), seafood spots 30,000–790,000 VND plus live seafood at market rate (e.g., Thuan Kieu 2 herring salad 150,000₫; The Gangs Sunset fried rice 156,600₫), Korean venues 100,000–450,000 VND (e.g., Sunset Bunsik gimbap 100,000₫), and family casual restaurants 85,000–690,000 VND (e.g., MEDITERRAN pizza 219,000₫–289,000₫ tax included; Caveman Smoked Ribs half rack 378,000₫).',
+        'Based on menu prices My Phu Quoc has checked and estimated ranges, Vietnamese eateries typically run 40,000–499,000 VND (e.g., Phở Thìn Phú Quốc beef pho from 75,000₫), seafood spots 30,000–790,000 VND plus live seafood at market rate (e.g., Thuan Kieu 2 herring salad 150,000₫; The Gangs Sunset fried rice 156,600₫), Korean venues 100,000–450,000 VND (e.g., Sunset Bunsik gimbap 100,000₫), and family casual restaurants 85,000–690,000 VND (e.g., MEDITERRAN pizza 219,000₫–289,000₫ tax included; Caveman Smoked Ribs half rack 378,000₫).',
         'Before ordering, check whether VAT and service charges are included (MEDITERRAN includes tax and service, while Caveman may add 8% food VAT and 10% alcohol VAT), verify live seafood weight, and bring VND cash for night market stalls and small eateries.',
       ],
       links: [
