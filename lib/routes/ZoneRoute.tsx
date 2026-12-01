@@ -5,6 +5,8 @@ import type { Metadata } from 'next'
 import { Logo } from '@/components/Logo'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { SunsetTownMap } from '@/components/SunsetTownMapClient'
+import { SunsetTownPillarSection } from '@/components/SunsetTownPillarSection'
+import { SUNSET_TOWN_SEO } from '@/lib/seo/sunsetTownPillarData'
 import {
   MAIN_ZONES,
   SUNSET_BEACH_NOTICE_TEXT,
@@ -190,9 +192,11 @@ export async function generateZoneMetadata(
       : tUi(rawEnTitle, locale)
 
   const khemSeo = slug === 'khem-beach' ? KHEM_BEACH_SEO[locale] : undefined
-  const titleText = khemSeo ? khemSeo.title : defaultTitle
-  const title = khemSeo ? { absolute: khemSeo.title } : defaultTitle
-  const description = khemSeo ? khemSeo.description : summary
+  const sunsetSeo = slug === 'sunset-town' ? SUNSET_TOWN_SEO[locale] : undefined
+  const zoneSeo = khemSeo ?? sunsetSeo
+  const titleText = zoneSeo ? zoneSeo.title : defaultTitle
+  const title = zoneSeo ? { absolute: zoneSeo.title } : defaultTitle
+  const description = zoneSeo ? zoneSeo.description : summary
 
   const barePath = `/zones/${slug}`
   const canonicalUrl = localeUrl(locale, barePath)
@@ -433,6 +437,11 @@ export async function renderZoneRoute(slug: string, locale: Locale = 'en') {
                 </Link>
               </div>
             </div>
+
+            {/* Section 5: Sunset Town Pillar Guide (ko & en only) */}
+            {isSunset && (locale === 'ko' || locale === 'en') && (
+              <SunsetTownPillarSection locale={locale} />
+            )}
 
           </div>
         </div>
