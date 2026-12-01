@@ -27,6 +27,23 @@ const STATIC_PATH_LASTMOD: Record<string, Date> = {
   '/about': new Date('2026-10-29T00:00:00Z'),
 }
 
+// SEO P3: 내부 링크가 전혀 없는 완전 고아 banking(환전·ATM) /business/* 9곳(×6언어 = 54 URL) 사이트맵 제외.
+// /directory/banking 허브 페이지는 외부 Google Maps 링크만 제공하므로 아래 개별 상세 페이지는 사이트 내 내부 링크가 0건임.
+// 실제 /business/[slug] 페이지는 삭제·noindex 하지 않고 그대로 접속 가능 상태를 유지하며,
+// 허브(/directory/banking)는 staticPaths에 그대로 유지한다.
+// 제외 기준: category === 'banking' 또는 아래 9개 공개 banking 슬러그
+const EXCLUDED_ORPHAN_BANKING_SLUGS = new Set([
+  'atm-vietcombank-bidv-atm',
+  'bidv-atm-machine',
+  'exchange-money-sol-cosy-phu-quoc',
+  'exmoney-sunset-town-currency-exchange',
+  'g-g-money-exchange-sunset-town',
+  'mb-atm-nop-rut-tien',
+  'money-exchange-sunset-town',
+  'sunsettown-exchange',
+  'vietinbank-atm',
+])
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPaths = [
     '/',
@@ -76,12 +93,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (businesses) {
       businesses.forEach((b: any) => {
         // 사장님 지시: 호텔 카테고리 개별 업체 상세 페이지 및 개별 액티비티 15곳은 사이트맵에서 제외
-        if (b.category === 'hotels' || b.category === 'activities') return
+        // + SEO P3: 내부 링크가 전혀 없는 완전 고아 banking(환전·ATM) /business/* 9곳(×6언어 = 54 URL) 사이트맵 제외
+        if (b.category === 'hotels' || b.category === 'activities' || b.category === 'banking') return
         let bSlug = b.slug
         if (bSlug === "sunset-house-phu-quoc-buggy-sevices") bSlug = "sunset-house-phu-quoc-buggy-services"
         if (bSlug === "l-a-hillside-aparment-sunset-town-phu-quoc") bSlug = "l-a-hillside-apartment-sunset-town-phu-quoc"
         if (bSlug === "sunset-place-9") bSlug = "solana-spa-sunset-town-phu-quoc"
-        if (bSlug && !HIDDEN_BUSINESS_SLUGS.has(bSlug)) {
+        if (bSlug && !HIDDEN_BUSINESS_SLUGS.has(bSlug) && !EXCLUDED_ORPHAN_BANKING_SLUGS.has(bSlug)) {
           const barePath = `/business/${bSlug}`
           const lastModified = b.updated_at ? new Date(b.updated_at) : DEFAULT_STATIC_LASTMOD
           const alternates = buildAlternates(barePath, LOCALES)
