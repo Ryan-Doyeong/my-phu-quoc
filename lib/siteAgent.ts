@@ -25,7 +25,7 @@ export const CONTENT_SIGNAL = 'search=yes, ai-input=yes, ai-train=no'
  * 공식 SNS·디렉터리 프로필 URL (JSON-LD sameAs).
  * 확인된 마이푸꾸옥 공식 계정만 넣을 것 — 미확인 URL을 추측해서 넣지 않는다.
  */
-export const SAME_AS_PROFILES: string[] = []
+export const SAME_AS_PROFILES: string[] = ['https://www.instagram.com/my_phu_quoc/']
 
 export const KEY_PAGES: { path: string; title: string; description: string }[] = [
   { path: '/', title: 'Home', description: 'Overview of Sunset Town and Khem Beach travel info' },
@@ -36,6 +36,7 @@ export const KEY_PAGES: { path: string; title: string; description: string }[] =
   { path: '/directory/dining', title: 'Dining', description: 'Restaurants in Sunset Town with menus' },
   { path: '/directory/bars', title: 'Cafes & bars', description: 'Cafes, bars and beach pubs' },
   { path: '/activities', title: 'Activities', description: 'Yacht, hopping and partner tours with listed VND prices' },
+  { path: '/faq', title: 'Phu Quoc travel FAQ', description: 'Short, dated answers to the most-asked Phu Quoc questions, each linked to its source guide' },
   { path: '/itineraries', title: 'Itineraries', description: 'Curated South Phu Quoc travel itineraries for couples, families, and groups' },
   { path: '/map', title: 'Town map', description: 'Interactive Sunset Town map with 12 key attractions' },
   { path: '/emergency', title: 'Emergency guide', description: 'Hospitals, clinics, pharmacies, and Vietnam emergency numbers near Sunset Town' },
@@ -53,6 +54,7 @@ export const KOREAN_KEY_PAGES: { path: string; title: string; description: strin
   { path: '/ko/hotels', title: '호텔·리조트', description: '선셋타운·켐비치 호텔·리조트 가격대 비교 및 예약 링크' },
   { path: '/ko/directory/dining', title: '맛집·식당', description: '선셋타운·켐비치 해산물·베트남 요리·한식 식당과 메뉴 안내' },
   { path: '/ko/activities', title: '액티비티·투어', description: '푸꾸옥 남부 호핑투어·프라이빗 요트·혼똠섬 케이블카 가격 비교' },
+  { path: '/ko/faq', title: '푸꾸옥 여행 자주 묻는 질문', description: '공연 시간·케이블카·공항 이동·환전·숙소 등 자주 묻는 질문의 짧은 답과 출처 가이드' },
   { path: '/ko/itineraries', title: '추천 여행 일정', description: '커플·가족·친구 여행 스타일별 푸꾸옥 남부 추천 코스' },
   { path: '/ko/map', title: '선셋타운 지도', description: '키스브릿지·시계탑·케이블카역 등 선셋타운 12대 명소 인터랙티브 지도' },
   { path: '/ko/emergency', title: '병원·약국·응급 안내', description: '선셋타운·안터이 병원·의원·약국 위치와 베트남 응급 연락처 안내' },

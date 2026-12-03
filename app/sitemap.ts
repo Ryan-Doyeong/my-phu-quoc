@@ -9,6 +9,7 @@ import {
 import { PUBLISHED_EVENTS } from '@/lib/eventSamples'
 import { storyAvailableLocales } from '@/lib/i18n/dictionaries'
 import { LOCALES, buildAlternates, localeUrl, type Locale } from '@/lib/i18n/config'
+import { FAQ_BARE_PATH, FAQ_LOCALES, travelFaqUpdated } from '@/lib/seo/travelFaqData'
 
 // Rebuild hourly so newly published stories appear without a redeploy
 export const revalidate = 0
@@ -68,6 +69,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         alternates: {
           languages: alternates.languages,
         },
+      })
+    }
+  }
+
+  // 1-b) FAQ 허브: 가이드 원문이 있는 en·ko만 (다른 언어 주소는 /faq 로 영구 이동)
+  {
+    const alternates = buildAlternates(FAQ_BARE_PATH, FAQ_LOCALES)
+    for (const loc of FAQ_LOCALES) {
+      routes.push({
+        url: localeUrl(loc, FAQ_BARE_PATH),
+        lastModified: new Date(`${travelFaqUpdated(loc)}T00:00:00Z`),
+        alternates: { languages: alternates.languages },
       })
     }
   }

@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { inLanguage, organizationRef } from '@/lib/seo/jsonld'
 import { SiteHeader } from '@/components/SiteHeader'
 import { notFound, redirect } from 'next/navigation'
 import type { Metadata } from 'next'
@@ -256,11 +257,12 @@ export async function renderArticleRoute(
 
   const articleLd: any = {
     '@context': 'https://schema.org',
-    '@type': x.content_type === 'news' || x.content_type === 'guide' ? 'NewsArticle' : 'Article',
+    // 가이드는 시의성 기사가 아니라 상시 정보이므로 Article (뉴스만 NewsArticle)
+    '@type': x.content_type === 'news' ? 'NewsArticle' : 'Article',
     headline: x.title,
-    inLanguage: isUntranslatedFallback ? 'en' : locale,
-    author: { '@type': 'Organization', name: 'My Phu Quoc' },
-    publisher: { '@type': 'Organization', name: 'My Phu Quoc' },
+    inLanguage: isUntranslatedFallback ? 'en' : inLanguage(locale),
+    author: organizationRef(),
+    publisher: organizationRef(),
     mainEntityOfPage: articleUrl,
   }
   if (x.seo_description || x.excerpt) articleLd.description = x.seo_description || x.excerpt
