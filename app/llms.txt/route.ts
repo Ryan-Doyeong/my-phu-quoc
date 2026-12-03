@@ -1,6 +1,11 @@
+import travelGuidesP1 from '@/data/travel-guides-p1-20261201.json'
+import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
 import { KEY_PAGES, KOREAN_KEY_PAGES, SITE_CONTACT, SITE_NAME, SITE_TAGLINE, SUPPORTED_LANGUAGES, siteOrigin } from '@/lib/siteAgent'
 
 export const dynamic = 'force-static'
+
+/** 게시된 실용 가이드(en·ko 원문) */
+const GUIDE_PAGES = [...travelGuidesP1, ...travelGuidesP2].filter((g) => g.status === 'published')
 
 export function GET() {
   const o = siteOrigin()
@@ -12,10 +17,17 @@ export function GET() {
     '## Key pages',
     ...KEY_PAGES.map((p) => `- [${p.title}](${o}${p.path === '/' ? '' : p.path}): ${p.description}`),
     '',
+    '## Travel guides (dated facts: prices, hours, transport)',
+    ...GUIDE_PAGES.map((g) => `- [${g.title_en}](${o}/news/${g.slug}): ${g.excerpt}`),
+    '',
     '## 한국어 핵심 페이지 (Korean)',
     ...KOREAN_KEY_PAGES.map((p) => `- [${p.title}](${o}${p.path}): ${p.description}`),
     '',
+    '## 한국어 여행 가이드 (Korean guides)',
+    ...GUIDE_PAGES.map((g) => `- [${g.title_ko}](${o}/ko/news/${g.slug}): ${g.excerpt_ko}`),
+    '',
     '## Machine-readable',
+    `- [Full facts for AI answers (all FAQ answers with sources)](${o}/llms-full.txt)`,
     `- [Sitemap](${o}/sitemap.xml)`,
     `- Markdown: request any page with \`Accept: text/markdown\``,
     `- [MCP server card](${o}/.well-known/mcp/server-card.json)`,

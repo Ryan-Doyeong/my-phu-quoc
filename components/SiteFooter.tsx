@@ -51,6 +51,7 @@ export function SiteFooter() {
         <Link href={localePath(locale, '/news')}>{dict.nav.news}</Link>
         <Link href={localePath(locale, '/events')}>{dict.nav.events}</Link>
         <Link href={localePath(locale, '/sunset-town-shows')}>{SHOWS_LABEL[locale] || SHOWS_LABEL.en}</Link>
+        <Link href={locale === 'ko' ? localePath('ko', '/faq') : '/faq'}>{locale === 'ko' ? '자주 묻는 질문' : 'Travel FAQ'}</Link>
         <Link href={localePath(locale, '/about')}>{dict.nav.about || 'About'}</Link>
         <Link href={localePath(locale, '/contact')}>{locale === 'ko' ? '문의하기' : 'Contact'}</Link>
         <Link href={localePath(locale, '/terms')}>{locale === 'ko' ? '이용약관' : 'Terms'}</Link>
