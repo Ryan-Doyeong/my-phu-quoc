@@ -16,6 +16,28 @@ export const SITE_CONTACT = {
 } as const
 
 /**
+ * 오프라인 서비스 데스크 (구글 비즈니스 프로필과 이름·주소·전화·시간을 똑같이 유지할 것).
+ * The Room Hotel(65 Đường Venice) 로비에 있는 마이푸꾸옥 여행 데스크. 응대 매일 08:00~21:00.
+ */
+export const SITE_DESK = {
+  name: 'My Phu Quoc Travel Desk',
+  streetAddress: '65 Đường Venice',
+  addressDetail: 'The Room Hotel lobby',
+  locality: 'Phú Quốc',
+  region: 'An Giang',
+  postalCode: '92513',
+  country: 'VN',
+  latitude: 10.0320914,
+  longitude: 104.0043098,
+  opens: '08:00',
+  closes: '21:00',
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=10.0320914%2C104.0043098',
+} as const
+
+/** 한 줄 주소 (화면 표시용) */
+export const SITE_DESK_ADDRESS_LINE = `${SITE_DESK.streetAddress} (${SITE_DESK.addressDetail}), Sunset Town, ${SITE_DESK.locality}, ${SITE_DESK.region} ${SITE_DESK.postalCode}, Vietnam`
+
+/**
  * Content-Signal (https://contentsignals.org): search / ai-input / ai-train
  * 기본값: 검색·AI 답변 인용은 허용, AI 학습은 거부. (정책 결정은 사이트 운영자 몫)
  */

@@ -4,7 +4,9 @@ import type { Metadata } from 'next'
 import { Logo } from '@/components/Logo'
 import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { buildAlternates, localePath, localeUrl, ogLocaleFor, type Locale } from '@/lib/i18n/config'
-import { SITE_CONTACT } from '@/lib/siteAgent'
+import { SITE_CONTACT, SITE_DESK, SITE_DESK_ADDRESS_LINE } from '@/lib/siteAgent'
+import { JsonLd } from '@/components/JsonLd'
+import { graph, travelDeskJsonLd } from '@/lib/seo/jsonld'
 
 type Page = 'contact' | 'terms'
 
@@ -18,6 +20,12 @@ const TEXT = {
       email: 'Email',
       phone: 'Phone',
       whatsapp: 'WhatsApp',
+      deskTitle: 'Visit our travel desk',
+      deskIntro: 'Ask about airport transfers, car tours, buggy tours, island hopping and the cable car in person at our desk in Sunset Town.',
+      deskAddress: 'Address',
+      deskHours: 'Hours',
+      deskHoursValue: 'Every day, 08:00–21:00',
+      deskMap: 'Open in Google Maps',
     },
     terms: {
       title: 'Terms of Use & Disclaimer',
@@ -39,6 +47,12 @@ const TEXT = {
       email: '이메일',
       phone: '전화',
       whatsapp: 'WhatsApp',
+      deskTitle: '여행 데스크 방문 안내',
+      deskIntro: '공항 이동, 차량 투어, 버기 투어, 호핑투어, 케이블카 문의는 선셋타운에 있는 마이푸꾸옥 여행 데스크에서 직접 상담받을 수 있어요.',
+      deskAddress: '주소',
+      deskHours: '운영 시간',
+      deskHoursValue: '매일 08:00~21:00',
+      deskMap: '구글 지도에서 보기',
     },
     terms: {
       title: '이용약관 및 면책 안내',
@@ -86,6 +100,14 @@ export function renderLegalRoute(page: Page, locale: Locale = 'en') {
               <li>{all.contact.phone}: <a href={`tel:${SITE_CONTACT.telephone}`}>{SITE_CONTACT.telephoneDisplay}</a></li>
               <li>{all.contact.whatsapp}: <a href={SITE_CONTACT.whatsappUrl} target="_blank" rel="noreferrer">{SITE_CONTACT.telephoneDisplay}</a></li>
             </ul>
+            <h2>{all.contact.deskTitle}</h2>
+            <p>{all.contact.deskIntro}</p>
+            <ul>
+              <li><strong>{SITE_DESK.name}</strong></li>
+              <li>{all.contact.deskAddress}: {SITE_DESK_ADDRESS_LINE} (<a href={SITE_DESK.mapsUrl} target="_blank" rel="noreferrer">{all.contact.deskMap}</a>)</li>
+              <li>{all.contact.deskHours}: {all.contact.deskHoursValue}</li>
+            </ul>
+            <JsonLd data={graph(travelDeskJsonLd())} />
           </>
         ) : (
           <>
