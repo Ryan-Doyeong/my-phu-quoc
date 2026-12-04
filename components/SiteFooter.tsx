@@ -6,7 +6,7 @@ import { DIRECTORY_CATEGORY_KEYS, getCategoryPublishedCount, categoryLabel } fro
 import { localePath, stripLocalePrefix } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 import { tUi } from '@/lib/i18n/uiStrings'
-import { SITE_CONTACT } from '@/lib/siteAgent'
+import { SITE_CONTACT, SITE_DESK, SITE_DESK_ADDRESS_LINE } from '@/lib/siteAgent'
 
 const SHOWS_LABEL: Record<string, string> = {
   ko: '공연 시간표',
@@ -66,6 +66,13 @@ export function SiteFooter() {
           <a href={`mailto:${SITE_CONTACT.email}`}>{SITE_CONTACT.email}</a>
           {' · '}
           <a href={`tel:${SITE_CONTACT.telephone}`}>{SITE_CONTACT.telephoneDisplay}</a>
+        </p>
+        <p>
+          {SITE_DESK.name}
+          {' · '}
+          <a href={SITE_DESK.mapsUrl} target="_blank" rel="noreferrer">{SITE_DESK_ADDRESS_LINE}</a>
+          {' · '}
+          {locale === 'ko' ? '매일 08:00~21:00' : 'Daily 08:00–21:00'}
         </p>
         <p className="osm-attribution">
           {dict.footer.osmPrefix}{' '}

@@ -1,7 +1,7 @@
 import { SITE_URL } from '@/lib/supabase/config'
 import { CONTACT_CONFIG } from '@/lib/contactConfig'
 import { HREFLANG, localeUrl, type Locale } from '@/lib/i18n/config'
-import { SAME_AS_PROFILES, SITE_CONTACT, SUPPORTED_LANGUAGES } from '@/lib/siteAgent'
+import { SAME_AS_PROFILES, SITE_CONTACT, SITE_DESK, SUPPORTED_LANGUAGES } from '@/lib/siteAgent'
 
 type Json = Record<string, unknown>
 
@@ -39,6 +39,40 @@ export function organizationRef(): Json {
   return { '@type': 'Organization', '@id': ORG_ID, name: 'My Phu Quoc', url: SITE_URL }
 }
 
+export function deskPostalAddress(): Json {
+  return {
+    '@type': 'PostalAddress',
+    streetAddress: `${SITE_DESK.streetAddress}, ${SITE_DESK.addressDetail}`,
+    addressLocality: SITE_DESK.locality,
+    addressRegion: SITE_DESK.region,
+    postalCode: SITE_DESK.postalCode,
+    addressCountry: SITE_DESK.country,
+  }
+}
+
+/** 오프라인 여행 데스크 (TravelAgency). 문의 페이지에 출력. */
+export function travelDeskJsonLd(): Json {
+  return clean({
+    '@type': 'TravelAgency',
+    '@id': `${SITE_URL}/contact#travel-desk`,
+    name: SITE_DESK.name,
+    url: SITE_URL,
+    telephone: SITE_CONTACT.telephone,
+    email: SITE_CONTACT.email,
+    address: deskPostalAddress(),
+    geo: { '@type': 'GeoCoordinates', latitude: SITE_DESK.latitude, longitude: SITE_DESK.longitude },
+    hasMap: SITE_DESK.mapsUrl,
+    openingHoursSpecification: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: SITE_DESK.opens,
+      closes: SITE_DESK.closes,
+    },
+    areaServed: { '@type': 'Place', name: 'Phu Quoc, Vietnam' },
+    parentOrganization: { '@id': ORG_ID },
+  })
+}
+
 export function organizationJsonLd(): Json {
   return clean({
     '@type': 'Organization',
@@ -49,6 +83,7 @@ export function organizationJsonLd(): Json {
       'Independent travel guide to Sunset Town and southern Phu Quoc, Vietnam: hotels, dining, activities, events and a town map in 6 languages.',
     email: SITE_CONTACT.email,
     telephone: SITE_CONTACT.telephone,
+    address: deskPostalAddress(),
     areaServed: { '@type': 'Place', name: 'Sunset Town, Phu Quoc, Vietnam' },
     knowsLanguage: SUPPORTED_LANGUAGES,
     sameAs: SAME_AS_PROFILES,
