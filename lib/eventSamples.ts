@@ -10,6 +10,7 @@ import eventsIsland from '@/data/events-island-20261116.json'
 import newsEvents20261128 from '@/data/news-events-20261128.json'
 import travelGuidesP1 from '@/data/travel-guides-p1-20261201.json'
 import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
+import travelGuidesP3 from '@/data/travel-guides-p3-20261205.json'
 
 export type EventSampleStory = {
   id: string
@@ -26,6 +27,7 @@ export type EventSampleStory = {
  * - 날짜(effective_date) 경과 시 자동으로 Ended / Đã kết thúc / 종료 배지로 전환됨
  */
 export const PUBLISHED_EVENTS: EventSampleStory[] = [
+  ...(travelGuidesP3 as EventSampleStory[]),
   ...(travelGuidesP2 as EventSampleStory[]),
   ...(travelGuidesP1 as EventSampleStory[]),
   ...(symphonySeason3Touchpoints as EventSampleStory[]),
