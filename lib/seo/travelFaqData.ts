@@ -1,10 +1,11 @@
 /**
  * 푸꾸옥 여행 FAQ 허브(/faq)와 llms-full.txt 의 단일 출처.
  * 새 문장을 만들지 않고, 이미 게시된 가이드·필러·공연 페이지의 FAQ를 모아 재사용한다.
- * (가이드 원문: data/travel-guides-p1/p2-20261201.json — 가격·시간은 각 답변에 기준일 포함)
+ * (가이드 원문: data/travel-guides-p1/p2-20261201.json, p3-20261205.json — 가격·시간은 각 답변에 기준일 포함)
  */
 import travelGuidesP1 from '@/data/travel-guides-p1-20261201.json'
 import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
+import travelGuidesP3 from '@/data/travel-guides-p3-20261205.json'
 import type { Locale } from '@/lib/i18n/config'
 import { getSunsetTownPillar } from '@/lib/seo/sunsetTownPillarData'
 import { getShowsHubCopy, SHOWS_CHECKED_DATE } from '@/lib/showsHubCopy'
@@ -42,12 +43,18 @@ interface GuideJson {
   faqs_ko: { question: string; answer: string }[]
 }
 
-const GUIDES = [...(travelGuidesP1 as GuideJson[]), ...(travelGuidesP2 as GuideJson[])].filter(
+const GUIDES = [
+  ...(travelGuidesP1 as GuideJson[]),
+  ...(travelGuidesP2 as GuideJson[]),
+  ...(travelGuidesP3 as GuideJson[]),
+].filter(
   (g) => g.status === 'published'
 )
 
-/** 여행 동선 순서(도착 → 돈 → 숙소 → 명소 → 식사·야간 → 근교 → 일정). */
+/** 여행 동선 순서(준비 → 도착 → 돈 → 숙소 → 명소 → 식사·야간 → 근교 → 쇼핑 → 일정). */
 const GUIDE_ORDER: { slug: string; id: string; en: string; ko: string }[] = [
+  { slug: 'phu-quoc-weather-best-time-to-visit', id: 'weather', en: 'Weather & best time to visit', ko: '날씨·여행 시기' },
+  { slug: 'phu-quoc-visa-free-entry-rules', id: 'visa', en: 'Visa-free entry', ko: '무비자 입국' },
   { slug: 'phu-quoc-airport-to-sunset-town', id: 'airport', en: 'Airport to Sunset Town', ko: '공항에서 선셋타운 가기' },
   { slug: 'sunset-town-money-exchange-atm', id: 'money', en: 'Money exchange & ATMs', ko: '환전·ATM' },
   { slug: 'sunset-town-hotels-where-to-stay', id: 'hotels', en: 'Where to stay', ko: '숙소·호텔' },
@@ -59,6 +66,7 @@ const GUIDE_ORDER: { slug: string; id: string; en: string; ko: string }[] = [
   { slug: 'phu-quoc-south-massage-spa-prices', id: 'massage', en: 'Massage & spa', ko: '마사지·스파' },
   { slug: 'khem-beach-phu-quoc-guide', id: 'khem-beach', en: 'Khem Beach', ko: '켐비치' },
   { slug: 'an-thoi-town-phu-quoc-guide', id: 'an-thoi', en: 'An Thoi town', ko: '안터이 마을' },
+  { slug: 'phu-quoc-souvenirs-what-to-buy', id: 'souvenirs', en: 'Souvenirs & shopping', ko: '기념품 쇼핑' },
   { slug: 'phu-quoc-south-itinerary-3-nights', id: 'itinerary', en: '3-night itinerary', ko: '3박5일 일정' },
 ]
 
