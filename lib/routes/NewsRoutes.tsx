@@ -482,6 +482,21 @@ export async function renderArticleRoute(
                 })}
               </span>
             )}
+            {!isEvent &&
+              x.updated_at &&
+              x.published_at &&
+              String(x.updated_at).slice(0, 10) > String(x.published_at).slice(0, 10) && (
+                <span>
+                  {dict.news.updatedPrefix}{' '}
+                  <time dateTime={String(x.updated_at).slice(0, 10)}>
+                    {new Date(x.updated_at).toLocaleDateString(dateLocaleFor(locale), {
+                      year: 'numeric',
+                      month: 'long',
+                      day: 'numeric',
+                    })}
+                  </time>
+                </span>
+              )}
             {!isEvent && x.effective_date && (
               <span>
                 {dict.news.effectivePrefix}{' '}

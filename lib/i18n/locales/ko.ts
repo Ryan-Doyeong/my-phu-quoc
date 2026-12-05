@@ -211,6 +211,7 @@ export const ko = {
     sourcePrefix: '출처',
     byPrefix: '작성:',
     effectivePrefix: '시행일:',
+    updatedPrefix: '최종 업데이트:',
     eventPrefix: '일시:',
     keyPoints: '핵심 요약',
     publishedPrefix: '발행일',

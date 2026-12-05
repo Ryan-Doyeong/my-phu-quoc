@@ -210,6 +210,7 @@ export const hi = {
     sourcePrefix: 'स्रोत',
     byPrefix: 'लेखक',
     effectivePrefix: 'प्रभावी तिथि',
+    updatedPrefix: 'अपडेट',
     eventPrefix: 'कार्यक्रम तिथि',
     keyPoints: 'मुख्य बिंदु',
     publishedPrefix: 'प्रकाशित',

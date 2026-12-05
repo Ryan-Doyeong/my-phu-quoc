@@ -211,6 +211,7 @@ export const vi = {
     sourcePrefix: 'Nguồn',
     byPrefix: 'Tác giả:',
     effectivePrefix: 'Hiệu lực:',
+    updatedPrefix: 'Cập nhật:',
     eventPrefix: 'Sự kiện:',
     keyPoints: 'ĐIỂM CHÍNH',
     publishedPrefix: 'Đăng ngày',
