@@ -210,6 +210,7 @@ export const zh = {
     sourcePrefix: '来源',
     byPrefix: '作者',
     effectivePrefix: '生效日期',
+    updatedPrefix: '更新于',
     eventPrefix: '活动日期',
     keyPoints: '核心要点',
     publishedPrefix: '发布时间',

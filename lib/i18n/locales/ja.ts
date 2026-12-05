@@ -210,6 +210,7 @@ export const ja = {
     sourcePrefix: '情報元',
     byPrefix: '作成者',
     effectivePrefix: '適用日',
+    updatedPrefix: '更新日',
     eventPrefix: 'イベント日',
     keyPoints: '要点まとめ',
     publishedPrefix: '公開日',

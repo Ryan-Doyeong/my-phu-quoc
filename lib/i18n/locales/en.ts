@@ -210,6 +210,7 @@ export const en = {
     sourcePrefix: 'Source',
     byPrefix: 'By',
     effectivePrefix: 'Effective',
+    updatedPrefix: 'Updated',
     eventPrefix: 'Event',
     keyPoints: 'KEY POINTS',
     publishedPrefix: 'Published',

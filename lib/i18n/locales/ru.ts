@@ -210,6 +210,7 @@ export const ru = {
     sourcePrefix: 'Источник',
     byPrefix: 'Автор',
     effectivePrefix: 'Действует с',
+    updatedPrefix: 'Обновлено',
     eventPrefix: 'Дата события',
     keyPoints: 'ГЛАВНОЕ',
     publishedPrefix: 'Опубликовано',

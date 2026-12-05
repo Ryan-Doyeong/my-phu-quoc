@@ -22,6 +22,10 @@ export const metadata: Metadata = {
     google: '6FfEKv96WlVRG5ro9J6eMUi2LRTki7l5_MkFYm0fhVs',
     other: {
       'naver-site-verification': '32aa92df5f769ac9cff8a514223a35b258451fec',
+      // Bing Webmaster Tools 소유권 확인 (ChatGPT 검색은 Bing 색인도 활용). 값은 Bing에서 발급받아 환경변수로 설정.
+      ...(process.env.BING_SITE_VERIFICATION
+        ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION }
+        : {}),
     },
   },
 }
