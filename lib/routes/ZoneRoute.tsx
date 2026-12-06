@@ -10,6 +10,7 @@ import { SUNSET_TOWN_SEO } from '@/lib/seo/sunsetTownPillarData'
 import {
   MAIN_ZONES,
   SUNSET_BEACH_NOTICE_TEXT,
+  sunsetTownHubHeading,
   type MainZoneSlug,
   type MainZoneInfo,
 } from '@/lib/zones'
@@ -296,7 +297,7 @@ export async function renderZoneRoute(slug: string, locale: Locale = 'en') {
             <span className={`heroTagPill ${isSunset ? 'sunsetTag' : 'khemTag'}`}>
               {badge}
             </span>
-            <h1>{name}</h1>
+            <h1>{isSunset ? sunsetTownHubHeading(locale) : name}</h1>
             <p>{summary}</p>
           </div>
 

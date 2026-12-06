@@ -621,6 +621,48 @@ export interface PublishedRegistryBusiness {
   updated_at?: string | null
   verified_at?: string | null
   rating_check_date?: string | null
+  public_name?: string | null
+  name_en?: string | null
+  name_local?: string | null
+  google_maps_name?: string | null
+  description_en?: string | null
+  description_ko?: string | null
+  description_zh?: string | null
+  description_ru?: string | null
+  description_ja?: string | null
+  description_hi?: string | null
+  description_vi?: string | null
+  [key: string]: unknown
+}
+
+function toPublishedRegistryBusiness(b: any, slug: string): PublishedRegistryBusiness {
+  return {
+    slug,
+    category: b.category ?? null,
+    updated_at: b.updated_at ?? null,
+    verified_at: b.verified_at ?? null,
+    rating_check_date: b.rating_check_date ?? null,
+    public_name: b.public_name ?? null,
+    name_en: b.name_en ?? null,
+    name_local: b.name_local ?? null,
+    google_maps_name: b.google_maps_name ?? null,
+    description_en: b.description_en ?? null,
+    description_ko: b.description_ko ?? null,
+    description_zh: b.description_zh ?? null,
+    description_ru: b.description_ru ?? null,
+    description_ja: b.description_ja ?? null,
+    description_hi: b.description_hi ?? null,
+    description_vi: b.description_vi ?? null,
+  }
+}
+
+export function getRegistryBusinessBySlug(slug: string): PublishedRegistryBusiness | null {
+  if (!slug) return null
+  const found =
+    REGISTRY_BUSINESSES.find((b) => b && b.slug === slug) ||
+    KHEM_BUSINESSES.find((b) => b && b.slug === slug)
+  if (!found) return null
+  return toPublishedRegistryBusiness(found, slug)
 }
 
 /**
@@ -636,13 +678,7 @@ export function getPublishedRegistryBusinesses(): PublishedRegistryBusiness[] {
     const slug = typeof b.slug === 'string' ? b.slug.trim() : ''
     if (!slug || seen.has(slug)) continue
     seen.add(slug)
-    result.push({
-      slug,
-      category: b.category ?? null,
-      updated_at: b.updated_at ?? null,
-      verified_at: b.verified_at ?? null,
-      rating_check_date: b.rating_check_date ?? null,
-    })
+    result.push(toPublishedRegistryBusiness(b, slug))
   }
   return result
 }

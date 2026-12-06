@@ -31,6 +31,7 @@ import {
   type Locale,
 } from '@/lib/i18n/config'
 import { getDictionary, localizeStory } from '@/lib/i18n/dictionaries'
+import { sunsetTownHubLinkLabel } from '@/lib/zones'
 
 // ── Event 구조화 데이터 보완 (Search Console: offers/performer 누락) ──
 // 공식 출처(Sun World 티켓 안내, 2026-11-06 확인)에서 확인된 값만 기재한다. 확인 안 된 값(availability, validFrom 등)은 넣지 않는다.
@@ -244,6 +245,10 @@ export async function renderArticleRoute(
   const articleUrl = localeUrl(locale, `/${expectedSection}/${slug}`)
   const isUntranslatedFallback = x.isUntranslatedFallback
   const isEvent = x.content_type === 'event'
+  const isSunsetTownGuide =
+    x.content_type === 'guide' &&
+    (/sunset[- ]town/i.test(`${slug} ${raw.body || ''} ${raw.body_en || ''} ${x.body || ''}`) ||
+      /선셋타운/.test(`${raw.body_ko || ''} ${raw.title_ko || ''} ${x.body || ''}`))
   const isSample = Boolean(raw.is_sample || isSampleEventSlug(slug))
   const eventEndDate: string | null = x.event_end_date || (isEvent ? x.effective_date : null) || null
   const eventProgressStatus = isEvent ? getEventProgressStatus(x.event_date, eventEndDate) : null
@@ -573,6 +578,33 @@ export async function renderArticleRoute(
               </a>
             )}
           </div>
+        )}
+        {isSunsetTownGuide && (
+          <aside
+            className="sourcePanel"
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              flexWrap: 'wrap',
+              gap: '10px',
+            }}
+          >
+            <Link
+              href={localePath(locale, '/zones/sunset-town')}
+              style={{
+                fontWeight: 700,
+                color: '#0B7A8A',
+                textDecoration: 'none',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+              }}
+            >
+              <span>{sunsetTownHubLinkLabel(locale)}</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          </aside>
         )}
       </article>
     </main>
