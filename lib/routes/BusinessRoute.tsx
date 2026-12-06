@@ -29,6 +29,7 @@ import { businessJsonLd } from '@/lib/seo/businessJsonld'
 import { getHotelPriceRangeForBusiness, HotelPriceBadge } from '@/lib/hotels' 
 import { stockGalleryFor } from '@/lib/stockImages'
 import { imageUrl } from '@/lib/imageUrl'
+import { formatOpeningHoursRows } from '@/lib/businessHours'
 import { businessAvailableLocales, isBusinessTranslated } from '@/lib/i18n/businessTranslation'
 import { getZoneAssignment, sunsetTownHubLinkLabel, type MainZoneSlug } from '@/lib/zones'
 import {
@@ -52,11 +53,6 @@ function defaultImages(category: string, subcategory: string | null, tags: strin
   return stockGalleryFor(category, subcategory, tags)
 }
 
-function humanHours(v: any) {
-  if (!v || typeof v !== 'object' || Array.isArray(v)) return null
-  const rows = Object.entries(v).filter(([, x]) => x)
-  return rows.length ? rows : null
-}
 
 const PHOTO_SOURCE_LABEL: Record<string, string> = {
   ko: '사진 출처:',
@@ -158,6 +154,7 @@ export async function generateBusinessMetadata(
       description_hi: regItem.description_hi ?? b.description_hi,
       description_vi: regItem.description_vi ?? b.description_vi,
       website_url: regItem.website_url ?? b.website_url,
+      opening_hours: regItem.opening_hours ?? b.opening_hours,
       price_level: 'price_level' in regItem ? regItem.price_level : b.price_level,
       lat: regItem.lat ?? b.lat,
       lng: regItem.lng ?? b.lng,
@@ -345,6 +342,7 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
       description_hi: regItem.description_hi ?? b.description_hi,
       description_vi: regItem.description_vi ?? b.description_vi,
       website_url: regItem.website_url ?? b.website_url,
+      opening_hours: regItem.opening_hours ?? b.opening_hours,
       price_level: 'price_level' in regItem ? regItem.price_level : b.price_level,
       lat: regItem.lat ?? b.lat,
       lng: regItem.lng ?? b.lng,
@@ -389,7 +387,7 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
   const photos = (b.gallery_urls || []).length
     ? b.gallery_urls
     : defaultImages(b.category, b.subcategory, b.tags)
-  const hours = humanHours(b.opening_hours)
+  const hours = formatOpeningHoursRows(b.opening_hours, locale)
   const badgeText = getPhotoBadgeText(b.media_note, locale, photos[0])
   const nearbyText = nearbyBadgeText(b.address, b.tags, b.badges, locale)
   const isKhem = b.zone === 'khem-beach' || (b.id && String(b.id).startsWith('khem-'))

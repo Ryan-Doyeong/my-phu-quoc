@@ -223,7 +223,7 @@
     "google_maps_name": "한국관 BBQ House for You",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJk0mFcgCVpzERf3VayqKU9Ug",
     "phone": "+84 888 279 988",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/profile.php?id=61576423002745",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -332,7 +332,17 @@
       "BBQ House for You",
       "한국관 BBQ 하우스 포 유"
     ],
-    "description_vi": "Tọa lạc tại phân khu ven biển Primavera (FB2-04) thuộc Thị trấn Hoàng Hôn, BBQ House for You phục vụ các món nướng và ẩm thực Hàn Quốc quen thuộc trong không gian rộng rãi, thân thiện. Món đinh tại quán gồm thịt heo xào cay dậy mùi lửa, sườn tẩm gia vị nướng, gà rán Hàn Quốc giòn rụm và canh kim chi."
+    "description_vi": "Tọa lạc tại phân khu ven biển Primavera (FB2-04) thuộc Thị trấn Hoàng Hôn, BBQ House for You phục vụ các món nướng và ẩm thực Hàn Quốc quen thuộc trong không gian rộng rãi, thân thiện. Món đinh tại quán gồm thịt heo xào cay dậy mùi lửa, sườn tẩm gia vị nướng, gà rán Hàn Quốc giòn rụm và canh kim chi.",
+    "opening_hours": {
+      "Mo": "10:00-00:00",
+      "Tu": "10:00-00:00",
+      "We": "10:00-00:00",
+      "Th": "10:00-00:00",
+      "Fr": "10:00-00:00",
+      "Sa": "10:00-00:00",
+      "Su": "10:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-7",
@@ -3473,7 +3483,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$",
-    "description_vi": "Kết hợp giữa quán rượu taverna Hy Lạp truyền thống và tiệm pizza thủ công nước Ý, MEDITERRAN mang hương vị Địa Trung Hải nguyên bản đến Thị trấn Hoàng Hôn. Thực khách có thể thưởng thức thịt xiên nướng souvlaki thơm lừng, bánh cuộn gyros, moussaka béo ngậy cùng pizza lò củi, mì Ý tươi và sườn cừu nướng."
+    "description_vi": "Kết hợp giữa quán rượu taverna Hy Lạp truyền thống và tiệm pizza thủ công nước Ý, MEDITERRAN mang hương vị Địa Trung Hải nguyên bản đến Thị trấn Hoàng Hôn. Thực khách có thể thưởng thức thịt xiên nướng souvlaki thơm lừng, bánh cuộn gyros, moussaka béo ngậy cùng pizza lò củi, mì Ý tươi và sườn cừu nướng.",
+    "opening_hours": {
+      "Mo": "12:00-22:00",
+      "Tu": "12:00-22:00",
+      "We": "12:00-22:00",
+      "Th": "12:00-22:00",
+      "Fr": "12:00-22:00",
+      "Sa": "12:00-22:00",
+      "Su": "12:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-90",
@@ -3597,7 +3617,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$$",
-    "description_vi": "Nằm trong khuôn viên La Festa Phu Quoc, Curio Collection by Hilton, Finca tôn vinh ẩm thực vùng biển Tây Ban Nha giữa không gian Địa Trung Hải ngập nắng. Thực đơn cuốn hút với cơm hải sản paella nghệ tây, đùi heo muối Iberico, các món tapas đầy sắc màu cùng rượu sangria pha chế thủ công."
+    "description_vi": "Nằm trong khuôn viên La Festa Phu Quoc, Curio Collection by Hilton, Finca tôn vinh ẩm thực vùng biển Tây Ban Nha giữa không gian Địa Trung Hải ngập nắng. Thực đơn cuốn hút với cơm hải sản paella nghệ tây, đùi heo muối Iberico, các món tapas đầy sắc màu cùng rượu sangria pha chế thủ công.",
+    "opening_hours": {
+      "Mo": "07:00-22:00",
+      "Tu": "07:00-22:00",
+      "We": "07:00-22:00",
+      "Th": "07:00-22:00",
+      "Fr": "07:00-22:00",
+      "Sa": "07:00-22:00",
+      "Su": "07:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-91",
@@ -3719,7 +3749,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$$",
-    "description_vi": "Tọa lạc tại La Festa Phu Quoc, Curio Collection by Hilton, Seta mang đến nghệ thuật ẩm thực Quảng Đông đương đại và dim sum thủ công tinh xảo hướng biển. Thực khách có thể thưởng thức há cảo hấp nóng hổi, vịt quay Quảng Đông da giòn cùng hải sản tươi sống Phú Quốc chế biến thượng hạng."
+    "description_vi": "Tọa lạc tại La Festa Phu Quoc, Curio Collection by Hilton, Seta mang đến nghệ thuật ẩm thực Quảng Đông đương đại và dim sum thủ công tinh xảo hướng biển. Thực khách có thể thưởng thức há cảo hấp nóng hổi, vịt quay Quảng Đông da giòn cùng hải sản tươi sống Phú Quốc chế biến thượng hạng.",
+    "opening_hours": {
+      "Mo": "18:00-22:00",
+      "Tu": "18:00-22:00",
+      "We": "18:00-22:00",
+      "Th": "18:00-22:00",
+      "Fr": "18:00-22:00",
+      "Sa": "18:00-22:00",
+      "Su": "18:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-92",
@@ -3734,7 +3774,7 @@
     "google_maps_name": "NamBo Kitchen",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ22vgGjSVpzERYizOdzNYy64",
     "phone": "+84 973 468 889",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/The.lords.of.everything/",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -3837,7 +3877,8 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ22vgGjSVpzERYizOdzNYy64"
       }
     ],
-    "description_vi": "Nằm tại số 81 đường Positano, NamBo Kitchen mang đến hương vị cơm nhà miền Nam Việt Nam chuẩn vị trong không gian máy lạnh sạch sẽ, thoáng mát với mức giá hợp lý. Thực đơn nổi bật gồm bánh xèo miền Tây giòn rụm, phở bò nước dùng đậm đà, bún chả nướng và các món hải sản Phú Quốc xào tươi ngon."
+    "description_vi": "Nằm tại số 81 đường Positano, NamBo Kitchen mang đến hương vị cơm nhà miền Nam Việt Nam chuẩn vị trong không gian máy lạnh sạch sẽ, thoáng mát với mức giá hợp lý. Thực đơn nổi bật gồm bánh xèo miền Tây giòn rụm, phở bò nước dùng đậm đà, bún chả nướng và các món hải sản Phú Quốc xào tươi ngon.",
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-93",
@@ -3948,7 +3989,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJT66MukeVpzERQhQDyvVNUr4"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "16:30-00:00",
+      "Tu": "16:30-00:00",
+      "We": "16:30-00:00",
+      "Th": "16:30-00:00",
+      "Fr": "16:00-00:00",
+      "Sa": "16:00-00:00",
+      "Su": "16:30-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-94",
@@ -4067,7 +4118,17 @@
       "Sunset Bunsik",
       "선셋분식"
     ],
-    "description_vi": "Tọa lạc tại trung tâm Thị trấn Hoàng Hôn, Sunset Bunsik chuyên phục vụ các món ăn vặt Hàn Quốc quen thuộc như bánh gạo cay tteokbokki, kimbap cá ngừ và bò cuộn tươi, đồ chiên giòn cùng mì ramyeon nóng hổi. Khẩu phần đầy đặn và lên món nhanh rất tiện cho bữa ăn trước hoặc sau giờ xem show."
+    "description_vi": "Tọa lạc tại trung tâm Thị trấn Hoàng Hôn, Sunset Bunsik chuyên phục vụ các món ăn vặt Hàn Quốc quen thuộc như bánh gạo cay tteokbokki, kimbap cá ngừ và bò cuộn tươi, đồ chiên giòn cùng mì ramyeon nóng hổi. Khẩu phần đầy đặn và lên món nhanh rất tiện cho bữa ăn trước hoặc sau giờ xem show.",
+    "opening_hours": {
+      "Mo": "11:00-16:00, 17:00-23:00",
+      "Tu": "11:00-16:00, 17:00-23:00",
+      "We": "11:00-16:00, 17:00-23:00",
+      "Th": "11:00-16:00, 17:00-23:00",
+      "Fr": "11:00-16:00, 17:00-23:00",
+      "Sa": "11:00-16:00, 17:00-23:00",
+      "Su": "11:00-16:00, 17:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-95",
@@ -4181,7 +4242,17 @@
       "블루 테이블 (BLUE TABLE(Italian Restaurant))",
       "블루 테이블",
       "Blue Table"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:30-16:00, 17:00-22:00",
+      "Tu": "10:30-16:00, 17:00-22:00",
+      "We": "10:30-16:00, 17:00-22:00",
+      "Th": "10:30-16:00, 17:00-22:00",
+      "Fr": "10:30-16:00, 17:00-22:00",
+      "Sa": "10:30-16:00, 17:00-22:00",
+      "Su": "10:30-16:00, 17:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-96",
@@ -4287,7 +4358,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJS-IdAACVpzERrZzkY5r_-JQ"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "06:30-22:00",
+      "Tu": "06:30-22:00",
+      "We": "06:30-22:00",
+      "Th": "06:30-22:00",
+      "Fr": "06:30-22:00",
+      "Sa": "06:30-22:00",
+      "Su": "06:30-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-97",
@@ -4430,7 +4511,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJj9eeH0-XpzERR3O-7B0rxFo"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "06:30-23:00",
+      "Tu": "06:30-23:00",
+      "We": "06:30-23:00",
+      "Th": "06:30-23:00",
+      "Fr": "06:30-23:00",
+      "Sa": "06:30-23:00",
+      "Su": "06:30-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-99",
@@ -4581,7 +4672,17 @@
       "Phu Quoc Ttungbojip Sunset Town",
       "뚱보집"
     ],
-    "description_vi": "Nằm trên trục đường Amalfi của Thị trấn Hoàng Hôn, Ddungbojip là nhà hàng thịt nướng và canh hầm Hàn Quốc chuẩn vị nổi tiếng nhờ khẩu phần hào phóng cùng quầy panchan chỉn chu. Thực khách gia đình rất chuộng ba chỉ heo cắt dày nướng than, canh kim chi, canh tương đậu và mì lạnh giải nhiệt."
+    "description_vi": "Nằm trên trục đường Amalfi của Thị trấn Hoàng Hôn, Ddungbojip là nhà hàng thịt nướng và canh hầm Hàn Quốc chuẩn vị nổi tiếng nhờ khẩu phần hào phóng cùng quầy panchan chỉn chu. Thực khách gia đình rất chuộng ba chỉ heo cắt dày nướng than, canh kim chi, canh tương đậu và mì lạnh giải nhiệt.",
+    "opening_hours": {
+      "Mo": "11:00-22:00",
+      "Tu": "11:00-22:00",
+      "We": "11:00-22:00",
+      "Th": "11:00-22:00",
+      "Fr": "11:00-22:00",
+      "Sa": "11:00-22:00",
+      "Su": "11:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-101",
@@ -4696,7 +4797,17 @@
       "한식당 화로구이",
       "Charcoal Korean BBQ",
       "화로구이"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-00:00",
+      "Tu": "10:00-00:00",
+      "We": "10:00-00:00",
+      "Th": "10:00-00:00",
+      "Fr": "10:00-00:00",
+      "Sa": "10:00-00:00",
+      "Su": "10:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-102",
@@ -4816,7 +4927,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$$",
-    "description_vi": "Nằm tại tầng 1 của khu nghỉ dưỡng La Festa Phu Quoc, Mare là nhà hàng Ý chủ đạo sở hữu tầm nhìn lãng mạn ra bờ biển Thị trấn Hoàng Hôn. Thực đơn chinh phục thực khách bằng mì Ý tươi làm thủ công, pizza nướng củi, hải sản nướng Địa Trung Hải, bít tết cùng hầm rượu vang Ý tuyển chọn."
+    "description_vi": "Nằm tại tầng 1 của khu nghỉ dưỡng La Festa Phu Quoc, Mare là nhà hàng Ý chủ đạo sở hữu tầm nhìn lãng mạn ra bờ biển Thị trấn Hoàng Hôn. Thực đơn chinh phục thực khách bằng mì Ý tươi làm thủ công, pizza nướng củi, hải sản nướng Địa Trung Hải, bít tết cùng hầm rượu vang Ý tuyển chọn.",
+    "opening_hours": {
+      "Mo": "15:00-23:00",
+      "Tu": "15:00-23:00",
+      "We": "15:00-23:00",
+      "Th": "15:00-23:00",
+      "Fr": "15:00-23:00",
+      "Sa": "15:00-23:00",
+      "Su": "15:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-103",
@@ -5135,7 +5256,17 @@
       }
     ],
     "price_level": "$$$",
-    "description_vi": "Trải dài trên mặt biển đắt giá tại số 65 đường Amalfi, The Gangs Sunset mang trọn không khí sôi động của chuỗi dining pub nổi tiếng Sài Gòn đến Thị trấn Hoàng Hôn. Giữa bàn tiệc ngoài trời sát biển ngắm trọn hoàng hôn và pháo hoa, thực khách thỏa sức thưởng thức BBQ nướng than, khay hải sản tươi và tháp bia thủ công mát lạnh."
+    "description_vi": "Trải dài trên mặt biển đắt giá tại số 65 đường Amalfi, The Gangs Sunset mang trọn không khí sôi động của chuỗi dining pub nổi tiếng Sài Gòn đến Thị trấn Hoàng Hôn. Giữa bàn tiệc ngoài trời sát biển ngắm trọn hoàng hôn và pháo hoa, thực khách thỏa sức thưởng thức BBQ nướng than, khay hải sản tươi và tháp bia thủ công mát lạnh.",
+    "opening_hours": {
+      "Mo": "17:00-00:00",
+      "Tu": "17:00-00:00",
+      "We": "17:00-00:00",
+      "Th": "17:00-00:00",
+      "Fr": "17:00-00:00",
+      "Sa": "17:00-00:00",
+      "Su": "17:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-106",
@@ -5251,7 +5382,17 @@
       }
     ],
     "price_level": "$$$",
-    "description_vi": "Nằm tại số 48 đường Positano, Caveman Smoked Ribs & Craft Beer là điểm hẹn dành cho tín đồ thịt nướng xông khói kiểu Mỹ và bia thủ công. Sườn heo xông khói chậm mềm rục thấm vị, xúc xích làm tay và burger bò mọng nước kết hợp cực ăn ý cùng các dòng craft beer mát lạnh."
+    "description_vi": "Nằm tại số 48 đường Positano, Caveman Smoked Ribs & Craft Beer là điểm hẹn dành cho tín đồ thịt nướng xông khói kiểu Mỹ và bia thủ công. Sườn heo xông khói chậm mềm rục thấm vị, xúc xích làm tay và burger bò mọng nước kết hợp cực ăn ý cùng các dòng craft beer mát lạnh.",
+    "opening_hours": {
+      "Mo": "10:00-23:00",
+      "Tu": "10:00-23:00",
+      "We": "10:00-23:00",
+      "Th": "10:00-23:00",
+      "Fr": "10:00-23:00",
+      "Sa": "10:00-23:00",
+      "Su": "10:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-107",
@@ -5374,7 +5515,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$$",
-    "description_vi": "Nằm tại tầng 1 của La Festa Phu Quoc, The Merchant là nhà hàng ẩm thực cả ngày lấy cảm hứng từ những khu chợ cảng châu Âu nhộn nhịp với gian bếp mở sống động. Nhà hàng phục vụ buffet sáng quốc tế – Việt Nam phong phú cùng thực đơn gọi món Á – Âu và hải sản địa phương cho bữa trưa và tối."
+    "description_vi": "Nằm tại tầng 1 của La Festa Phu Quoc, The Merchant là nhà hàng ẩm thực cả ngày lấy cảm hứng từ những khu chợ cảng châu Âu nhộn nhịp với gian bếp mở sống động. Nhà hàng phục vụ buffet sáng quốc tế – Việt Nam phong phú cùng thực đơn gọi món Á – Âu và hải sản địa phương cho bữa trưa và tối.",
+    "opening_hours": {
+      "Mo": "07:00-22:00",
+      "Tu": "07:00-22:00",
+      "We": "07:00-22:00",
+      "Th": "07:00-22:00",
+      "Fr": "07:00-22:00",
+      "Sa": "07:00-22:00",
+      "Su": "07:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-108",
@@ -5482,7 +5633,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJqWMc3JqXpzER9imqzVVuH00"
       }
     ],
-    "description_vi": "Nằm trên Đại lộ New (AT-63) tại Thị trấn Hoàng Hôn, nhà hàng hải sản Thuận Kiều 2 sở hữu hệ thống bể hải sản tươi sống niêm yết giá rõ ràng cùng sảnh ăn rộng rãi cho gia đình và đoàn đông. Thực khách có thể tự tay chọn ghẹ Phú Quốc, tôm hùm, tôm sú, sò điệp bơi sống để chế biến sốt bơ tỏi hoặc rang me."
+    "description_vi": "Nằm trên Đại lộ New (AT-63) tại Thị trấn Hoàng Hôn, nhà hàng hải sản Thuận Kiều 2 sở hữu hệ thống bể hải sản tươi sống niêm yết giá rõ ràng cùng sảnh ăn rộng rãi cho gia đình và đoàn đông. Thực khách có thể tự tay chọn ghẹ Phú Quốc, tôm hùm, tôm sú, sò điệp bơi sống để chế biến sốt bơ tỏi hoặc rang me.",
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "09:00-23:00",
+      "Th": "09:00-23:00",
+      "Fr": "09:00-23:00",
+      "Sa": "09:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-109",
@@ -5704,7 +5865,17 @@
       }
     ],
     "price_level": "$$",
-    "description_vi": "Kungfu Noodle Phú Quốc thu hút du khách trên phố Thị trấn Hoàng Hôn bằng màn trình diễn múa mì kéo tay điêu luyện ngay gian bếp mặt tiền. Sợi mì tươi dai mềm kết hợp hoàn hảo trong tô mì bò hầm đậm đà, mì xào hải sản và há cảo nóng hổi với mức giá rất phải chăng."
+    "description_vi": "Kungfu Noodle Phú Quốc thu hút du khách trên phố Thị trấn Hoàng Hôn bằng màn trình diễn múa mì kéo tay điêu luyện ngay gian bếp mặt tiền. Sợi mì tươi dai mềm kết hợp hoàn hảo trong tô mì bò hầm đậm đà, mì xào hải sản và há cảo nóng hổi với mức giá rất phải chăng.",
+    "opening_hours": {
+      "Mo": "15:00-23:30",
+      "Tu": "15:00-23:30",
+      "We": "15:00-23:30",
+      "Th": "15:00-23:30",
+      "Fr": "15:00-23:30",
+      "Sa": "15:00-23:30",
+      "Su": "15:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-111",
@@ -5827,7 +5998,17 @@
       "wheelchair_accessible_restroom": "yes"
     },
     "price_level": "$$",
-    "description_vi": "Tọa lạc trong tòa nhà Lục Giác (Hexagonal House) độc đáo sát biển ngay cạnh sân khấu Nụ Hôn Của Biển Cả, RuNam Sunset Town là không gian cà phê và ẩm thực cao cấp hàng đầu. Thực khách có thể thưởng thức cà phê phin, cà phê trứng, trà chiều cùng các món Việt – Âu tinh tế giữa tầm nhìn thẳng ra hoàng hôn và pháo hoa."
+    "description_vi": "Tọa lạc trong tòa nhà Lục Giác (Hexagonal House) độc đáo sát biển ngay cạnh sân khấu Nụ Hôn Của Biển Cả, RuNam Sunset Town là không gian cà phê và ẩm thực cao cấp hàng đầu. Thực khách có thể thưởng thức cà phê phin, cà phê trứng, trà chiều cùng các món Việt – Âu tinh tế giữa tầm nhìn thẳng ra hoàng hôn và pháo hoa.",
+    "opening_hours": {
+      "Mo": "07:00-22:00",
+      "Tu": "07:00-22:00",
+      "We": "07:00-22:00",
+      "Th": "07:00-22:00",
+      "Fr": "07:00-22:00",
+      "Sa": "07:00-22:00",
+      "Su": "07:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-112",
@@ -6063,7 +6244,17 @@
       "껌자딘 선셋타운",
       "Cơm Gia Đình Sunset Town",
       "껌자딘"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:30-21:00",
+      "Tu": "09:30-21:00",
+      "We": "09:30-21:00",
+      "Th": "09:30-21:00",
+      "Fr": "09:30-21:00",
+      "Sa": "09:30-21:00",
+      "Su": "09:30-21:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-114",
@@ -6465,7 +6656,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJYx62SU2VpzERzC6ZA_AF9YY"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:30-22:00",
+      "Tu": "09:30-22:00",
+      "We": "09:30-22:00",
+      "Th": "09:30-22:00",
+      "Fr": "09:30-22:00",
+      "Sa": "09:30-22:00",
+      "Su": "09:30-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-121",
@@ -6614,7 +6815,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJp_0sEWaXpzER2D9WqJ-NxEI"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-21:30",
+      "Tu": "10:00-21:30",
+      "We": "10:00-21:30",
+      "Th": "10:00-21:30",
+      "Fr": "10:00-21:30",
+      "Sa": "10:00-21:30",
+      "Su": "10:00-21:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-123",
@@ -6722,7 +6933,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ-8xuXJSXpzER_vuwYia2R1M"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "06:30-22:00",
+      "Tu": "06:30-22:00",
+      "We": "06:30-22:00",
+      "Th": "06:30-22:00",
+      "Fr": "06:30-22:00",
+      "Sa": "06:30-22:00",
+      "Su": "06:30-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-124",
@@ -7043,7 +7264,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJOTitfqa1oDERmIfA4qzOI_U"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "00:00-24:00",
+      "Tu": "00:00-24:00",
+      "We": "00:00-24:00",
+      "Th": "00:00-24:00",
+      "Fr": "00:00-24:00",
+      "Sa": "00:00-24:00",
+      "Su": "00:00-24:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-127",
@@ -7259,7 +7490,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJsx0UrT6LpzERcrAcAZp0Ea4"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-23:00",
+      "Tu": "10:00-23:00",
+      "We": "10:00-23:00",
+      "Th": "10:00-23:00",
+      "Fr": "10:00-23:00",
+      "Sa": "10:00-23:00",
+      "Su": "10:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-129",
@@ -7366,7 +7607,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJr-c8ZACVpzER41yqzYEUGAE"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "06:30-00:00",
+      "Tu": "06:30-00:00",
+      "We": "06:30-00:00",
+      "Th": "06:30-00:00",
+      "Fr": "06:30-00:00",
+      "Sa": "06:30-00:00",
+      "Su": "06:30-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-130",
@@ -7477,7 +7728,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_VQ_ljWXpzERbwSZZ5XUYYU"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:00-22:30",
+      "Tu": "07:00-22:30",
+      "We": "07:00-22:30",
+      "Th": "07:00-22:30",
+      "Fr": "07:00-22:30",
+      "Sa": "07:00-22:30",
+      "Su": "07:00-22:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-131",
@@ -8022,7 +8283,7 @@
     "google_maps_name": "WOW QUÊ TÔI",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_6I1rnKVpzERSyzp7e76ffQ",
     "phone": "+84 987 318 766",
-    "website_url": null,
+    "website_url": "http://facebook.com/wowquetoi.pq",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -8118,7 +8379,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_6I1rnKVpzERSyzp7e76ffQ"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:00-20:30",
+      "Tu": "07:00-20:30",
+      "We": "07:00-20:30",
+      "Th": "07:00-20:30",
+      "Fr": "07:00-20:30",
+      "Sa": "07:00-20:30",
+      "Su": "07:00-20:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-137",
@@ -8229,7 +8500,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJN7xYjTaVpzERxXuOhOW_Bkg"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-23:30",
+      "Tu": "09:00-23:30",
+      "We": "09:00-23:30",
+      "Th": "09:00-23:30",
+      "Fr": "09:00-23:30",
+      "Sa": "09:00-23:30",
+      "Su": "09:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-138",
@@ -8244,7 +8525,7 @@
     "google_maps_name": "One Boat Restaurant & Bar",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJLwGTViCVpzER8VvsPx7gfqs",
     "phone": "+84 769 751 626",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/profile.php?id=61569373786615",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -8340,7 +8621,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJLwGTViCVpzER8VvsPx7gfqs"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-23:30",
+      "Tu": "10:00-23:30",
+      "We": "10:00-23:30",
+      "Th": "10:00-23:30",
+      "Fr": "10:00-23:30",
+      "Sa": "10:00-23:30",
+      "Su": "10:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-140",
@@ -8563,7 +8854,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJyRBqwHeVpzERduOQZkmhLAE"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-23:00",
+      "Tu": "10:00-23:00",
+      "We": "10:00-23:00",
+      "Th": "10:00-23:00",
+      "Fr": "10:00-23:00",
+      "Sa": "10:00-23:00",
+      "Su": "10:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-142",
@@ -8826,7 +9127,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJFU6xryaXpzERe2HL0ChKMXY"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-22:00",
+      "Tu": "09:00-22:00",
+      "We": "09:00-22:00",
+      "Th": "09:00-22:00",
+      "Fr": "09:00-22:00",
+      "Sa": "09:00-22:00",
+      "Su": "09:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-148",
@@ -8930,7 +9241,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJhwN-oSqXpzERgUhhE4tiYRE"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-18:00",
+      "Tu": "09:00-18:00",
+      "We": "09:00-18:00",
+      "Th": "09:00-18:00",
+      "Fr": "09:00-18:00",
+      "Sa": "09:00-18:00",
+      "Su": "09:00-18:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-149",
@@ -9097,7 +9418,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJy_hxHgCrNTERoIcGv_opdSI"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-17:00",
+      "Tu": "09:00-17:00",
+      "We": "09:00-17:00",
+      "Th": "09:00-17:00",
+      "Fr": "09:00-17:00",
+      "Sa": "09:00-17:00",
+      "Su": "09:00-17:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-152",
@@ -9164,7 +9495,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJqzR5BqKVpzERsUFb1ZBTkHI"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:00-23:30",
+      "Tu": "07:00-23:30",
+      "We": "07:00-23:30",
+      "Th": "07:00-23:30",
+      "Fr": "07:00-22:30",
+      "Sa": "07:00-23:30",
+      "Su": "07:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-153",
@@ -9231,7 +9572,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJO3-yzguVpzERco-w4qWwzBE"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "00:00-24:00",
+      "Tu": "00:00-24:00",
+      "We": "00:00-24:00",
+      "Th": "00:00-24:00",
+      "Fr": "00:00-24:00",
+      "Sa": "00:00-24:00",
+      "Su": "00:00-24:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-154",
@@ -9246,7 +9597,7 @@
     "google_maps_name": "Casa Limone Hotel & Café - Specialty Coffee & Matcha",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJexxLuvWVpzERYfMNC6E2l6k",
     "phone": "+84 326 503 979",
-    "website_url": null,
+    "website_url": "https://www.instagram.com/casalimone.pq/",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -9339,7 +9690,8 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJexxLuvWVpzERYfMNC6E2l6k"
       }
-    ]
+    ],
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-155",
@@ -9354,7 +9706,7 @@
     "google_maps_name": "Sunset Tiger Tea",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJO5hTZgCVpzERv98h_ecyvFc",
     "phone": "+84 974 618 285",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/profile.php?id=61553857376147",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -9444,7 +9796,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJO5hTZgCVpzERv98h_ecyvFc"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "16:00-23:30",
+      "Tu": "16:00-23:30",
+      "We": "16:00-23:30",
+      "Th": "16:00-23:30",
+      "Fr": "16:00-23:30",
+      "Sa": "16:00-23:30",
+      "Su": "16:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-156",
@@ -9657,7 +10019,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJybaGwLWXpzER0vqLL6QiWjE"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "08:00-21:00",
+      "Tu": "08:00-21:00",
+      "We": "08:00-21:00",
+      "Th": "08:00-21:00",
+      "Fr": "08:00-21:00",
+      "Sa": "08:00-21:00",
+      "Su": "08:00-21:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-158",
@@ -9768,7 +10140,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJTdwiKNmVpzER1knXm_zr2zA"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:30-22:30",
+      "Tu": "07:30-22:30",
+      "We": "07:30-22:30",
+      "Th": "07:30-22:30",
+      "Fr": "07:30-22:30",
+      "Sa": "07:30-22:30",
+      "Su": "07:30-22:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-159",
@@ -9878,7 +10260,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJE6Jt3vuVpzERA6ErTfB79es"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:00-22:30",
+      "Tu": "07:00-22:30",
+      "We": "07:00-22:30",
+      "Th": "07:00-22:30",
+      "Fr": "07:00-22:30",
+      "Sa": "07:00-22:30",
+      "Su": "07:00-22:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-160",
@@ -9986,7 +10378,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ4XRWXwCVpzER4TmxHDp0HaI"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "08:00-22:00",
+      "Tu": "08:00-22:00",
+      "We": "08:00-22:00",
+      "Th": "08:00-22:00",
+      "Fr": "08:00-22:00",
+      "Sa": "08:00-22:00",
+      "Su": "08:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-161",
@@ -10095,7 +10497,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJEUml2SuVpzER3wqcSc2d9yg"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:30-02:00",
+      "Tu": "07:30-02:00",
+      "We": "07:30-02:00",
+      "Th": "07:30-02:00",
+      "Fr": "07:30-02:00",
+      "Sa": "07:30-02:00",
+      "Su": "07:30-02:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-162",
@@ -10217,7 +10629,7 @@
     "google_maps_name": "The Fern Coffee Sea",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJUZs9AACVpzERDU2CVZEwhMQ",
     "phone": "+84 888 211 440",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/people/The-Fern-Coffee-Sea-Phu-Quoc/61579059610627/",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -10309,7 +10721,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJUZs9AACVpzERDU2CVZEwhMQ"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-22:00",
+      "Tu": "09:00-22:00",
+      "We": "09:00-22:00",
+      "Th": "09:00-22:00",
+      "Fr": "09:00-22:00",
+      "Sa": "09:00-22:00",
+      "Su": "09:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-164",
@@ -10324,7 +10746,7 @@
     "google_maps_name": "SANTO CAFE",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJM56vPyOVpzERkcoihdCbcQg",
     "phone": "+84 907 548 130",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/Thesantocafe",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -10420,7 +10842,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJM56vPyOVpzERkcoihdCbcQg"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "08:00-22:00",
+      "Tu": "08:00-22:00",
+      "We": "08:00-22:00",
+      "Th": "08:00-22:00",
+      "Fr": "08:00-22:00",
+      "Sa": "08:00-22:00",
+      "Su": "08:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-165",
@@ -10524,7 +10956,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ51OpPgCVpzER-TzMZtCOk0o"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:30-22:45",
+      "Tu": "07:30-22:45",
+      "We": "07:30-22:45",
+      "Th": "07:30-22:45",
+      "Fr": "07:30-22:45",
+      "Sa": "07:30-22:45",
+      "Su": "07:30-22:45"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-166",
@@ -10632,7 +11074,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJVef0-G6XpzERfRGPWSjnMSM"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:30-21:00",
+      "Tu": "07:30-21:00",
+      "We": "07:30-21:00",
+      "Th": "07:30-21:00",
+      "Fr": "07:30-21:00",
+      "Sa": "07:30-21:00",
+      "Su": "07:30-21:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-167",
@@ -10734,7 +11186,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJk8rbTrmXpzERJtmse_K7fYA"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:00-22:00",
+      "Tu": "07:00-22:00",
+      "We": "07:00-22:00",
+      "Th": "07:00-22:00",
+      "Fr": "07:00-22:00",
+      "Sa": "07:00-22:00",
+      "Su": "07:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-168",
@@ -10962,7 +11424,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$",
-    "description_vi": "Ẩn mình bên trong khách sạn La Festa Phu Quoc, Curio Collection by Hilton, Luna Folk là không gian speakeasy lounge ấm cúng kết hợp nét cổ điển nước Ý cùng những đêm nhạc jazz sống động. Đây là điểm dừng chân lý tưởng sau giờ xem show để thưởng thức cocktail pha chế riêng, whisky mạch nha đơn và món nhắm tinh tế."
+    "description_vi": "Ẩn mình bên trong khách sạn La Festa Phu Quoc, Curio Collection by Hilton, Luna Folk là không gian speakeasy lounge ấm cúng kết hợp nét cổ điển nước Ý cùng những đêm nhạc jazz sống động. Đây là điểm dừng chân lý tưởng sau giờ xem show để thưởng thức cocktail pha chế riêng, whisky mạch nha đơn và món nhắm tinh tế.",
+    "opening_hours": {
+      "Mo": "closed",
+      "Tu": "closed",
+      "We": "19:00-01:30",
+      "Th": "19:00-01:30",
+      "Fr": "19:00-01:30",
+      "Sa": "19:00-01:30",
+      "Su": "19:00-01:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-170",
@@ -11085,7 +11557,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$",
-    "description_vi": "Nằm tại tầng sảnh của La Festa Phu Quoc, iL Salone tái hiện vẻ thanh lịch của những phòng trà salon Ý cổ điển ngập tràn ánh nắng và hướng thẳng ra biển. Thực khách có thể thưởng thức bộ trà chiều đặc trưng, bánh ngọt thủ công nướng mới mỗi ngày, cà phê espresso thượng hạng và rượu khai vị buổi tối."
+    "description_vi": "Nằm tại tầng sảnh của La Festa Phu Quoc, iL Salone tái hiện vẻ thanh lịch của những phòng trà salon Ý cổ điển ngập tràn ánh nắng và hướng thẳng ra biển. Thực khách có thể thưởng thức bộ trà chiều đặc trưng, bánh ngọt thủ công nướng mới mỗi ngày, cà phê espresso thượng hạng và rượu khai vị buổi tối.",
+    "opening_hours": {
+      "Mo": "09:00-00:00",
+      "Tu": "09:00-00:00",
+      "We": "09:00-00:00",
+      "Th": "09:00-00:00",
+      "Fr": "09:00-00:00",
+      "Sa": "09:00-00:00",
+      "Su": "09:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-171",
@@ -11208,7 +11690,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$",
-    "description_vi": "Tọa lạc trên tầng 6 cao nhất của La Festa Phu Quoc, Curio Collection by Hilton, quầy bar tầng thượng mang cảm hứng bờ biển Amalfi này sở hữu tầm nhìn toàn cảnh Cầu Hôn và đại dương. Thực khách có thể nhâm nhi cocktail thủ công Địa Trung Hải, rượu vang và tapas trong lúc ngắm hoàng hôn rực rỡ cùng pháo hoa hàng đêm."
+    "description_vi": "Tọa lạc trên tầng 6 cao nhất của La Festa Phu Quoc, Curio Collection by Hilton, quầy bar tầng thượng mang cảm hứng bờ biển Amalfi này sở hữu tầm nhìn toàn cảnh Cầu Hôn và đại dương. Thực khách có thể nhâm nhi cocktail thủ công Địa Trung Hải, rượu vang và tapas trong lúc ngắm hoàng hôn rực rỡ cùng pháo hoa hàng đêm.",
+    "opening_hours": {
+      "Mo": "17:00-23:00",
+      "Tu": "17:00-23:00",
+      "We": "17:00-23:00",
+      "Th": "17:00-23:00",
+      "Fr": "17:00-23:00",
+      "Sa": "17:00-23:00",
+      "Su": "17:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-172",
@@ -11223,11 +11715,11 @@
     "google_maps_name": "Sultan Turkish Kebab – Sunset Town Phu Quoc",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJc9wZF96XpzERaOKT6SZjnj4",
     "phone": "+84 906 156 636",
-    "website_url": null,
+    "website_url": "https://www.instagram.com/sultanphuquoc/",
     "instagram_url": null,
-    "status": "published",
+    "status": "private",
     "verification_status": "ai_checked",
-    "verification_note": "Master DB 수집 2026-10, 현장 미확인",
+    "verification_note": "구글맵 프로필 재확인 2026-12-06: 구글맵 Temporarily closed (영업 재개 시 published 복구) → 비공개 전환",
     "google_rating": 4.7,
     "google_review_count": 284,
     "gallery_urls": [
@@ -11314,7 +11806,8 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJc9wZF96XpzERaOKT6SZjnj4"
       }
-    ]
+    ],
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-173",
@@ -11545,7 +12038,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ2_09NpGVpzERNU0LHL9210Q"
       }
     ],
-    "description_vi": "Nằm ngay lối dạo bộ sát biển của chợ đêm VuiFest Bazaar, Giòn Bar sở hữu khoảng sân thượng lộng gió nghe rõ tiếng sóng vỗ rất hợp để ngắm hoàng hôn. Thực khách có thể nhâm nhi bia tươi mát lạnh, cocktail nhiệt đới ăn kèm mực chiên giòn, chả giò và các món xiên nướng thơm lừng."
+    "description_vi": "Nằm ngay lối dạo bộ sát biển của chợ đêm VuiFest Bazaar, Giòn Bar sở hữu khoảng sân thượng lộng gió nghe rõ tiếng sóng vỗ rất hợp để ngắm hoàng hôn. Thực khách có thể nhâm nhi bia tươi mát lạnh, cocktail nhiệt đới ăn kèm mực chiên giòn, chả giò và các món xiên nướng thơm lừng.",
+    "opening_hours": {
+      "Mo": "16:00-00:00",
+      "Tu": "16:00-00:00",
+      "We": "16:00-00:00",
+      "Th": "16:00-00:00",
+      "Fr": "16:00-00:00",
+      "Sa": "16:00-00:00",
+      "Su": "16:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-175",
@@ -12056,7 +12559,7 @@
     "google_maps_name": "Mango Mango",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJxyS9aICXpzERzjprHrHS6HM",
     "phone": "+84 367 450 995",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/vietnamselect",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -12147,7 +12650,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJxyS9aICXpzERzjprHrHS6HM"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-17:00",
+      "Tu": "09:00-17:00",
+      "We": "09:00-17:00",
+      "Th": "09:00-17:00",
+      "Fr": "09:00-17:00",
+      "Sa": "09:00-17:00",
+      "Su": "09:00-17:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-181",
@@ -12252,7 +12765,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_UidppuWpzERKabcboVlovw"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "06:30-23:00",
+      "Tu": "06:30-23:00",
+      "We": "06:30-23:00",
+      "Th": "06:30-23:00",
+      "Fr": "06:30-23:00",
+      "Sa": "06:30-23:00",
+      "Su": "06:30-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-182",
@@ -12354,7 +12877,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ--rCzyWVpzERa9vsKRhIrxk"
       }
     ],
-    "description_vi": "Mở cửa 24/24 tại số 140 đường Amalfi ngay trung tâm Thị trấn Hoàng Hôn, Tony Mart CN3 cung cấp đầy đủ nước suối, bia lạnh, mì ly, đồ ăn vặt, kem chống nắng và nhu yếu phẩm du lịch bất kể đêm muộn sau giờ xem pháo hoa."
+    "description_vi": "Mở cửa 24/24 tại số 140 đường Amalfi ngay trung tâm Thị trấn Hoàng Hôn, Tony Mart CN3 cung cấp đầy đủ nước suối, bia lạnh, mì ly, đồ ăn vặt, kem chống nắng và nhu yếu phẩm du lịch bất kể đêm muộn sau giờ xem pháo hoa.",
+    "opening_hours": {
+      "Mo": "07:00-01:00",
+      "Tu": "07:00-01:00",
+      "We": "07:00-01:00",
+      "Th": "07:00-01:00",
+      "Fr": "07:00-01:00",
+      "Sa": "07:00-01:00",
+      "Su": "07:00-01:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-184",
@@ -12456,7 +12989,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJX0-mNgCVpzERuUC87Bnl3G8"
       }
     ],
-    "description_vi": "Tọa lạc trên đường Amalfi ngay sát cổng chợ đêm VuiFest Bazaar, Vietnam Select là siêu thị quy mô lớn bán đúng giá niêm yết và hỗ trợ thanh toán thẻ tiện lợi. Du khách có thể mua sắm thoải mái trái cây nhiệt đới tươi, bia rượu, mì Hàn Quốc cùng đặc sản hồ tiêu, cà phê, đậu phộng Phú Quốc làm quà."
+    "description_vi": "Tọa lạc trên đường Amalfi ngay sát cổng chợ đêm VuiFest Bazaar, Vietnam Select là siêu thị quy mô lớn bán đúng giá niêm yết và hỗ trợ thanh toán thẻ tiện lợi. Du khách có thể mua sắm thoải mái trái cây nhiệt đới tươi, bia rượu, mì Hàn Quốc cùng đặc sản hồ tiêu, cà phê, đậu phộng Phú Quốc làm quà.",
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "09:00-23:00",
+      "Th": "09:00-23:00",
+      "Fr": "09:00-23:00",
+      "Sa": "09:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-186",
@@ -12568,7 +13111,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJTRy1mL6VpzERoC2sDLhsG2w"
       }
     ],
-    "description_vi": "Tọa lạc tại gian hàng P02 chợ đêm VuiFest Bazaar, Queen Of Islands chuyên phục vụ sữa chua Hy Lạp làm thủ công sánh đặc và trà sữa hạt thuần chay thanh nhẹ. Các phần Greek yogurt kết hợp trái cây nhiệt đới tươi, granola giòn và mật ong là món tráng miệng lành mạnh rất được yêu thích khi dạo chợ đêm."
+    "description_vi": "Tọa lạc tại gian hàng P02 chợ đêm VuiFest Bazaar, Queen Of Islands chuyên phục vụ sữa chua Hy Lạp làm thủ công sánh đặc và trà sữa hạt thuần chay thanh nhẹ. Các phần Greek yogurt kết hợp trái cây nhiệt đới tươi, granola giòn và mật ong là món tráng miệng lành mạnh rất được yêu thích khi dạo chợ đêm.",
+    "opening_hours": {
+      "Mo": "17:00-23:30",
+      "Tu": "17:00-23:30",
+      "We": "17:00-23:30",
+      "Th": "17:00-23:30",
+      "Fr": "17:00-23:30",
+      "Sa": "17:00-23:30",
+      "Su": "17:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-187",
@@ -12763,7 +13316,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJrZVSrMGVpzERwEKKl8CoFhY"
       }
     ],
-    "description_vi": "Hoạt động xuyên suốt 24/24 tại căn AT137 Đại lộ New thuộc khu Sun Grand City, SSMART 24H đáp ứng nhanh nhu cầu mua sắm bất kể ngày đêm. Cửa hàng có sẵn nước khoáng lạnh, bia, mì ly Hàn Quốc, kem, kem chống nắng, xịt chống muỗi và đồ dùng cá nhân thiết yếu."
+    "description_vi": "Hoạt động xuyên suốt 24/24 tại căn AT137 Đại lộ New thuộc khu Sun Grand City, SSMART 24H đáp ứng nhanh nhu cầu mua sắm bất kể ngày đêm. Cửa hàng có sẵn nước khoáng lạnh, bia, mì ly Hàn Quốc, kem, kem chống nắng, xịt chống muỗi và đồ dùng cá nhân thiết yếu.",
+    "opening_hours": {
+      "Mo": "00:00-24:00",
+      "Tu": "00:00-24:00",
+      "We": "00:00-24:00",
+      "Th": "00:00-24:00",
+      "Fr": "00:00-24:00",
+      "Sa": "00:00-24:00",
+      "Su": "00:00-24:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-191",
@@ -12831,7 +13394,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJhRYHJwCXpzERee2VZCGiccg"
       }
     ],
-    "description_vi": "Nằm trên đường Sorrento 3 giữa khu khách sạn boutique ven biển, THALA MART là điểm mua sắm tiện lợi với giá bán rõ ràng. Quầy kệ đầy đủ nước suối bình lớn, bia nước ngọt ướp lạnh, mì gói và bánh kẹo Hàn Quốc, trái cây tươi cùng đậu phộng Phú Quốc."
+    "description_vi": "Nằm trên đường Sorrento 3 giữa khu khách sạn boutique ven biển, THALA MART là điểm mua sắm tiện lợi với giá bán rõ ràng. Quầy kệ đầy đủ nước suối bình lớn, bia nước ngọt ướp lạnh, mì gói và bánh kẹo Hàn Quốc, trái cây tươi cùng đậu phộng Phú Quốc.",
+    "opening_hours": {
+      "Mo": "07:00-23:00",
+      "Tu": "07:00-23:00",
+      "We": "07:00-23:00",
+      "Th": "07:00-23:00",
+      "Fr": "07:00-23:00",
+      "Sa": "07:00-23:00",
+      "Su": "07:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-192",
@@ -12898,7 +13471,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJnYlOSfWXpzERzpfC_jsVFlM"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "09:00-23:00",
+      "Th": "09:00-23:00",
+      "Fr": "09:00-23:00",
+      "Sa": "09:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-193",
@@ -13008,7 +13591,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJq-MaQQCVpzERMbW2Y8JvlMI"
       }
     ],
-    "description_vi": "Nằm trong khu phố Sunset Bazaar nhộn nhịp, Lemon Queen là tiệm cà phê tráng miệng và brunch lành mạnh nổi bật với các thố sữa chua Hy Lạp trái cây tươi cùng nước chanh ép mát lạnh. Thực đơn hấp dẫn gồm yogurt xoài – thanh long – việt quất, bánh sừng bò bơ tươi và sinh tố giải nhiệt."
+    "description_vi": "Nằm trong khu phố Sunset Bazaar nhộn nhịp, Lemon Queen là tiệm cà phê tráng miệng và brunch lành mạnh nổi bật với các thố sữa chua Hy Lạp trái cây tươi cùng nước chanh ép mát lạnh. Thực đơn hấp dẫn gồm yogurt xoài – thanh long – việt quất, bánh sừng bò bơ tươi và sinh tố giải nhiệt.",
+    "opening_hours": {
+      "Mo": "08:00-23:30",
+      "Tu": "08:00-23:30",
+      "We": "08:00-23:30",
+      "Th": "08:00-23:30",
+      "Fr": "08:00-23:30",
+      "Sa": "08:00-23:30",
+      "Su": "08:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-194",
@@ -13075,7 +13668,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ1UtCOACXpzERXQalSAj65cU"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:00-22:30",
+      "Tu": "07:00-22:30",
+      "We": "07:00-22:30",
+      "Th": "07:00-22:30",
+      "Fr": "07:00-22:30",
+      "Sa": "07:00-22:30",
+      "Su": "07:00-22:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-195",
@@ -13175,7 +13778,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJvStN7o-VpzERtAxqXhgc9Ik"
       }
     ],
-    "description_vi": "Tọa lạc trên đường Positano (gần căn Pos 77), B&B Mart là cửa hàng tiện lợi quen thuộc ngay lối về của nhiều khách sạn trung tâm. Khách dễ dàng ghé mua bia lạnh, nước suối, mì ly Hàn Quốc, đồ nhắm, áo mưa, đồ vệ sinh cá nhân và quà vặt đặc sản Phú Quốc."
+    "description_vi": "Tọa lạc trên đường Positano (gần căn Pos 77), B&B Mart là cửa hàng tiện lợi quen thuộc ngay lối về của nhiều khách sạn trung tâm. Khách dễ dàng ghé mua bia lạnh, nước suối, mì ly Hàn Quốc, đồ nhắm, áo mưa, đồ vệ sinh cá nhân và quà vặt đặc sản Phú Quốc.",
+    "opening_hours": {
+      "Mo": "00:00-24:00",
+      "Tu": "00:00-24:00",
+      "We": "00:00-24:00",
+      "Th": "00:00-24:00",
+      "Fr": "00:00-24:00",
+      "Sa": "00:00-24:00",
+      "Su": "00:00-24:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-197",
@@ -13310,7 +13923,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJp_CkEwCXpzERY7WxGGwTwAQ"
       }
     ],
-    "description_vi": "Nằm tại số 334 đường Nguyễn Văn Cừ trên trục chính nối An Thới và Thị trấn Hoàng Hôn, HomeMart mang đến mức giá tiêu dùng địa phương rất hợp lý. Cửa hàng cung cấp đầy đủ thùng nước suối, bia rượu, bánh kẹo Hàn Quốc và nhập khẩu, trái cây tươi cùng hồ tiêu Phú Quốc."
+    "description_vi": "Nằm tại số 334 đường Nguyễn Văn Cừ trên trục chính nối An Thới và Thị trấn Hoàng Hôn, HomeMart mang đến mức giá tiêu dùng địa phương rất hợp lý. Cửa hàng cung cấp đầy đủ thùng nước suối, bia rượu, bánh kẹo Hàn Quốc và nhập khẩu, trái cây tươi cùng hồ tiêu Phú Quốc.",
+    "opening_hours": {
+      "Mo": "08:00-22:00",
+      "Tu": "08:00-22:00",
+      "We": "08:00-22:00",
+      "Th": "08:00-22:00",
+      "Fr": "08:00-22:00",
+      "Sa": "08:00-22:00",
+      "Su": "08:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-199",
@@ -13378,7 +14001,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJOZDMI8qXpzERJS8UXPB_0pw"
       }
     ],
-    "description_vi": "Phục vụ khu vực Khu 2 An Thới gần Thị trấn Hoàng Hôn và Bãi Khem, Cocomart An Thới là siêu thị mini sạch sẽ với giá bán niêm yết phải chăng. Khách du lịch có thể ghé mua nước giải khát, sữa, mì gói Hàn Quốc, trái cây tươi, đồ đi biển cùng cà phê và hạt sấy Phú Quốc."
+    "description_vi": "Phục vụ khu vực Khu 2 An Thới gần Thị trấn Hoàng Hôn và Bãi Khem, Cocomart An Thới là siêu thị mini sạch sẽ với giá bán niêm yết phải chăng. Khách du lịch có thể ghé mua nước giải khát, sữa, mì gói Hàn Quốc, trái cây tươi, đồ đi biển cùng cà phê và hạt sấy Phú Quốc.",
+    "opening_hours": {
+      "Mo": "08:00-21:30",
+      "Tu": "08:00-21:30",
+      "We": "08:00-21:30",
+      "Th": "08:00-21:30",
+      "Fr": "08:00-21:30",
+      "Sa": "08:00-21:30",
+      "Su": "08:00-21:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-200",
@@ -13393,7 +14026,7 @@
     "google_maps_name": "DUGONG MART",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ2xD_WwCXpzER-iMnVxEhwYc",
     "phone": "+84 798 307 979",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/profile.php?id=61555694579188",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -13446,7 +14079,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ2xD_WwCXpzER-iMnVxEhwYc"
       }
     ],
-    "description_vi": "Nằm tại khu phố 6 trên tuyến đường nối Thị trấn Hoàng Hôn và các resort Bãi Khem, DUGONG MART rất tiện để mua sắm trọn gói trước khi nhận phòng khách sạn hay biệt thự. Cửa hàng có đầy đủ nước suối, bia rượu, mì Hàn Quốc, đồ ăn nhẹ, bỉm sữa trẻ em và đặc sản quà tặng Phú Quốc."
+    "description_vi": "Nằm tại khu phố 6 trên tuyến đường nối Thị trấn Hoàng Hôn và các resort Bãi Khem, DUGONG MART rất tiện để mua sắm trọn gói trước khi nhận phòng khách sạn hay biệt thự. Cửa hàng có đầy đủ nước suối, bia rượu, mì Hàn Quốc, đồ ăn nhẹ, bỉm sữa trẻ em và đặc sản quà tặng Phú Quốc.",
+    "opening_hours": {
+      "Mo": "07:00-23:00",
+      "Tu": "07:00-23:00",
+      "We": "07:00-23:00",
+      "Th": "07:00-23:00",
+      "Fr": "07:00-23:00",
+      "Sa": "07:00-23:00",
+      "Su": "07:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-201",
@@ -14461,7 +15104,17 @@
       "블랙스파 시그니처 대나무 & 아로마 전신 마사지",
       "집중 발 & 종아리 피로 회복 마사지",
       "프라이빗 커플 & 가족 맞춤 스파 패키지"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-22:00",
+      "Tu": "10:00-22:00",
+      "We": "10:00-22:00",
+      "Th": "10:00-22:00",
+      "Fr": "10:00-22:00",
+      "Sa": "10:00-22:00",
+      "Su": "10:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-228",
@@ -14578,7 +15231,17 @@
       "목·어깨 집중 & 호랑이 연고 릴렉싱 케어",
       "가족·여행 마지막 날 토탈 힐링 코스"
     ],
-    "description_vi": "Tọa lạc tại số 72 đường Amalfi ngay đối diện khách sạn La Festa Hilton, SPA THE - L được du khách yêu thích nhờ bảng khảo sát chi tiết giúp tùy chỉnh lực ấn và vùng trị liệu mong muốn. Các liệu trình nổi bật gồm massage tinh dầu toàn thân, đá nóng, chăm sóc dịu da cháy nắng bằng nha đam cùng phòng tắm tráng sạch sẽ."
+    "description_vi": "Tọa lạc tại số 72 đường Amalfi ngay đối diện khách sạn La Festa Hilton, SPA THE - L được du khách yêu thích nhờ bảng khảo sát chi tiết giúp tùy chỉnh lực ấn và vùng trị liệu mong muốn. Các liệu trình nổi bật gồm massage tinh dầu toàn thân, đá nóng, chăm sóc dịu da cháy nắng bằng nha đam cùng phòng tắm tráng sạch sẽ.",
+    "opening_hours": {
+      "Mo": "08:00-22:00",
+      "Tu": "08:00-22:00",
+      "We": "08:00-22:00",
+      "Th": "08:00-22:00",
+      "Fr": "08:00-22:00",
+      "Sa": "08:00-22:00",
+      "Su": "08:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-229",
@@ -14639,7 +15302,7 @@
     "google_maps_name": "Chip’s Spa & Nail - 58 Venice (Sunset Town Phu Quoc)",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJebcgOgCVpzERju4UV3vLlHw",
     "phone": "+84 907 902 369",
-    "website_url": null,
+    "website_url": "https://www.instagram.com/chipsspanail",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -14737,7 +15400,17 @@
       "정통 타이 스트레칭 & 경혈 지압 마사지",
       "1층 라운지 발 지압 마사지",
       "젤 네일 & 페디큐어 케어"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-00:00",
+      "Tu": "09:00-00:00",
+      "We": "09:00-00:00",
+      "Th": "09:00-00:00",
+      "Fr": "09:00-00:00",
+      "Sa": "09:00-00:00",
+      "Su": "09:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-231",
@@ -14850,7 +15523,17 @@
       "킹 스파 시그니처 전신 마사지 (60분 / 90분)",
       "발·종아리 & 목·어깨 집중 마사지",
       "핫스톤 & 허벌 릴렉싱 테라피"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-00:00",
+      "Tu": "09:00-00:00",
+      "We": "09:00-00:00",
+      "Th": "09:00-00:00",
+      "Fr": "09:00-00:00",
+      "Sa": "00:00-24:00",
+      "Su": "09:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-232",
@@ -14865,7 +15548,7 @@
     "google_maps_name": "SUNSET BLOOM SPA",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ7VnT_3uVpzER4yazXSkfeG8",
     "phone": "+84 867 525 879",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/share/19Na48CYSH/",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -14962,7 +15645,17 @@
       "선셋 블룸 시그니처 전신 마사지",
       "리프레싱 발 & 다리 집중 마사지",
       "따뜻한 생강차 & 생망고 다과 케어"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "11:00-00:00",
+      "Tu": "11:00-00:00",
+      "We": "11:00-00:00",
+      "Th": "11:00-00:00",
+      "Fr": "11:00-00:00",
+      "Sa": "11:00-00:00",
+      "Su": "11:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-233",
@@ -15107,7 +15800,17 @@
       "사쿠라쿄 아로마 바디 마사지",
       "풋 & 종아리 리플렉솔로지 마사지",
       "수분 진정 마스크팩 & 두피 케어"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "09:00-23:00",
+      "Th": "09:00-23:00",
+      "Fr": "09:00-23:00",
+      "Sa": "09:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-235",
@@ -15220,7 +15923,17 @@
       "베트남 전통 허벌 샴푸(머리감기) & 두피·어깨 마사지",
       "오아시스 전신 아로마 & 핫스톤 마사지",
       "젤 네일 아트 & 풋 스파"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "09:00-23:00",
+      "Th": "09:00-23:00",
+      "Fr": "09:00-23:00",
+      "Sa": "09:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-236",
@@ -15235,7 +15948,7 @@
     "google_maps_name": "Véra Spa & Nail (Phú Quốc Sunset Town)",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJX9gYEACVpzERCpsaoOzb3R0",
     "phone": "+84 988 323 930",
-    "website_url": null,
+    "website_url": "https://www.instagram.com/veraspanail/",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -15336,7 +16049,8 @@
       "맞춤 디자인 젤 네일 & 페디큐어",
       "딥 릴렉싱 발 마사지",
       "아로마 전신 마사지 (승합차 픽드랍 지원)"
-    ]
+    ],
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-237",
@@ -15448,7 +16162,17 @@
       "루미 시그니처 풋 & 하체 집중 마사지",
       "전신 아로마 & 핫스톤 테라피",
       "목·어깨·등 집중 지압 케어"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-00:00",
+      "Tu": "09:00-00:00",
+      "We": "09:00-00:00",
+      "Th": "09:00-00:00",
+      "Fr": "09:00-00:00",
+      "Sa": "09:00-00:00",
+      "Su": "09:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-238",
@@ -15463,7 +16187,7 @@
     "google_maps_name": "Candle Spa",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJAXBY4QaNpzERRzRNokHlSgY",
     "phone": "+84 337 777 334",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/Candle-Spa-100267874818477/",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -15560,7 +16284,8 @@
       "캔들 스파 시그니처 아로마 바디 마사지",
       "핫스톤 & 딥티슈 전신 마사지",
       "릴렉싱 발 마사지 & 허벌 티 서비스"
-    ]
+    ],
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-239",
@@ -15702,7 +16427,17 @@
       "한즈 선셋 스파 2호점 시그니처 전신 마사지",
       "발 리플렉솔로지 & 어깨 집중 마사지",
       "베트남식 샴푸 & 페이셜 케어"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "09:00-23:00",
+      "Th": "09:00-23:00",
+      "Fr": "09:00-23:00",
+      "Sa": "09:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-242",
@@ -15847,7 +16582,17 @@
       "루나 릴렉싱 발 마사지",
       "전신 아로마 & 타이 마사지",
       "젤 네일 & 페디큐어 스파"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "08:00-23:00",
+      "Tu": "08:00-23:00",
+      "We": "08:00-23:00",
+      "Th": "08:00-23:00",
+      "Fr": "08:00-23:00",
+      "Sa": "08:00-23:00",
+      "Su": "08:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-244",
@@ -15969,7 +16714,17 @@
       "전신 아로마 & 발 마사지",
       "베트남식 힐링 샴푸 & 두피·목·어깨 케어",
       "핫스톤 & 알로에 선번 진정 마사지"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-23:30",
+      "Tu": "09:00-23:30",
+      "We": "09:00-23:30",
+      "Th": "09:00-23:30",
+      "Fr": "09:00-23:30",
+      "Sa": "09:00-23:30",
+      "Su": "09:00-23:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-245",
@@ -16118,7 +16873,17 @@
       "솔라나 아로마 전신 마사지",
       "발 지압 리플렉솔로지 마사지"
     ],
-    "description_vi": "Tọa lạc tại căn A103 đường Amalfi ven biển, SOLANA Spa là điểm chăm sóc sức khỏe được du khách đánh giá rất cao nhờ không gian trị liệu yên tĩnh và kỹ thuật viên tận tâm. Các liệu trình đặc trưng gồm massage tinh dầu bạc hà làm mát cơ thể, phục hồi da cháy nắng và trị liệu đá nóng bazan."
+    "description_vi": "Tọa lạc tại căn A103 đường Amalfi ven biển, SOLANA Spa là điểm chăm sóc sức khỏe được du khách đánh giá rất cao nhờ không gian trị liệu yên tĩnh và kỹ thuật viên tận tâm. Các liệu trình đặc trưng gồm massage tinh dầu bạc hà làm mát cơ thể, phục hồi da cháy nắng và trị liệu đá nóng bazan.",
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "10:00-23:00",
+      "Th": "10:00-23:00",
+      "Fr": "10:00-23:00",
+      "Sa": "10:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-247",
@@ -16231,7 +16996,17 @@
       "딥티슈 & 정통 타이 전신 마사지",
       "선셋 뷰 발 & 전신 릴렉싱 코스",
       "재방문 할인 & 숙소 픽업 연계 스파 코스"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-01:00",
+      "Tu": "10:00-01:00",
+      "We": "10:00-01:00",
+      "Th": "10:00-01:00",
+      "Fr": "10:00-01:00",
+      "Sa": "10:00-01:00",
+      "Su": "10:00-01:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-248",
@@ -16344,7 +17119,17 @@
       "미스 띠엔 아로마 전신 마사지",
       "발 & 어깨 피로 회복 마사지",
       "커플 & 가족 힐링 스파 코스"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "10:00-00:30",
+      "Tu": "10:00-00:30",
+      "We": "10:00-00:30",
+      "Th": "10:00-00:30",
+      "Fr": "10:00-00:30",
+      "Sa": "10:00-00:30",
+      "Su": "10:00-00:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-249",
@@ -16359,7 +17144,7 @@
     "google_maps_name": "Sunset Spa Phú Quốc",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJO4Xsb_qNpzER-PmClNP5660",
     "phone": "+84 819 860 168",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/sunsetspa.anthoiphuquoc/",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -16456,7 +17241,17 @@
       "허브향 눈 온열 마사지 & 아로마 전신 케어",
       "물놀이 후 진정 바디 & 풋 마사지",
       "목·어깨 & 발 집중 지압"
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-23:00",
+      "Tu": "09:00-23:00",
+      "We": "09:00-23:00",
+      "Th": "09:00-23:00",
+      "Fr": "09:00-23:00",
+      "Sa": "09:00-23:00",
+      "Su": "09:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-250",
@@ -17153,7 +17948,7 @@
     "google_maps_name": "Chợ Đêm Vui-Fest Bazaar Sunset Town",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJe-XGILOVpzERFUpU0tLXMoY",
     "phone": "+84 886 045 888",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/VuiFest.Bazaar",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -17246,7 +18041,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJe-XGILOVpzERFUpU0tLXMoY"
       }
     ],
-    "description_vi": "Hoạt động hàng ngày từ 16:00 đến 24:00 dọc 400m bờ biển Thị trấn Hoàng Hôn, Vui-Fest Bazaar là chợ đêm bên biển sáng tạo đầu tiên tại Việt Nam. Hơn 50 gian hàng ẩm thực đường phố, hải sản, thủ công mỹ nghệ kết hợp cùng các suất diễn đường phố Loảng Xoảng sôi động tạo nên không khí lễ hội ngập tràn."
+    "description_vi": "Hoạt động hàng ngày từ 16:00 đến 24:00 dọc 400m bờ biển Thị trấn Hoàng Hôn, Vui-Fest Bazaar là chợ đêm bên biển sáng tạo đầu tiên tại Việt Nam. Hơn 50 gian hàng ẩm thực đường phố, hải sản, thủ công mỹ nghệ kết hợp cùng các suất diễn đường phố Loảng Xoảng sôi động tạo nên không khí lễ hội ngập tràn.",
+    "opening_hours": {
+      "Mo": "18:00-00:00",
+      "Tu": "18:00-00:00",
+      "We": "18:00-00:00",
+      "Th": "18:00-00:00",
+      "Fr": "18:00-00:00",
+      "Sa": "18:00-00:00",
+      "Su": "18:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-258",
@@ -17468,7 +18273,17 @@
       "wheelchair_accessible_parking": "yes"
     },
     "price_level": "$$$$",
-    "description_vi": "Khởi hành từ nhà ga An Thới mang kiến trúc Đấu trường La Mã, tuyến cáp treo 3 dây vượt biển Hòn Thơm dài 7.899,9m giữ kỷ lục Guinness dài nhất thế giới. Du khách được thu trọn vẻ đẹp biển trời Nam đảo từ trên cao trước khi vui chơi tại công viên nước Aquatopia; lưu ý khung giờ nghỉ trưa bảo trì khoảng 11:30–13:30."
+    "description_vi": "Khởi hành từ nhà ga An Thới mang kiến trúc Đấu trường La Mã, tuyến cáp treo 3 dây vượt biển Hòn Thơm dài 7.899,9m giữ kỷ lục Guinness dài nhất thế giới. Du khách được thu trọn vẻ đẹp biển trời Nam đảo từ trên cao trước khi vui chơi tại công viên nước Aquatopia; lưu ý khung giờ nghỉ trưa bảo trì khoảng 11:30–13:30.",
+    "opening_hours": {
+      "Mo": "09:00-11:30, 13:30-17:00",
+      "Tu": "09:00-11:30, 13:30-17:00",
+      "We": "09:00-11:30, 13:30-17:00",
+      "Th": "09:00-11:30, 13:30-17:00",
+      "Fr": "09:00-11:30, 13:30-17:00",
+      "Sa": "09:00-11:30, 13:30-17:00",
+      "Su": "09:00-11:30, 13:30-17:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-260",
@@ -17682,7 +18497,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJb5dRi2aVpzER5yka1zrbkLM"
       }
     ],
-    "description_vi": "Được chắp bút bởi kiến trúc sư lừng danh Bill Bensley, Sun Signature Gallery là tuyệt tác kiến trúc và trung tâm sự kiện mang phong cách nghệ thuật Mid-Century Modern độc bản tại Thị trấn Hoàng Hôn. Mặt tiền hình khối rực rỡ là tọa độ chụp ảnh yêu thích của du khách, còn không gian nội thất mở cửa theo các kỳ triển lãm và hội nghị."
+    "description_vi": "Được chắp bút bởi kiến trúc sư lừng danh Bill Bensley, Sun Signature Gallery là tuyệt tác kiến trúc và trung tâm sự kiện mang phong cách nghệ thuật Mid-Century Modern độc bản tại Thị trấn Hoàng Hôn. Mặt tiền hình khối rực rỡ là tọa độ chụp ảnh yêu thích của du khách, còn không gian nội thất mở cửa theo các kỳ triển lãm và hội nghị.",
+    "opening_hours": {
+      "Mo": "08:00-16:30",
+      "Tu": "08:00-16:30",
+      "We": "08:00-16:30",
+      "Th": "08:00-16:30",
+      "Fr": "08:00-16:30",
+      "Sa": "08:00-16:30",
+      "Su": "08:00-16:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-262",
@@ -17773,7 +18598,17 @@
         "source_page_url": "https://www.google.com/maps/place/Money+Exchange+Sunset+Town/@10.0307205,104.0064964,17z/data=!3m1!4b1!4m6!3m5!1s0x31a795a767853a57:0xbc33c0bcca270168!8m2!3d10.0307205!4d104.0064964!16s%2Fg%2F11zcxx1f31?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
     ],
-    "description_vi": "Nằm ngay khu trung tâm gần số 42 đường Amalfi, quầy Money Exchange Sunset Town hỗ trợ du khách quy đổi nhanh USD và các ngoại tệ phổ biến sang tiền mặt Việt Nam Đồng (VND). Bạn nên mang theo hộ chiếu và kiểm tra trực tiếp bảng tỷ giá niêm yết tại quầy trước khi giao dịch."
+    "description_vi": "Nằm ngay khu trung tâm gần số 42 đường Amalfi, quầy Money Exchange Sunset Town hỗ trợ du khách quy đổi nhanh USD và các ngoại tệ phổ biến sang tiền mặt Việt Nam Đồng (VND). Bạn nên mang theo hộ chiếu và kiểm tra trực tiếp bảng tỷ giá niêm yết tại quầy trước khi giao dịch.",
+    "opening_hours": {
+      "Mo": "10:00-22:30",
+      "Tu": "10:00-22:30",
+      "We": "10:00-22:30",
+      "Th": "10:00-22:30",
+      "Fr": "10:00-22:30",
+      "Sa": "10:00-22:30",
+      "Su": "10:00-22:30"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-264",
@@ -18011,7 +18846,17 @@
         "source_page_url": "https://www.google.com/maps?cid=11676667545235786167"
       }
     ],
-    "description_vi": "Tọa lạc tại căn AT 96 Đại lộ New thuộc khu đô thị New An Thới, quầy đổi tiền Sol Cosy nằm ngay trục đường tập trung nhiều khách sạn và nhà hàng hải sản. Đây là điểm ghé thuận tiện để du khách đổi ngoại tệ sang tiền mặt VND trước khi đi ăn tối hay dạo chợ đêm."
+    "description_vi": "Tọa lạc tại căn AT 96 Đại lộ New thuộc khu đô thị New An Thới, quầy đổi tiền Sol Cosy nằm ngay trục đường tập trung nhiều khách sạn và nhà hàng hải sản. Đây là điểm ghé thuận tiện để du khách đổi ngoại tệ sang tiền mặt VND trước khi đi ăn tối hay dạo chợ đêm.",
+    "opening_hours": {
+      "Mo": "08:00-22:00",
+      "Tu": "08:00-22:00",
+      "We": "08:00-22:00",
+      "Th": "08:00-22:00",
+      "Fr": "08:00-22:00",
+      "Sa": "08:00-22:00",
+      "Su": "08:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-268",
@@ -18102,7 +18947,17 @@
         "source_page_url": "https://www.google.com/maps/place/G%26G+Money+Exchange+Sunset+Town/@10.0285625,104.0083125,17z/data=!3m1!4b1!4m6!3m5!1s0x31a7951d2df1a4ed:0xec09ff3fab413b03!8m2!3d10.0285625!4d104.0083125!16s%2Fg%2F11zc29cf1g?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
     ],
-    "description_vi": "Nằm tại khu vực kết nối phố Positano và Amalfi của Thị trấn Hoàng Hôn, G&G Money Exchange phục vụ nhanh chóng nhu cầu đổi ngoại tệ của khách lưu trú quanh các khách sạn boutique. Du khách chỉ cần đi bộ vài phút để xem tỷ giá trực tiếp và đổi tiền mặt VND chi tiêu hàng ngày."
+    "description_vi": "Nằm tại khu vực kết nối phố Positano và Amalfi của Thị trấn Hoàng Hôn, G&G Money Exchange phục vụ nhanh chóng nhu cầu đổi ngoại tệ của khách lưu trú quanh các khách sạn boutique. Du khách chỉ cần đi bộ vài phút để xem tỷ giá trực tiếp và đổi tiền mặt VND chi tiêu hàng ngày.",
+    "opening_hours": {
+      "Mo": "08:00-23:00",
+      "Tu": "08:00-23:00",
+      "We": "08:00-23:00",
+      "Th": "08:00-23:00",
+      "Fr": "08:00-23:00",
+      "Sa": "08:00-23:00",
+      "Su": "08:00-23:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-270",
@@ -18117,7 +18972,7 @@
     "google_maps_name": "Sunset Bazaar Phú Quốc",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJPZGZytL1MjERhJRt3am-myo",
     "phone": "+84 939 626 510",
-    "website_url": null,
+    "website_url": "https://www.facebook.com/SunsetBazaarPhuQuoc",
     "instagram_url": null,
     "status": "published",
     "verification_status": "ai_checked",
@@ -18207,7 +19062,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJPZGZytL1MjERhJRt3am-myo"
       }
     ],
-    "description_vi": "Kết nối quảng trường Tháp Đồng Hồ với dãy phố biển Venice và Amalfi, Sunset Bazaar là khu phố thương mại đi bộ mang đậm hơi thở châu Âu phóng khoáng. Dọc những dãy nhà màu pastel rực rỡ là chuỗi tiệm bánh thủ công, quán cà phê, nhà hàng và tiệm tráng miệng hướng biển cực kỳ nhộn nhịp."
+    "description_vi": "Kết nối quảng trường Tháp Đồng Hồ với dãy phố biển Venice và Amalfi, Sunset Bazaar là khu phố thương mại đi bộ mang đậm hơi thở châu Âu phóng khoáng. Dọc những dãy nhà màu pastel rực rỡ là chuỗi tiệm bánh thủ công, quán cà phê, nhà hàng và tiệm tráng miệng hướng biển cực kỳ nhộn nhịp.",
+    "opening_hours": {
+      "Mo": "07:00-00:00",
+      "Tu": "07:00-00:00",
+      "We": "07:00-00:00",
+      "Th": "07:00-00:00",
+      "Fr": "07:00-00:00",
+      "Sa": "07:00-00:00",
+      "Su": "07:00-00:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-271",
@@ -18269,7 +19134,17 @@
         "source_page_url": "https://www.google.com/maps/place/EXMoney+Sunset+Town+%7C+Currency+Exchange/@10.0311981,104.0062552,17z/data=!3m1!4b1!4m6!3m5!1s0x31a7977863098eb1:0x445f906e0c787112!8m2!3d10.0311981!4d104.0062552!16s%2Fg%2F11ysmcc_3m?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
     ],
-    "description_vi": "Tọa lạc tại số 25 đường Amalfi gần quảng trường ga cáp treo và dãy nhà hàng ven biển, EXMoney Sunset Town là quầy thu đổi ngoại tệ khang trang, dễ tìm. Khách du lịch có thể kiểm tra minh bạch tỷ giá trong ngày cho USD, EUR, KRW cùng nhiều đồng tiền phổ biến khác."
+    "description_vi": "Tọa lạc tại số 25 đường Amalfi gần quảng trường ga cáp treo và dãy nhà hàng ven biển, EXMoney Sunset Town là quầy thu đổi ngoại tệ khang trang, dễ tìm. Khách du lịch có thể kiểm tra minh bạch tỷ giá trong ngày cho USD, EUR, KRW cùng nhiều đồng tiền phổ biến khác.",
+    "opening_hours": {
+      "Mo": "08:00-22:00",
+      "Tu": "08:00-22:00",
+      "We": "08:00-22:00",
+      "Th": "08:00-22:00",
+      "Fr": "08:00-22:00",
+      "Sa": "08:00-22:00",
+      "Su": "08:00-22:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-272",
@@ -18501,7 +19376,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJNQRxBrKVpzERhBI9igVrm6k"
       }
     ],
-    "description_vi": "Nằm ngay cạnh lối dạo biển Thị trấn Hoàng Hôn, Phu Quoc Brew House gây ấn tượng mạnh với kiến trúc châu Âu sắc hồng pastel độc đáo nơi ủ dòng bia thủ công Sun KraftBeer chuẩn Đức. Công trình vừa là điểm chụp ảnh nổi bật vừa cung cấp nguồn bia tươi mát lạnh cho nhà hàng Sun Bavaria kế bên."
+    "description_vi": "Nằm ngay cạnh lối dạo biển Thị trấn Hoàng Hôn, Phu Quoc Brew House gây ấn tượng mạnh với kiến trúc châu Âu sắc hồng pastel độc đáo nơi ủ dòng bia thủ công Sun KraftBeer chuẩn Đức. Công trình vừa là điểm chụp ảnh nổi bật vừa cung cấp nguồn bia tươi mát lạnh cho nhà hàng Sun Bavaria kế bên.",
+    "opening_hours": {
+      "Mo": "00:00-24:00",
+      "Tu": "00:00-24:00",
+      "We": "00:00-24:00",
+      "Th": "00:00-24:00",
+      "Fr": "00:00-24:00",
+      "Sa": "00:00-24:00",
+      "Su": "00:00-24:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-276",
@@ -18594,7 +19479,17 @@
         "source_page_url": "https://www.google.com/maps/place/MB+ATM+(N%E1%BB%99p%2Fr%C3%BAt+ti%E1%BB%81n)/@10.0354681,104.0047262,17z/data=!3m1!4b1!4m6!3m5!1s0x31a795a76f3e1dd5:0x59601c942346d73f!8m2!3d10.0354681!4d104.0047262!16s%2Fg%2F11ysrr7dk4?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
     ],
-    "description_vi": "Đặt trên trục Đường New tại Thị trấn Hoàng Hôn, cây ATM chính thức của Ngân hàng Quân đội (MB Bank) hỗ trợ rút và nộp tiền mặt VND cùng thẻ quốc tế Visa, Mastercard. Màn hình máy hiển thị rõ hạn mức giao dịch và biểu phí trước khi xác nhận rút tiền."
+    "description_vi": "Đặt trên trục Đường New tại Thị trấn Hoàng Hôn, cây ATM chính thức của Ngân hàng Quân đội (MB Bank) hỗ trợ rút và nộp tiền mặt VND cùng thẻ quốc tế Visa, Mastercard. Màn hình máy hiển thị rõ hạn mức giao dịch và biểu phí trước khi xác nhận rút tiền.",
+    "opening_hours": {
+      "Mo": "00:00-24:00",
+      "Tu": "00:00-24:00",
+      "We": "00:00-24:00",
+      "Th": "00:00-24:00",
+      "Fr": "00:00-24:00",
+      "Sa": "00:00-24:00",
+      "Su": "00:00-24:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-278",
@@ -19041,7 +19936,17 @@
         "source_page_url": "https://www.google.com/maps?cid=5124801132809454571"
       }
     ],
-    "description_vi": "Nằm ngay cổng chính khu nghỉ dưỡng JW Marriott Phu Quoc Emerald Bay tại Bãi Khem, cụm buồng ATM đôi quy tụ máy rút tiền của hai ngân hàng hàng đầu là Vietcombank và BIDV. Du khách lưu trú và vui chơi quanh Bãi Khem có thể rút tiền mặt VND bằng thẻ quốc tế cực kỳ thuận tiện."
+    "description_vi": "Nằm ngay cổng chính khu nghỉ dưỡng JW Marriott Phu Quoc Emerald Bay tại Bãi Khem, cụm buồng ATM đôi quy tụ máy rút tiền của hai ngân hàng hàng đầu là Vietcombank và BIDV. Du khách lưu trú và vui chơi quanh Bãi Khem có thể rút tiền mặt VND bằng thẻ quốc tế cực kỳ thuận tiện.",
+    "opening_hours": {
+      "Mo": "00:00-24:00",
+      "Tu": "00:00-24:00",
+      "We": "00:00-24:00",
+      "Th": "00:00-24:00",
+      "Fr": "00:00-24:00",
+      "Sa": "00:00-24:00",
+      "Su": "00:00-24:00"
+    },
+    "listing_checked_at": "2026-12-06"
   },
   {
     "id": "local-sunset-289",
