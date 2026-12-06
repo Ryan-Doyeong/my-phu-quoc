@@ -4,9 +4,11 @@ import {
   DIRECTORY_CATEGORY_KEYS,
   getCategoryPublishedCount,
   getPublishedRegistryBusinesses,
+  getRegistryBusinessBySlug,
   HIDDEN_BUSINESS_SLUGS,
 } from '@/lib/directory'
 import { PUBLISHED_EVENTS } from '@/lib/eventSamples'
+import { businessAvailableLocales } from '@/lib/i18n/businessTranslation'
 import { storyAvailableLocales } from '@/lib/i18n/dictionaries'
 import { LOCALES, buildAlternates, localeUrl, type Locale } from '@/lib/i18n/config'
 import { FAQ_BARE_PATH, FAQ_LOCALES, travelFaqUpdated } from '@/lib/seo/travelFaqData'
@@ -88,10 +90,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
     const supabase = await createPublicClient()
 
-    // 2) Published businesses exist in all active locales (6 locales; /vi temporarily hidden) with localized UI/curation
+    // 2) Published businesses: ONLY include locales where the business has an actual translation (same pattern as stories)
     const { data: businesses } = await supabase
       .from('businesses')
-      .select('slug, updated_at, category')
+      .select('*')
       .eq('status', 'published')
 
     if (businesses) {
@@ -105,10 +107,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         if (bSlug && !HIDDEN_BUSINESS_SLUGS.has(bSlug)) {
           if (seenBusinessSlugs.has(bSlug)) return
           seenBusinessSlugs.add(bSlug)
+          const regItem = getRegistryBusinessBySlug(bSlug)
+          const mergedForLocale = regItem
+            ? {
+                ...b,
+                slug: bSlug,
+                public_name: regItem.public_name ?? b.public_name,
+                name_en: regItem.name_en ?? b.name_en,
+                name_local: regItem.name_local ?? b.name_local,
+                google_maps_name: regItem.google_maps_name ?? b.google_maps_name,
+                description_en: regItem.description_en ?? b.description_en,
+                description_ko: regItem.description_ko ?? b.description_ko,
+                description_zh: regItem.description_zh ?? b.description_zh,
+                description_ru: regItem.description_ru ?? b.description_ru,
+                description_ja: regItem.description_ja ?? b.description_ja,
+                description_hi: regItem.description_hi ?? b.description_hi,
+                description_vi: regItem.description_vi ?? b.description_vi,
+              }
+            : { ...b, slug: bSlug }
           const barePath = `/business/${bSlug}`
           const lastModified = b.updated_at ? new Date(b.updated_at) : DEFAULT_STATIC_LASTMOD
-          const alternates = buildAlternates(barePath, LOCALES)
-          for (const loc of LOCALES) {
+          const availableLocales = businessAvailableLocales(mergedForLocale)
+          const alternates = buildAlternates(barePath, availableLocales)
+          for (const loc of availableLocales) {
             routes.push({
               url: localeUrl(loc, barePath),
               lastModified,
@@ -231,8 +252,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const parsedDate = rawDate ? new Date(rawDate) : null
     const lastModified =
       parsedDate && !Number.isNaN(parsedDate.getTime()) ? parsedDate : DEFAULT_STATIC_LASTMOD
-    const alternates = buildAlternates(barePath, LOCALES)
-    for (const loc of LOCALES) {
+    const availableLocales = businessAvailableLocales(b)
+    const alternates = buildAlternates(barePath, availableLocales)
+    for (const loc of availableLocales) {
       routes.push({
         url: localeUrl(loc, barePath),
         lastModified,

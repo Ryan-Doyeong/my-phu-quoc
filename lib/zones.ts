@@ -6,6 +6,7 @@
 
 import type { Locale } from '@/lib/i18n/config'
 import { getZoneCategoryPublishedCount } from '@/lib/directory'
+import { HOME_TITLE } from '@/lib/seo/meta'
 import zoneAssignmentsJson from '@/data/zone-assignments.json'
 
 export type MainZoneSlug = 'sunset-town' | 'khem-beach'
@@ -582,6 +583,27 @@ export const INTER_ZONE_TRANSIT = {
     hi: 'टैक्सी या Grab (कार से लगभग 10 मिनट)',
     vi: 'Taxi hoặc Grab (~10 phút)',
   },
+}
+
+/**
+ * 선셋타운 허브 H1 문구
+ * - 한국어: "푸꾸옥 선셋타운 (Sunset Town) 완벽 가이드"
+ * - 다른 언어: 새 문구를 만들지 않고 lib/seo/meta.ts의 기존 HOME_TITLE(현지 표기 Phu Quoc 포함) 앞부분 재사용
+ */
+export function sunsetTownHubHeading(locale: Locale): string {
+  if (locale === 'ko') return '푸꾸옥 선셋타운 (Sunset Town) 완벽 가이드'
+  const base = (HOME_TITLE[locale] || HOME_TITLE.en).split('–')[0]
+  return base.replace(/\s*2026\s*/g, ' ').trim()
+}
+
+/**
+ * 선셋타운 허브 내부 링크용 짧은 문구
+ * - 한국어: "푸꾸옥 선셋타운 완벽 가이드"
+ * - 다른 언어: 기존 HOME_TITLE 앞부분 재사용
+ */
+export function sunsetTownHubLinkLabel(locale: Locale): string {
+  if (locale === 'ko') return '푸꾸옥 선셋타운 완벽 가이드'
+  return sunsetTownHubHeading(locale)
 }
 
 /**

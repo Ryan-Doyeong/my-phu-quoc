@@ -29,6 +29,8 @@ import { businessJsonLd } from '@/lib/seo/businessJsonld'
 import { getHotelPriceRangeForBusiness, HotelPriceBadge } from '@/lib/hotels' 
 import { stockGalleryFor } from '@/lib/stockImages'
 import { imageUrl } from '@/lib/imageUrl'
+import { businessAvailableLocales, isBusinessTranslated } from '@/lib/i18n/businessTranslation'
+import { getZoneAssignment, sunsetTownHubLinkLabel, type MainZoneSlug } from '@/lib/zones'
 import {
   buildAlternates,
   dateLocaleFor,
@@ -134,17 +136,26 @@ export async function generateBusinessMetadata(
   }
   if (!b || isHiddenBusiness(b)) return {}
 
-  const regItem = (businessesRegistry as any[]).find((x) => x.slug === b.slug)
+  const regItem =
+    (businessesRegistry as any[]).find((x) => x.slug === b.slug) ||
+    (khemBusinesses as any[]).find((x) => x.slug === b.slug)
   if (regItem) {
     b = {
       ...b,
       public_name: regItem.public_name ?? b.public_name,
+      name_en: regItem.name_en ?? b.name_en,
+      name_local: regItem.name_local ?? b.name_local,
+      zone: regItem.zone ?? b.zone,
       status: regItem.status ?? b.status,
       category: regItem.category ?? b.category,
       subcategory: regItem.subcategory ?? b.subcategory,
       address: regItem.address ?? b.address,
       description_ko: regItem.description_ko ?? b.description_ko,
       description_en: regItem.description_en ?? b.description_en,
+      description_zh: regItem.description_zh ?? b.description_zh,
+      description_ru: regItem.description_ru ?? b.description_ru,
+      description_ja: regItem.description_ja ?? b.description_ja,
+      description_hi: regItem.description_hi ?? b.description_hi,
       description_vi: regItem.description_vi ?? b.description_vi,
       website_url: regItem.website_url ?? b.website_url,
       price_level: 'price_level' in regItem ? regItem.price_level : b.price_level,
@@ -201,7 +212,9 @@ export async function generateBusinessMetadata(
     : undefined
   const barePath = `/business/${b.slug}`
   const canonicalUrl = localeUrl(locale, barePath)
-  const alternates = buildAlternates(barePath)
+  const availableLocales = businessAvailableLocales(b)
+  const isUntranslatedFallback = !isBusinessTranslated(b, locale)
+  const alternates = buildAlternates(barePath, availableLocales)
   const businessName = displayBusinessName(b, locale)
   const isKhem = b.zone === 'khem-beach' || (b.id && String(b.id).startsWith('khem-'))
   const pageTitle = businessTitle(
@@ -214,6 +227,9 @@ export async function generateBusinessMetadata(
   return {
     title: { absolute: pageTitle },
     description,
+    robots: isUntranslatedFallback
+      ? { index: false, follow: true }
+      : { index: true, follow: true },
     alternates: {
       canonical: canonicalUrl,
       languages: alternates.languages,
@@ -222,7 +238,7 @@ export async function generateBusinessMetadata(
       title: pageTitle,
       description,
       url: canonicalUrl,
-      locale: ogLocaleFor(locale),
+      locale: ogLocaleFor(isUntranslatedFallback ? 'en' : locale),
       images: ogImage ? [ogImage] : undefined,
     },
   }
@@ -307,17 +323,26 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
     notFound()
   }
 
-  const regItem = (businessesRegistry as any[]).find((x) => x.slug === b.slug)
+  const regItem =
+    (businessesRegistry as any[]).find((x) => x.slug === b.slug) ||
+    (khemBusinesses as any[]).find((x) => x.slug === b.slug)
   if (regItem) {
     b = {
       ...b,
       public_name: regItem.public_name ?? b.public_name,
+      name_en: regItem.name_en ?? b.name_en,
+      name_local: regItem.name_local ?? b.name_local,
+      zone: regItem.zone ?? b.zone,
       status: regItem.status ?? b.status,
       category: regItem.category ?? b.category,
       subcategory: regItem.subcategory ?? b.subcategory,
       address: regItem.address ?? b.address,
       description_ko: regItem.description_ko ?? b.description_ko,
       description_en: regItem.description_en ?? b.description_en,
+      description_zh: regItem.description_zh ?? b.description_zh,
+      description_ru: regItem.description_ru ?? b.description_ru,
+      description_ja: regItem.description_ja ?? b.description_ja,
+      description_hi: regItem.description_hi ?? b.description_hi,
       description_vi: regItem.description_vi ?? b.description_vi,
       website_url: regItem.website_url ?? b.website_url,
       price_level: 'price_level' in regItem ? regItem.price_level : b.price_level,
@@ -368,6 +393,16 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
   const badgeText = getPhotoBadgeText(b.media_note, locale, photos[0])
   const nearbyText = nearbyBadgeText(b.address, b.tags, b.badges, locale)
   const isKhem = b.zone === 'khem-beach' || (b.id && String(b.id).startsWith('khem-'))
+  const zoneAssignment =
+    getZoneAssignment(b.id ? String(b.id) : '') ||
+    (b.google_place_id ? getZoneAssignment(String(b.google_place_id)) : null) ||
+    (regItem?.id ? getZoneAssignment(String(regItem.id)) : null)
+  const effectiveZone: MainZoneSlug | null = isKhem
+    ? 'khem-beach'
+    : b.zone === 'sunset-town' || zoneAssignment?.zone === 'sunset-town'
+    ? 'sunset-town'
+    : null
+  const isSunsetTown = effectiveZone === 'sunset-town'
   const isNameOnly = b.display_mode === 'name_only'
   const catLabel =
     isKhem && b.category === 'bars'
@@ -959,6 +994,35 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
 
             {/* 5. Reviews & Community */}
             {!isNameOnly && <BusinessReviews b={b} locale={locale} />}
+
+            {isSunsetTown && (
+              <aside
+                className="detailCard"
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  flexWrap: 'wrap',
+                  gap: '10px',
+                  padding: '16px 20px',
+                }}
+              >
+                <Link
+                  href={localePath(locale, '/zones/sunset-town')}
+                  style={{
+                    fontWeight: 700,
+                    color: '#0B7A8A',
+                    textDecoration: 'none',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px',
+                  }}
+                >
+                  <span>{sunsetTownHubLinkLabel(locale)}</span>
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </aside>
+            )}
           </div>
 
           {/* Right Column: Practical information (Good Life 100% style) */}

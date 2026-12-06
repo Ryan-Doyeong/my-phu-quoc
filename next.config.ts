@@ -179,6 +179,42 @@ const nextConfig: NextConfig = {
         destination: '/ko/activities',
         permanent: true,
       },
+      // Search Console 404 정리 3차 (2026-12-06): 옛 워드프레스 404 주소 7건 -> 새 사이트 대응 페이지 301 (/wp-admin/admin-ajax.php는 404 유지)
+      {
+        source: '/%ED%91%B8%EA%BE%B8%EC%98%A5-%ED%98%BC%EB%98%94%EC%84%AC-%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4',  // /푸꾸옥-혼똔섬-케이블카
+        destination: '/ko/news/hon-thom-cable-car-tickets-hours-2026',
+        permanent: true,
+      },
+      {
+        source: '/%ED%91%B8%EA%BE%B8%EC%98%A5-%EC%86%8C%EC%8B%9D',  // /푸꾸옥-소식
+        destination: '/ko/news',
+        permanent: true,
+      },
+      {
+        source: '/category/%ED%91%B8%EA%BE%B8%EC%98%A5-%EC%86%8C%EC%8B%9D',  // /category/푸꾸옥-소식
+        destination: '/ko/news',
+        permanent: true,
+      },
+      {
+        source: '/%ED%91%B8%EA%BE%B8%EC%98%A5-%EB%A7%9B%EC%A7%91-%ED%95%9C%EA%B5%AD%EA%B4%80',  // /푸꾸옥-맛집-한국관
+        destination: '/ko/directory/dining',
+        permanent: true,
+      },
+      {
+        source: '/category/%ED%91%B8%EA%BE%B8%EC%98%A5-%EB%A7%9B%EC%A7%91',  // /category/푸꾸옥-맛집
+        destination: '/ko/directory/dining',
+        permanent: true,
+      },
+      {
+        source: '/%ED%91%B8%EA%BE%B8%EC%98%A5-%ED%98%B8%ED%85%94-%EC%B4%9D%EC%A0%95%EB%A6%AC',  // /푸꾸옥-호텔-총정리
+        destination: '/ko/hotels',
+        permanent: true,
+      },
+      {
+        source: '/post-slider/slider-2',
+        destination: '/ko',
+        permanent: true,
+      },
       // Ryan 15차 지시: /partners, /for-businesses 6개 언어 홈으로 임시 리다이렉트 (307)
       {
         source: '/partners',
