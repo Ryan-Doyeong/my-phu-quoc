@@ -60,7 +60,11 @@ export function parseBusinessOpeningHours(b: any): string[] | undefined {
       }
 
       if (/^(Mo|Tu|We|Th|Fr|Sa|Su)/.test(candidate) && /\d{1,2}:\d{2}/.test(candidate)) {
-        parsed.push(candidate)
+        // "Mo 11:00-16:00, 17:00-23:00" → one entry per range (schema.org openingHours format)
+        const m = candidate.match(/^((?:Mo|Tu|We|Th|Fr|Sa|Su)\S*)\s+(.*)$/)
+        const ranges = m ? m[2].split(/\s*,\s*/).filter((r) => /\d{1,2}:\d{2}/.test(r)) : []
+        if (m && ranges.length > 1) ranges.forEach((r) => parsed.push(`${m[1]} ${r}`))
+        else parsed.push(candidate)
       }
     }
   }
