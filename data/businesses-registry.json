@@ -4137,8 +4137,8 @@
     "category": "dining",
     "subcategory": "western",
     "google_place_id": "ChIJt4niIACVpzERsZinQbNSOvs",
-    "description_en": "Romantic Italian restaurant on Amalfi Street in Sunset Town serving wood-fired pizzas, fresh seafood pasta, and wine with sunset ocean views.",
-    "description_ko": "선셋타운 아말피(Amalfi) 해안 거리에 위치한 로맨틱 이탈리안 레스토랑으로, 수제 도우 화덕 피자와 신선한 해산물 파스타, 와인을 일몰 오션뷰와 함께 즐길 수 있습니다.",
+    "description_en": "Blue Table is an Italian restaurant at Amalfi 136 in Sunset Town, Phu Quoc. Its menu includes pizzas, pasta, seafood squid ink risotto, mushroom truffle risotto, steaks, and burgers. The two-story space offers upper-floor seating with views of evening fireworks and is open daily from 10:30 to 16:00 and 17:00 to 22:00.",
+    "description_ko": "블루 테이블은 푸꾸옥 선셋타운 아말피(Amalfi) 136에 위치한 이탈리안 레스토랑입니다. 피자, 파스타, 해산물 먹물 리조또, 트러플 버섯 리조또, 스테이크, 버거 등을 선보이며, 2층 좌석에서는 저녁 불꽃놀이를 감상할 수 있습니다. 매일 10:30~16:00, 17:00~22:00에 운영합니다.",
     "address": "Amafi 136, Sunset Town, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "BLUE TABLE(Italian Restaurant)",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJt4niIACVpzERsZinQbNSOvs",
@@ -4252,7 +4252,12 @@
       "Sa": "10:30-16:00, 17:00-22:00",
       "Su": "10:30-16:00, 17:00-22:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "Blue Table 是一家位于富国岛日落小镇 Amalfi 136 的意大利餐厅。菜单包括披萨、意面、海鲜墨鱼汁烩饭、松露蘑菇烩饭、牛排和汉堡。餐厅为两层空间，二楼座位可欣赏晚间烟花，每日 10:30 至 16:00 及 17:00 至 22:00 营业。",
+    "description_ru": "Blue Table — итальянский ресторан по адресу Amalfi 136 в Сансет-Тауне на Фукуоке. В меню представлены пицца, паста, ризотто с морепродуктами и чернилами каракатицы, грибное ризотто с трюфелем, стейки и бургеры. В двухэтажном ресторане на верхнем этаже открывается вид на вечерний фейерверк; открыто ежедневно с 10:30 до 16:00 и с 17:00 до 22:00.",
+    "description_ja": "Blue Tableは、フーコック島のサンセットタウン、Amalfi 136にあるイタリアンレストランです。ピザ、パスタ、シーフードイカスミリゾット、マッシュルームトリュフリゾット、ステーキ、バーガーなどを提供しています。2階建ての空間で、上階席からは夜の花火を眺めることができ、毎日10:30〜16:00および17:00〜22:00に営業しています。",
+    "description_hi": "Blue Table फू क्वोक के सनसेट टाउन में Amalfi 136 पर स्थित एक इतालवी रेस्तराँ है। इसके मेन्यू में पिज़्ज़ा, पास्ता, सीफ़ूड स्क्विड इंक रिसोट्टो, मशरूम ट्रफ़ल रिसोट्टो, स्टेक और बर्गर शामिल हैं। दो-मंज़िला इस स्थान की ऊपरी मंज़िल पर बैठकर शाम की आतिशबाज़ी देखी जा सकती है और यह प्रतिदिन 10:30 से 16:00 तथा 17:00 से 22:00 बजे तक खुला रहता है।",
+    "description_vi": "Blue Table là nhà hàng Ý tại Amalfi 136, Thị trấn Hoàng Hôn, Phú Quốc. Thực đơn gồm pizza, mì Ý, risotto hải sản mực đen, risotto nấm truffle, bít tết và burger. Không gian hai tầng có chỗ ngồi tầng trên ngắm pháo hoa buổi tối, mở cửa hằng ngày từ 10:30 đến 16:00 và 17:00 đến 22:00."
   },
   {
     "id": "local-sunset-96",
@@ -4261,8 +4266,8 @@
     "category": "dining",
     "subcategory": "western",
     "google_place_id": "ChIJS-IdAACVpzERrZzkY5r_-JQ",
-    "description_en": "Mediterranean-style restaurant and cafe in Sunset Town serving Italian pizzas, pasta, brunch plates, specialty coffee, and fruit ades.",
-    "description_ko": "지중해풍 테라스에서 이탈리안 화덕 피자, 파스타, 브런치 플레이트와 함께 스페셜티 커피 및 열대과일 에이드를 즐길 수 있는 선셋타운 레스토랑 & 카페입니다.",
+    "description_en": "Venice Cafe & Eatery is an all-day restaurant and cafe at 15-17 Venice Street in Sunset Town, on the ground floor of Venice Hotel facing Kiss Bridge. Featuring an Art Nouveau interior and ocean views, it serves a daily breakfast buffet (06:30–10:00), pasta, pizza, local seafood, coffee, and wine from 06:30 to 22:00.",
+    "description_ko": "베니스 카페 & 이터리는 선셋타운 베니스 거리(Đường Venice) 15-17, 키스 브리지 맞은편 베니스 호텔 1층에 자리한 올데이 레스토랑 겸 카페입니다. 아르누보 인테리어와 오션뷰를 갖추고 있으며, 매일 06:30~22:00 운영하며 조식 뷔페(06:30~10:00), 파스타, 피자, 현지 해산물, 커피, 와인을 제공합니다.",
     "address": "15-17 Đường Venice, Sunset Town, Phú Quốc, An Giang 92500, Vietnam",
     "google_maps_name": "Venice Cafe",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJS-IdAACVpzERrZzkY5r_-JQ",
@@ -4368,7 +4373,12 @@
       "Sa": "06:30-22:00",
       "Su": "06:30-22:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "Venice Cafe & Eatery 是一家全日制餐厅兼咖啡馆，位于日落小镇 Venice 街 15-17 号 Venice Hotel 一楼，正对亲吻桥。餐厅拥有新艺术风格室内装潢与海景视野，每日 06:30 至 22:00 营业，提供每日自助早餐（06:30–10:00）、意面、披萨、当地海鲜、咖啡和葡萄酒。",
+    "description_ru": "Venice Cafe & Eatery — ресторан и кафе полного дня по адресу 15-17 Venice Street в Сансет-Тауне, на первом этаже отеля Venice Hotel напротив Моста Поцелуев. Заведение с интерьером в стиле ар-нуво и видом на море работает ежедневно с 06:30 до 22:00 и предлагает завтрак «шведский стол» (06:30–10:00), пасту, пиццу, местные морепродукты, кофе и вино.",
+    "description_ja": "Venice Cafe & Eateryは、サンセットタウンのVenice通り15-17、キスブリッジに面したVenice Hotelの1階にあるオールデイ・レストラン＆カフェです。アール・ヌーヴォー調のインテリアと海の眺めを備え、毎日06:30〜22:00に営業し、毎日の朝食ビュッフェ（06:30–10:00）、パスタ、ピザ、地元シーフード、コーヒー、ワインを提供しています。",
+    "description_hi": "Venice Cafe & Eatery सनसेट टाउन की 15-17 Venice स्ट्रीट पर, किस ब्रिज के सामने Venice Hotel के ग्राउंड फ़्लोर पर स्थित एक ऑल-डे रेस्तराँ और कैफ़े है। आर्ट नूवो इंटीरियर और समुद्र के नज़ारे के साथ यह प्रतिदिन 06:30 से 22:00 बजे तक खुलता है और दैनिक ब्रेकफ़ास्ट बुफ़े (06:30–10:00), पास्ता, पिज़्ज़ा, स्थानीय सीफ़ूड, कॉफ़ी और वाइन परोसता है।",
+    "description_vi": "Venice Cafe & Eatery là nhà hàng và quán cà phê phục vụ cả ngày tại 15-17 đường Venice, Thị trấn Hoàng Hôn, ở tầng trệt khách sạn Venice Hotel đối diện Cầu Hôn. Sở hữu nội thất phong cách Art Nouveau và tầm nhìn ra biển, quán mở cửa từ 06:30 đến 22:00 hằng ngày với buffet sáng (06:30–10:00), mì Ý, pizza, hải sản địa phương, cà phê và rượu vang."
   },
   {
     "id": "local-sunset-97",
@@ -4409,8 +4419,8 @@
     "category": "dining",
     "subcategory": "vietnamese",
     "google_place_id": "ChIJj9eeH0-XpzERR3O-7B0rxFo",
-    "description_en": "Vietnamese bistro in Sunset Town serving traditional home-style platter meals, local seafood dishes, bun cha, banh xeo, and refreshing drinks.",
-    "description_ko": "베트남 전통 소쿠리(Cái Mâm)에 정갈하게 담아내는 베트남 가정식 백반과 해산물 요리, 분짜·반쎄오 및 시원한 음료를 맛볼 수 있는 선셋타운 베트남 비스트로입니다.",
+    "description_en": "Cái Mâm Bistro is a Vietnamese noodle bistro and cafe at P27 in VUI-Fest Bazaar, Sunset Town, Phu Quoc. Set in a casual waterfront night-market space, it serves Hanoi-style beef and chicken pho, bun bo Nam Bo, bun cha, spring rolls, Vietnamese coffee, and coconut drinks daily from 06:30 to 23:00.",
+    "description_ko": "까이 멈 비스트로는 푸꾸옥 선셋타운 부이페스트(VUI-Fest) 야시장 P27에 위치한 베트남 국수 비스트로 겸 카페입니다. 해변 야시장 안의 캐주얼한 공간에서 하노이식 소고기·닭고기 쌀국수(퍼), 분보남보, 분짜, 스프링롤, 베트남 커피, 코코넛 음료를 매일 06:30부터 23:00까지 제공합니다.",
     "address": "P27 Chợ đêm Vuifest - Sunset Town, Phú Quốc, An Giang 91000, Vietnam",
     "google_maps_name": "CÁI MÂM BISTRO",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJj9eeH0-XpzERR3O-7B0rxFo",
@@ -4521,7 +4531,12 @@
       "Sa": "06:30-23:00",
       "Su": "06:30-23:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "Cái Mâm Bistro 是一家位于富国岛日落小镇 VUI-Fest Bazaar P27 的越南粉面小馆兼咖啡馆。坐落于休闲的海滨夜市空间内，每日 06:30 至 23:00 供应河内风味牛肉河粉和鸡肉河粉、南部牛肉米粉、烤肉米粉、春卷、越南咖啡及椰子饮品。",
+    "description_ru": "Cái Mâm Bistro — вьетнамское бистро с лапшой и кафе в павильоне P27 на рынке VUI-Fest Bazaar в Сансет-Тауне на Фукуоке. Расположенное в непринуждённом пространстве ночного рынка у воды, оно ежедневно с 06:30 до 23:00 подаёт ханойский фо с говядиной и курицей, бун бо Нам Бо, бун ча, спринг-роллы, вьетнамский кофе и кокосовые напитки.",
+    "description_ja": "Cái Mâm Bistroは、フーコック島のサンセットタウンにあるVUI-Fest BazaarのP27に位置するベトナム麺ビストロ＆カフェです。海辺のカジュアルなナイトマーケット空間で、ハノイ風の牛肉・鶏肉フォー、ブンボーナムボー、ブンチャー、春巻き、ベトナムコーヒー、ココナッツドリンクを毎日06:30〜23:00に提供しています。",
+    "description_hi": "Cái Mâm Bistro फू क्वोक के सनसेट टाउन में VUI-Fest Bazaar के P27 पर स्थित एक वियतनामी नूडल बिस्ट्रो और कैफ़े है। समुद्र किनारे के कैज़ुअल नाइट-मार्केट स्थान में यह प्रतिदिन 06:30 से 23:00 बजे तक हनोई-शैली का बीफ़ और चिकन फ़ो, बुन बो नाम बो, बुन चा, स्प्रिंग रोल्स, वियतनामी कॉफ़ी और नारियल पेय परोसता है।",
+    "description_vi": "Cái Mâm Bistro là quán bistro chuyên món nước Việt Nam kết hợp cà phê tại P27 trong chợ đêm VUI-Fest Bazaar, Thị trấn Hoàng Hôn, Phú Quốc. Nằm trong không gian chợ đêm ven biển thoải mái, quán phục vụ phở bò và phở gà kiểu Hà Nội, bún bò Nam Bộ, bún chả, nem rán, cà phê Việt Nam và đồ uống từ dừa hằng ngày từ 06:30 đến 23:00."
   },
   {
     "id": "local-sunset-99",
@@ -6135,8 +6150,8 @@
     "category": "dining",
     "subcategory": "vietnamese",
     "google_place_id": "ChIJZ97LhDOVpzER7ZlyLY3K-9o",
-    "description_en": "Approachable Vietnamese restaurant in Sunset Town serving mild, flavorful beef pho, bun cha, crispy spring rolls, and home-style Vietnamese dishes.",
-    "description_ko": "향신료 부담 없이 한국인 입맛에도 잘 맞는 정갈한 베트남 가정식 백반과 진한 소고기 쌀국수, 분짜, 바삭한 짜조(스프링롤), 모닝글로리 볶음을 합리적인 가격에 선보이는 선셋타운 베트남 식당입니다.",
+    "description_en": "Cơm Gia Đình Sunset Town is a casual Vietnamese home-style restaurant at Ama 17 Amarine Street in Sunset Town, Phu Quoc. Decorated with lanterns and conical hats, it serves beef pho, bun cha, spring rolls, braised fish, stir-fried morning glory, and shared family dishes, open daily from 09:30 to 21:00.",
+    "description_ko": "껌자딘 선셋타운은 푸꾸옥 선셋타운 아마린 거리(đường Amarine) Ama 17에 위치한 캐주얼 베트남 가정식 식당입니다. 등불과 농라(전통 모자)로 꾸며진 아늑한 공간에서 소고기 쌀국수, 분짜, 스프링롤, 생선 조림, 모닝글로리 볶음 등 베트남 가정식 요리를 제공하며, 매일 09:30~21:00 운영합니다.",
     "address": "Ama 17 đường Amarine, khu phố 6, Phú Quốc, An Giang 673966, Vietnam",
     "google_maps_name": "Cơm Gia Đình Sunset Town",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJZ97LhDOVpzER7ZlyLY3K-9o",
@@ -6254,7 +6269,12 @@
       "Sa": "09:30-21:00",
       "Su": "09:30-21:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "Cơm Gia Đình Sunset Town 是一家位于富国岛日落小镇 Amarine 街 Ama 17 的休闲越南家常菜餐厅。店内以灯笼和斗笠装饰，供应牛肉河粉、烤肉米粉、春卷、红烧鱼、炒空心菜以及适合分享的家庭菜肴，每日 09:30 至 21:00 营业。",
+    "description_ru": "Cơm Gia Đình Sunset Town — непринуждённый ресторан вьетнамской домашней кухни по адресу Ama 17 Amarine Street в Сансет-Тауне на Фукуоке. Украшенный фонариками и коническими шляпами, он подаёт фо с говядиной, бун ча, спринг-роллы, тушёную рыбу, жареный водяной шпинат и семейные блюда на компанию; открыто ежедневно с 09:30 до 21:00.",
+    "description_ja": "Cơm Gia Đình Sunset Townは、フーコック島のサンセットタウン、Amarine通りAma 17にあるカジュアルなベトナム家庭料理レストランです。ランタンや円錐帽で飾られた店内で、牛肉フォー、ブンチャー、春巻き、魚の煮込み、空芯菜炒め、シェアして楽しむ家庭料理を提供しており、毎日09:30〜21:00に営業しています。",
+    "description_hi": "Cơm Gia Đình Sunset Town फू क्वोक के सनसेट टाउन में Ama 17 Amarine स्ट्रीट पर स्थित एक कैज़ुअल वियतनामी होम-स्टाइल रेस्तराँ है। लालटेन और शंक्वाकार टोपियों से सजा यह स्थान बीफ़ फ़ो, बुन चा, स्प्रिंग रोल्स, ब्रेज़्ड फ़िश, स्टिर-फ़्राइड मॉर्निंग ग्लोरी और साझा पारिवारिक व्यंजन परोसता है, और प्रतिदिन 09:30 से 21:00 बजे तक खुला रहता है।",
+    "description_vi": "Cơm Gia Đình Sunset Town là nhà hàng cơm gia đình Việt Nam bình dị tại Ama 17 đường Amarine, Thị trấn Hoàng Hôn, Phú Quốc. Được trang trí bằng đèn lồng và nón lá, quán phục vụ phở bò, bún chả, nem rán, cá kho, rau muống xào và các món ăn gia đình dùng chung, mở cửa hằng ngày từ 09:30 đến 21:00."
   },
   {
     "id": "local-sunset-114",
@@ -6716,8 +6736,8 @@
     "category": "dining",
     "subcategory": "western",
     "google_place_id": "ChIJp_0sEWaXpzER2D9WqJ-NxEI",
-    "description_en": "Upscale Western dining restaurant near Sunset Town's Clock Tower offering grilled steaks, artisan pizzas, seafood pasta, fine wines, and craft beers.",
-    "description_ko": "선셋타운 시계탑 광장 인근의 유러피안 다이닝 레스토랑으로, 프리미엄 스테이크 그릴 요리와 화덕 피자, 크림·해산물 파스타, 와인 및 크래프트 비어를 고급스러운 분위기에서 선보입니다.",
+    "description_en": "Times Corner Luxe is a Western a la carte restaurant at 54 Amalfi in Sunset Town, Phu Quoc, part of Times Corner Phu Quoc. Open daily from 10:00 to 21:30, it offers dine-in and local delivery with a menu featuring handmade pizzas such as mushroom truffle pizza, crab pasta, grilled steaks, and wine.",
+    "description_ko": "타임스 코너 럭스는 푸꾸옥 선셋타운 아말피(Amalfi) 54에 위치한 타임스 코너 푸꾸옥 소속 유러피안·웨스턴 단품 다이닝 레스토랑입니다. 매일 10:00부터 21:30까지 운영하며, 매장 식사와 선셋타운 내 배달을 지원하고 머쉬룸 트러플 피자 등 수제 피자, 크랩 파스타, 그릴 스테이크, 와인을 제공합니다.",
     "address": "54 Amalfi, Sunset Town, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "Times Corner Luxe - Pizza, Pasta & Grill",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJp_0sEWaXpzER2D9WqJ-NxEI",
@@ -6825,7 +6845,12 @@
       "Sa": "10:00-21:30",
       "Su": "10:00-21:30"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "Times Corner Luxe 是位于富国岛日落小镇 Amalfi 54 的西式单点餐厅，隶属 Times Corner Phu Quoc。每日 10:00 至 21:30 营业，提供堂食和当地外送服务，菜单特色包括松露蘑菇披萨等手工披萨、蟹肉意面、炭烤牛排及葡萄酒。",
+    "description_ru": "Times Corner Luxe — западный ресторан à la carte по адресу 54 Amalfi в Сансет-Тауне на Фукуоке, входящий в Times Corner Phu Quoc. Открыт ежедневно с 10:00 до 21:30, предлагает обслуживание в зале и местную доставку; в меню — пицца ручной работы, включая грибную с трюфелем, паста с крабом, стейки на гриле и вино.",
+    "description_ja": "Times Corner Luxeは、フーコック島のサンセットタウン、Amalfi 54にあるTimes Corner Phu Quoc系列の西洋アラカルトレストランです。毎日10:00〜21:30に営業し、店内飲食と周辺デリバリーに対応。マッシュルームトリュフピザなどの手作りピザ、カニのパスタ、グリルステーキ、ワインを提供しています。",
+    "description_hi": "Times Corner Luxe फू क्वोक के सनसेट टाउन में 54 Amalfi पर स्थित एक वेस्टर्न आ ला कार्ट रेस्तराँ है, जो Times Corner Phu Quoc का हिस्सा है। प्रतिदिन 10:00 से 21:30 बजे तक खुला रहने वाला यह स्थान डाइन-इन और स्थानीय डिलीवरी की सुविधा देता है; मेन्यू में मशरूम ट्रफ़ल पिज़्ज़ा जैसे हैंडमेड पिज़्ज़ा, क्रैब पास्ता, ग्रिल्ड स्टेक और वाइन शामिल हैं।",
+    "description_vi": "Times Corner Luxe là nhà hàng Âu gọi món tại 54 Amalfi, Thị trấn Hoàng Hôn, Phú Quốc, thuộc hệ thống Times Corner Phu Quoc. Mở cửa hằng ngày từ 10:00 đến 21:30, nhà hàng phục vụ ăn tại chỗ và giao hàng trong khu vực với thực đơn nổi bật gồm pizza thủ công như pizza nấm truffle, mì Ý cua, bít tết nướng và rượu vang."
   },
   {
     "id": "local-sunset-123",
@@ -7626,8 +7651,8 @@
     "category": "dining",
     "subcategory": "western",
     "google_place_id": "ChIJ_VQ_ljWXpzERbwSZZ5XUYYU",
-    "description_en": "Refined European brasserie, pastry cafe, and bar in Sunset Town offering artisan French pastries, pasta, steaks, fine wines, and cocktails.",
-    "description_ko": "선셋타운 중심부에서 유러피안 브라세리 다이닝(파스타·스테이크)과 프랑스풍 수제 페이스트리·케이크, 와인 및 칵테일을 우아한 분위기 속에서 즐길 수 있는 올데이 다이닝 & 베이커리 바입니다.",
+    "description_en": "Hội Quán is an all-day European brasserie, bar, and pastry cafe at M107-M109 Milan Street in Sunset Town, Phu Quoc, within SOLÉA Hotels & Apartments. Open daily from 07:00 to 22:30, it serves croissants, pastries, breakfast sets, pizza, pasta, steaks, coffee, fresh juices, wine, and cocktails.",
+    "description_ko": "호이 꽌(Hội Quán)은 푸꾸옥 선셋타운 밀란 거리(Đường Milan) M107-M109, 솔레아 호텔 & 아파트먼트(SOLÉA Hotels & Apartments) 내에 자리한 유러피안 브라세리·바·페이스트리 카페입니다. 매일 07:00~22:30 올데이 운영하며 크루아상과 페이스트리, 조식 세트, 피자, 파스타, 스테이크, 커피, 생과일 주스, 와인, 칵테일을 제공합니다.",
     "address": "M107-M109, Đường MILAN, Sunset Town, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "Hội Quán - European Brasserie • Bar • Pastry",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_VQ_ljWXpzERbwSZZ5XUYYU",
@@ -7738,7 +7763,12 @@
       "Sa": "07:00-22:30",
       "Su": "07:00-22:30"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "Hội Quán 是一家全日制欧式小酒馆、酒吧兼烘焙咖啡馆，位于富国岛日落小镇 Milan 街 M107-M109 的 SOLÉA Hotels & Apartments 内。每日 07:00 至 22:30 营业，供应牛角包、糕点、早餐套餐、披萨、意面、牛排、咖啡、鲜榨果汁、葡萄酒和鸡尾酒。",
+    "description_ru": "Hội Quán — европейская брассерия, бар и кондитерская-кафе полного дня по адресу M107-M109 Milan Street в Сансет-Тауне на Фукуоке, в здании SOLÉA Hotels & Apartments. Открыто ежедневно с 07:00 до 22:30; в меню — круассаны, выпечка, завтраки, пицца, паста, стейки, кофе, свежевыжатые соки, вино и коктейли.",
+    "description_ja": "Hội Quánは、フーコック島のサンセットタウン、Milan通りM107-M109のSOLÉA Hotels & Apartments内にあるオールデイのヨーロピアン・ブラッスリー、バー＆ペストリーカフェです。毎日07:00〜22:30に営業し、クロワッサン、ペストリー、朝食セット、ピザ、パスタ、ステーキ、コーヒー、フレッシュジュース、ワイン、カクテルを提供しています。",
+    "description_hi": "Hội Quán फू क्वोक के सनसेट टाउन में Milan स्ट्रीट के M107-M109 पर SOLÉA Hotels & Apartments के भीतर स्थित एक ऑल-डे यूरोपीय ब्रासरी, बार और पेस्ट्री कैफ़े है। प्रतिदिन 07:00 से 22:30 बजे तक खुला रहने वाला यह स्थान क्रोइसैंट, पेस्ट्री, ब्रेकफ़ास्ट सेट, पिज़्ज़ा, पास्ता, स्टेक, कॉफ़ी, ताज़े जूस, वाइन और कॉकटेल परोसता है।",
+    "description_vi": "Hội Quán là nhà hàng brasserie kiểu Âu, quán bar và tiệm bánh cà phê phục vụ cả ngày tại M107-M109 đường Milan, Thị trấn Hoàng Hôn, Phú Quốc, trong khuôn viên SOLÉA Hotels & Apartments. Mở cửa hằng ngày từ 07:00 đến 22:30, quán phục vụ bánh sừng bò, bánh ngọt, set ăn sáng, pizza, mì Ý, bít tết, cà phê, nước ép tươi, rượu vang và cocktail."
   },
   {
     "id": "local-sunset-131",
@@ -8519,8 +8549,8 @@
     "category": "dining",
     "subcategory": "seafood",
     "google_place_id": "ChIJLwGTViCVpzER8VvsPx7gfqs",
-    "description_en": "Nautical-themed waterfront restaurant and bar in Sunset Town offering fresh seafood platters, grilled steaks, pasta, and tropical sunset cocktails.",
-    "description_ko": "선셋타운 해안가에서 보트 테마의 감각적인 인테리어와 오션뷰를 배경으로 신선한 씨푸드 플래터, 그릴 스테이크, 파스타 및 트로피컬 칵테일을 즐길 수 있는 해변 레스토랑 & 바입니다.",
+    "description_en": "One Boat Restaurant & Bar is a pirate-ship-themed seafood and BBQ restaurant and bar inside Vuifest Night Market in Sunset Town, Phu Quoc. With open-air waterfront seating for sunset and fireworks views, it serves charcoal-grilled seafood, BBQ skewers, steaks, pasta, beer, and cocktails daily from 10:00 to 23:30.",
+    "description_ko": "원 보트 레스토랑 & 바는 푸꾸옥 선셋타운 부이페스트(Vuifest) 야시장 내에 위치한 해적선 테마의 해산물·BBQ 레스토랑 겸 바입니다. 일몰과 저녁 불꽃놀이를 감상할 수 있는 야외 해변 좌석을 갖추고 있으며, 매일 10:00~23:30 운영하며 숯불 해산물 구이, BBQ 꼬치, 스테이크, 파스타, 맥주, 칵테일을 제공합니다.",
     "address": "Chợ đêm Vuifest - Sunset Town Phố, Phú Quốc, An Giang 92500, Vietnam",
     "google_maps_name": "One Boat Restaurant & Bar",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJLwGTViCVpzER8VvsPx7gfqs",
@@ -8631,7 +8661,12 @@
       "Sa": "10:00-23:30",
       "Su": "10:00-23:30"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "One Boat Restaurant & Bar 是一家位于富国岛日落小镇 Vuifest 夜市内的海盗船主题海鲜烧烤餐厅兼酒吧。设有可欣赏日落与烟花的露天海滨座位，每日 10:00 至 23:30 供应炭烤海鲜、烧烤串、牛排、意面、啤酒和鸡尾酒。",
+    "description_ru": "One Boat Restaurant & Bar — ресторан морепродуктов, барбекю и бар в тематике пиратского корабля на ночном рынке Vuifest Night Market в Сансет-Тауне на Фукуоке. Гостей ждут открытые места у воды с видом на закат и фейерверк; ежедневно с 10:00 до 23:30 здесь подают морепродукты на углях, шашлычки BBQ, стейки, пасту, пиво и коктейли.",
+    "description_ja": "One Boat Restaurant & Barは、フーコック島のサンセットタウンにあるVuifest Night Market内の海賊船テーマのシーフード＆BBQレストラン・バーです。夕日と花火を眺められる海辺のオープンエア席を備え、炭火焼きシーフード、BBQ串、ステーキ、パスタ、ビール、カクテルを毎日10:00〜23:30に提供しています。",
+    "description_hi": "One Boat Restaurant & Bar फू क्वोक के सनसेट टाउन में Vuifest नाइट मार्केट के भीतर स्थित एक समुद्री डाकू जहाज़ की थीम वाला सीफ़ूड और BBQ रेस्तराँ व बार है। सूर्यास्त और आतिशबाज़ी के नज़ारे वाले खुले तटवर्ती बैठने की व्यवस्था के साथ यह प्रतिदिन 10:00 से 23:30 बजे तक चारकोल-ग्रिल्ड सीफ़ूड, BBQ स्क्यूअर्स, स्टेक, पास्ता, बीयर और कॉकटेल परोसता है।",
+    "description_vi": "One Boat Restaurant & Bar là nhà hàng hải sản, BBQ và quầy bar theo chủ đề tàu cướp biển bên trong chợ đêm Vuifest, Thị trấn Hoàng Hôn, Phú Quốc. Với chỗ ngồi ngoài trời ven biển ngắm hoàng hôn và pháo hoa, quán phục vụ hải sản nướng than, xiên nướng BBQ, bít tết, mì Ý, bia và cocktail hằng ngày từ 10:00 đến 23:30."
   },
   {
     "id": "local-sunset-140",
@@ -10397,8 +10432,8 @@
     "category": "bars",
     "subcategory": "cafe",
     "google_place_id": "ChIJEUml2SuVpzER3wqcSc2d9yg",
-    "description_en": "Chic ocean-view cafe and lounge in Sunset Town offering specialty Vietnamese coffee, tropical cocktails, and desserts in a relaxing coastal setting.",
-    "description_ko": "선셋타운 해안가에서 탁 트인 오션뷰와 세련된 라운지 음악을 즐기며 시그니처 베트남 커피, 트로피컬 칵테일, 애프터눈 디저트를 맛볼 수 있는 감성 카페 & 라운지입니다.",
+    "description_en": "The Ivy Café & Lounge Phu Quoc is a cafe and lounge on Amalfi Street in Sunset Town, Phu Quoc, with indoor and outdoor seating near Kiss Bridge. It serves Vietnamese coffee, teas, fresh fruit juices, smoothies, mocktails, cocktails, and light snacks, and is open daily from 07:30 to 02:00.",
+    "description_ko": "푸꾸옥 선셋타운 아말피 거리(Đ. Amalfi), 키스 브릿지 인근에 위치한 카페 겸 라운지입니다. 실내와 야외 좌석을 함께 갖추고 있으며 베트남 커피, 차, 생과일 주스, 스무디, 목테일, 칵테일과 간단한 스낵을 제공합니다. 매일 07:30부터 새벽 02:00까지 운영합니다.",
     "address": "Đ. Amalfi, Sunset Town, Phú Quốc, An Giang 91000, Vietnam",
     "google_maps_name": "The Ivy Café & Lounge Phu Quoc",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJEUml2SuVpzER3wqcSc2d9yg",
@@ -10507,7 +10542,12 @@
       "Sa": "07:30-02:00",
       "Su": "07:30-02:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "The Ivy Café & Lounge Phu Quoc 是一家位于富国岛日落小镇 Amalfi 街、靠近亲吻桥的咖啡馆兼酒廊，设有室内外座位。供应越南咖啡、茶饮、鲜榨果汁、冰沙、无酒精鸡尾酒、鸡尾酒和轻食小点，每日 07:30 至次日 02:00 营业。",
+    "description_ru": "The Ivy Café & Lounge Phu Quoc — кафе и лаунж на улице Amalfi в Сансет-Тауне на Фукуоке, недалеко от Моста Поцелуев, с местами в помещении и на открытом воздухе. В меню — вьетнамский кофе, чай, свежевыжатые соки, смузи, моктейли, коктейли и лёгкие закуски; открыто ежедневно с 07:30 до 02:00.",
+    "description_ja": "The Ivy Café & Lounge Phu Quocは、フーコック島のサンセットタウン、Amalfi通りのキスブリッジ近くにある、屋内席と屋外席を備えたカフェ＆ラウンジです。ベトナムコーヒー、お茶、フレッシュフルーツジュース、スムージー、モクテル、カクテル、軽食を提供しており、毎日07:30〜02:00に営業しています。",
+    "description_hi": "The Ivy Café & Lounge Phu Quoc फू क्वोक के सनसेट टाउन की Amalfi स्ट्रीट पर किस ब्रिज के पास स्थित एक कैफ़े और लाउंज है, जहाँ इनडोर और आउटडोर दोनों बैठने की व्यवस्था है। यह वियतनामी कॉफ़ी, चाय, ताज़े फलों के जूस, स्मूदी, मॉकटेल, कॉकटेल और हल्के स्नैक्स परोसता है, और प्रतिदिन 07:30 से 02:00 बजे तक खुला रहता है।",
+    "description_vi": "The Ivy Café & Lounge Phu Quoc là quán cà phê kết hợp lounge trên đường Amalfi, Thị trấn Hoàng Hôn, Phú Quốc, gần Cầu Hôn, có cả chỗ ngồi trong nhà và ngoài trời. Quán phục vụ cà phê Việt Nam, trà, nước ép trái cây tươi, sinh tố, mocktail, cocktail và đồ ăn nhẹ, mở cửa hằng ngày từ 07:30 đến 02:00."
   },
   {
     "id": "local-sunset-162",
@@ -10623,8 +10663,8 @@
     "category": "bars",
     "subcategory": "cafe",
     "google_place_id": "ChIJUZs9AACVpzERDU2CVZEwhMQ",
-    "description_en": "Botanical ocean-view cafe in Sunset Town where guests can enjoy iced coconut coffee smoothies and tropical fruit ades overlooking the sea.",
-    "description_ko": "푸르른 식물 인테리어와 탁 트인 바다 전망이 어우러진 오션뷰 카페로, 시원한 코코넛 커피 스무디와 열대과일 에이드를 마시며 선셋타운 해안 풍경을 감상하기 좋습니다.",
+    "description_en": "The Fern Coffee Sea is a multi-story cafe in Sunset Town, Phu Quoc, with indoor seating, a 5th-floor workspace area, and an upper rooftop terrace overlooking the sea and Kiss Bridge. Its menu includes salt coffee, egg coffee, coconut coffee, smoothies, and non-alcoholic drinks.",
+    "description_ko": "푸꾸옥 선셋타운에 위치한 다층 구조의 카페로, 실내 좌석과 5층 작업 공간, 바다와 키스 브릿지가 보이는 상층 루프탑 테라스를 갖추고 있습니다. 솔트 커피, 에그 커피, 코코넛 커피, 스무디 등 커피와 무알코올 음료를 제공합니다.",
     "address": "22M4+622, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "The Fern Coffee Sea",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJUZs9AACVpzERDU2CVZEwhMQ",
@@ -10731,7 +10771,12 @@
       "Sa": "09:00-22:00",
       "Su": "09:00-22:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "The Fern Coffee Sea 是富国岛日落小镇的一家多层咖啡馆，设有室内座位、5楼办公区以及可俯瞰大海和亲吻桥的顶层露台。菜单包括海盐咖啡、鸡蛋咖啡、椰子咖啡、冰沙及其他无酒精饮品。",
+    "description_ru": "The Fern Coffee Sea — многоэтажное кафе в Сансет-Тауне на Фукуоке с залом внутри, рабочей зоной на 5-м этаже и верхней террасой на крыше с видом на море и Мост Поцелуев. В меню входят солёный кофе, яичный кофе, кокосовый кофе, смузи и безалкогольные напитки.",
+    "description_ja": "The Fern Coffee Seaは、フーコック島のサンセットタウンにある多層構造のカフェで、屋内席、5階のワークスペース、海とキスブリッジを見渡す上層ルーフトップテラスを備えています。メニューにはソルトコーヒー、エッグコーヒー、ココナッツコーヒー、スムージー、ノンアルコールドリンクがあります。",
+    "description_hi": "The Fern Coffee Sea फू क्वोक के सनसेट टाउन में स्थित एक बहु-मंज़िला कैफ़े है, जिसमें इनडोर सीटिंग, 5वीं मंज़िल पर वर्कस्पेस क्षेत्र और समुद्र तथा किस ब्रिज के नज़ारे वाली ऊपरी रूफ़टॉप टेरेस है। इसके मेन्यू में सॉल्ट कॉफ़ी, एग कॉफ़ी, कोकोनट कॉफ़ी, स्मूदी और नॉन-अल्कोहलिक पेय शामिल हैं।",
+    "description_vi": "The Fern Coffee Sea là quán cà phê nhiều tầng tại Thị trấn Hoàng Hôn, Phú Quốc, có chỗ ngồi trong nhà, khu vực làm việc ở tầng 5 và sân thượng trên cao nhìn ra biển và Cầu Hôn. Thực đơn gồm cà phê muối, cà phê trứng, cà phê dừa, sinh tố và các thức uống không cồn."
   },
   {
     "id": "local-sunset-164",
@@ -10975,8 +11020,8 @@
     "category": "bars",
     "subcategory": "cafe",
     "google_place_id": "ChIJVef0-G6XpzERfRGPWSjnMSM",
-    "description_en": "Modern neighborhood cafe in Sunset Town serving specialty espresso, Vietnamese salted cream coffee, coconut coffee, and handcrafted fruit teas.",
-    "description_ko": "깔끔하고 모던한 분위기에서 정성껏 내린 스페셜티 커피와 베트남 솔트 커피, 코코넛 커피 및 수제 티 베리에이션을 합리적인 가격에 제공하는 선셋타운 로컬 카페입니다.",
+    "description_en": "MAE Coffee is an air-conditioned cafe in Sunset Town, Phu Quoc, featuring a minimalist interior with wooden accents. It focuses on drinks including Vietnamese drip coffee, coconut coffee, salt coffee, egg coffee, fruit smoothies, juices, and teas, and is open daily from 07:30 to 21:00.",
+    "description_ko": "푸꾸옥 선셋타운에 위치한 냉방 실내 카페로, 우드 톤의 미니멀한 인테리어를 갖추고 있습니다. 베트남 드립 커피, 코코넛 커피, 솔트 커피, 에그 커피와 과일 스무디, 주스, 차 등 음료 메뉴를 중심으로 운영하며, 매일 07:30~21:00 운영합니다.",
     "address": "22H5+CHH, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "MAE Coffee",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJVef0-G6XpzERfRGPWSjnMSM",
@@ -11084,7 +11129,12 @@
       "Sa": "07:30-21:00",
       "Su": "07:30-21:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "MAE Coffee 是富国岛日落小镇的一家空调咖啡馆，采用带木质元素的极简室内设计。主打越南滴漏咖啡、椰子咖啡、海盐咖啡、鸡蛋咖啡、水果冰沙、果汁和茶饮等饮品，每日 07:30 至 21:00 营业。",
+    "description_ru": "MAE Coffee — кондиционируемое кафе в Сансет-Тауне на Фукуоке с минималистичным интерьером и деревянными акцентами. Основу меню составляют напитки: вьетнамский капельный кофе, кокосовый, солёный и яичный кофе, фруктовые смузи, соки и чай. Открыто ежедневно с 07:30 до 21:00.",
+    "description_ja": "MAE Coffeeは、フーコック島のサンセットタウンにあるエアコン完備のカフェで、木目のアクセントを取り入れたミニマルな内装が特徴です。ベトナム式ドリップコーヒー、ココナッツコーヒー、ソルトコーヒー、エッグコーヒー、フルーツスムージー、ジュース、お茶などのドリンクを中心に提供しており、毎日07:30〜21:00に営業しています。",
+    "description_hi": "MAE Coffee फू क्वोक के सनसेट टाउन में स्थित एक वातानुकूलित कैफ़े है, जिसका इंटीरियर लकड़ी के स्पर्श के साथ मिनिमलिस्ट शैली का है। यह मुख्य रूप से वियतनामी ड्रिप कॉफ़ी, कोकोनट कॉफ़ी, सॉल्ट कॉफ़ी, एग कॉफ़ी, फ्रूट स्मूदी, जूस और चाय जैसे पेय परोसता है, और प्रतिदिन 07:30 से 21:00 बजे तक खुला रहता है।",
+    "description_vi": "MAE Coffee là quán cà phê có máy lạnh tại Thị trấn Hoàng Hôn, Phú Quốc, nổi bật với không gian tối giản điểm xuyết chất liệu gỗ. Quán chuyên các món đồ uống gồm cà phê phin Việt Nam, cà phê dừa, cà phê muối, cà phê trứng, sinh tố trái cây, nước ép và trà, mở cửa hằng ngày từ 07:30 đến 21:00."
   },
   {
     "id": "local-sunset-167",
@@ -11205,8 +11255,8 @@
     "category": "dining",
     "subcategory": "western",
     "google_place_id": "ChIJFePbK8yXpzER_rJM4eYtKaA",
-    "description_en": "Casual all-day bistro and cafe in Sunset Town serving handcrafted pizzas, gourmet beef burgers, pasta, Vietnamese coffee, and cold draft beer.",
-    "description_ko": "화덕 스타일 수제 피자와 육즙 가득한 비프 버거, 파스타부터 베트남 연유 커피와 시원한 생맥주(해피아워 콤보)까지 올데이로 즐길 수 있는 캐주얼 비스트로 & 카페입니다.",
+    "description_en": "La isla Bistro & coffee is an all-day bistro, cafe, and wine bar at H3 0105 The Hill on Milan Street in Sunset Town, Phu Quoc. It serves breakfast, coffee, Asian-European dishes, pizza, pasta, grilled steaks, BBQ pork ribs, burgers, and local seafood alongside wine and cocktails.",
+    "description_ko": "푸꾸옥 선셋타운 밀란 거리 H3 0105 더 힐(The Hill)에 위치한 올데이 비스트로 겸 카페·와인 바입니다. 조식과 커피를 비롯해 아시안-유러피언 요리, 피자, 파스타, 그릴 스테이크, BBQ 폭립, 버거, 현지 해산물과 와인·칵테일을 제공합니다.",
     "address": "H3 0105 The Hill, sunset town, Đường MILAN, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "La isla Bistro & coffee",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJFePbK8yXpzER_rJM4eYtKaA",
@@ -11305,7 +11355,12 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJFePbK8yXpzER_rJM4eYtKaA"
       }
-    ]
+    ],
+    "description_zh": "La isla Bistro & coffee 是一家全日制小酒馆、咖啡馆兼葡萄酒吧，位于富国岛日落小镇 Milan 街 H3 0105 The Hill。供应早餐、咖啡、亚欧风味菜肴、披萨、意面、炭烤牛排、BBQ 猪肋排、汉堡、当地海鲜，以及葡萄酒和鸡尾酒。",
+    "description_ru": "La isla Bistro & coffee — бистро, кафе и винный бар полного дня по адресу H3 0105 The Hill на улице Milan в Сансет-Тауне на Фукуоке. Здесь подают завтраки, кофе, блюда азиатско-европейской кухни, пиццу, пасту, стейки на гриле, свиные рёбрышки BBQ, бургеры, местные морепродукты, а также вино и коктейли.",
+    "description_ja": "La isla Bistro & coffeeは、フーコック島のサンセットタウン、Milan通りのH3 0105 The Hillにあるオールデイ・ビストロ、カフェ＆ワインバーです。朝食、コーヒー、アジア・ヨーロッパ料理、ピザ、パスタ、グリルステーキ、BBQポークリブ、バーガー、地元シーフードのほか、ワインやカクテルを提供しています。",
+    "description_hi": "La isla Bistro & coffee फू क्वोक के सनसेट टाउन में Milan स्ट्रीट पर H3 0105 The Hill में स्थित एक ऑल-डे बिस्ट्रो, कैफ़े और वाइन बार है। यह वाइन और कॉकटेल के साथ ब्रेकफ़ास्ट, कॉफ़ी, एशियाई-यूरोपीय व्यंजन, पिज़्ज़ा, पास्ता, ग्रिल्ड स्टेक, BBQ पोर्क रिब्स, बर्गर और स्थानीय सीफ़ूड परोसता है।",
+    "description_vi": "La isla Bistro & coffee là nhà hàng bistro, quán cà phê và wine bar phục vụ cả ngày tại H3 0105 The Hill trên đường Milan, Thị trấn Hoàng Hôn, Phú Quốc. Quán phục vụ bữa sáng, cà phê, các món Á-Âu, pizza, mì Ý, bít tết nướng, sườn heo nướng BBQ, burger, hải sản địa phương cùng rượu vang và cocktail."
   },
   {
     "id": "local-sunset-169",
@@ -12669,8 +12724,8 @@
     "category": "dining",
     "subcategory": "restaurant",
     "google_place_id": "ChIJ_UidppuWpzERKabcboVlovw",
-    "description_en": "PH Rooftop Bar & Lounge - Sea View Restaurant, An Thoi, Phu Quoc is a restaurant located in Sunset Town, Phu Quoc.",
-    "description_ko": "선셋타운 야경 및 일몰·불꽃놀이 감상 라운지/바.",
+    "description_en": "PH Rooftop Bar & Lounge is a 5th-floor sea-view restaurant and bar at Phung Hung Boutique Hotel (60-62 Nguyen Van Cu, An Thoi, Phu Quoc) overlooking An Thoi port and the bay. Open daily from 06:30 to 23:00, it serves breakfast, pizza, pasta, steaks, Vietnamese dishes, coffee, wine, and cocktails.",
+    "description_ko": "푸꾸옥 안터이 응우옌반꾸 거리 60-62번지 풍흥 부티크 호텔 5층에 위치한 루프탑 해안 전망 레스토랑 겸 바입니다. 안터이 항구와 바다 전망을 갖추고 있으며, 매일 06:30~23:00 운영하고 조식, 피자, 파스타, 스테이크, 베트남 요리, 커피, 와인, 칵테일을 제공합니다.",
     "address": "60-62 Đ. Nguyễn Văn Cừ, St Ward 3, Phú Quốc, An Giang 920000, Vietnam",
     "google_maps_name": "PH Rooftop Bar & Lounge - Sea View Restaurant, An Thoi, Phu Quoc",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_UidppuWpzERKabcboVlovw",
@@ -12775,7 +12830,12 @@
       "Sa": "06:30-23:00",
       "Su": "06:30-23:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "PH Rooftop Bar & Lounge 位于富国岛安泰 Nguyen Van Cu 街 60-62 号 Phung Hung Boutique Hotel 5楼，是一家可俯瞰安泰港和海湾的海景餐厅兼酒吧。每日 06:30 至 23:00 营业，供应早餐、披萨、意面、牛排、越南菜、咖啡、葡萄酒和鸡尾酒。",
+    "description_ru": "PH Rooftop Bar & Lounge — ресторан и бар с видом на море на 5-м этаже отеля Phung Hung Boutique Hotel (60-62 Nguyen Van Cu, Ан Тхой, Фукуок) с панорамой порта Ан Тхой и залива. Открыт ежедневно с 06:30 до 23:00; в меню — завтраки, пицца, паста, стейки, вьетнамские блюда, кофе, вино и коктейли.",
+    "description_ja": "PH Rooftop Bar & Loungeは、フーコック島アントイのPhung Hung Boutique Hotel（60-62 Nguyen Van Cu）5階にある、アントイ港と湾を見渡すシービューレストラン＆バーです。毎日06:30〜23:00に営業し、朝食、ピザ、パスタ、ステーキ、ベトナム料理、コーヒー、ワイン、カクテルを提供しています。",
+    "description_hi": "PH Rooftop Bar & Lounge फू क्वोक के अन थोई में Phung Hung Boutique Hotel (60-62 Nguyen Van Cu) की 5वीं मंज़िल पर स्थित समुद्र के नज़ारे वाला रेस्तराँ और बार है, जहाँ से अन थोई बंदरगाह और खाड़ी का दृश्य दिखाई देता है। प्रतिदिन 06:30 से 23:00 बजे तक खुला रहने वाला यह स्थान ब्रेकफ़ास्ट, पिज़्ज़ा, पास्ता, स्टेक, वियतनामी व्यंजन, कॉफ़ी, वाइन और कॉकटेल परोसता है।",
+    "description_vi": "PH Rooftop Bar & Lounge là nhà hàng và quán bar ngắm biển tại tầng 5 khách sạn Phung Hung Boutique Hotel (60-62 Nguyễn Văn Cừ, An Thới, Phú Quốc), nhìn ra cảng An Thới và vịnh biển. Mở cửa hằng ngày từ 06:30 đến 23:00, nơi đây phục vụ bữa sáng, pizza, mì Ý, bít tết, món Việt, cà phê, rượu vang và cocktail."
   },
   {
     "id": "local-sunset-182",
@@ -15542,8 +15602,8 @@
     "category": "wellness",
     "subcategory": "spa",
     "google_place_id": "ChIJ7VnT_3uVpzER4yazXSkfeG8",
-    "description_en": "Botanical boutique spa in Sunset Town specializing in natural essential oil body therapy, soothing aloe sunburn care, and restorative foot massage.",
-    "description_ko": "은은한 플로럴 아로마 향기와 아늑한 베드룸이 돋보이는 선셋타운 부티크 스파로, 천연 에센셜 오일 전신 테라피와 선번 진정 알로에 케어, 발 지압 마사지를 세심하게 진행합니다.",
+    "description_en": "SUNSET BLOOM SPA is a boutique spa at 81 Venice Street in Sunset Town, Phu Quoc, near the VUI-Fest Night Market. It offers body and foot massages with private rooms for couples and families, shower facilities, and luggage storage, and serves ginger tea and fresh mango after treatments.",
+    "description_ko": "푸꾸옥 선셋타운 베니스 거리 81번지, 부이페스트 야시장 인근에 위치한 부티크 스파입니다. 전신 마사지와 발 마사지를 제공하며 커플·가족용 프라이빗 룸, 샤워 시설, 수하물 보관 서비스를 갖추고 있고 관리 후 생강차와 생망고를 제공합니다.",
     "address": "81 Venice, Sunset Town, KP6, Phú Quốc, An Giang 91400, Vietnam",
     "google_maps_name": "SUNSET BLOOM SPA",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ7VnT_3uVpzER4yazXSkfeG8",
@@ -15655,7 +15715,12 @@
       "Sa": "11:00-00:00",
       "Su": "11:00-00:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "SUNSET BLOOM SPA 是一家位于富国岛日落小镇 Venice 街 81 号、靠近 VUI-Fest 夜市的精品水疗馆。提供全身按摩和足部按摩，设有适合情侣和家庭的私密包间、淋浴设施及行李寄存服务，护理后供应姜茶和新鲜芒果。",
+    "description_ru": "SUNSET BLOOM SPA — бутик-спа по адресу 81 Venice Street в Сансет-Тауне на Фукуоке, недалеко от ночного рынка VUI-Fest. Предлагает массаж тела и ног, отдельные комнаты для пар и семей, душевые и хранение багажа, а после процедур угощает имбирным чаем и свежим манго.",
+    "description_ja": "SUNSET BLOOM SPAは、フーコック島のサンセットタウン、Venice通り81番地、VUI-Festナイトマーケット近くにあるブティックスパです。ボディマッサージとフットマッサージを提供し、カップルや家族向けの個室、シャワー設備、荷物預かりを備え、施術後にはジンジャーティーとフレッシュマンゴーを提供しています。",
+    "description_hi": "SUNSET BLOOM SPA फू क्वोक के सनसेट टाउन में 81 Venice स्ट्रीट पर, VUI-Fest नाइट मार्केट के पास स्थित एक बुटीक स्पा है। यह कपल्स और परिवारों के लिए निजी कमरों, शावर सुविधा और सामान रखने की सेवा के साथ बॉडी और फ़ुट मसाज प्रदान करता है, तथा सत्र के बाद अदरक की चाय और ताज़ा आम परोसता है।",
+    "description_vi": "SUNSET BLOOM SPA là spa boutique tại 81 đường Venice, Thị trấn Hoàng Hôn, Phú Quốc, gần chợ đêm VUI-Fest. Spa cung cấp dịch vụ massage toàn thân và massage chân với phòng riêng cho cặp đôi và gia đình, phòng tắm vòi sen, khu vực gửi hành lý, đồng thời phục vụ trà gừng và xoài tươi sau liệu trình."
   },
   {
     "id": "local-sunset-233",
@@ -16059,8 +16124,8 @@
     "category": "wellness",
     "subcategory": "spa",
     "google_place_id": "ChIJPUyxCwAdCjER5UdXfYlBIEU",
-    "description_en": "Relaxing massage parlor in Sunset Town specializing in revitalizing foot reflexology and neck-and-shoulder aroma massage after evening walking tours.",
-    "description_ko": "선셋타운 도보 관광과 야시장 산책 후 뭉친 종아리·발 피로를 집중적으로 풀어주는 발 리플렉솔로지 및 아로마 전신·어깨 마사지 전문 힐링 스파입니다.",
+    "description_en": "LUMI SPA - MASSAGE 2 is a massage spa at 38 Amalfi Street in Sunset Town, Phu Quoc. Open daily from 09:00 to 24:00, it offers foot and leg massage, aroma oil and hot stone body massage, neck-and-shoulder acupressure, and herbal shampoo care, with tea or fruit juice after sessions.",
+    "description_ko": "푸꾸옥 선셋타운 아말피 거리 38번지에 위치한 마사지 스파입니다. 매일 09:00~24:00 운영하며 발·하체 마사지, 아로마 오일·핫스톤 전신 마사지, 목·어깨 지압, 허브 샴푸 케어를 제공하고 관리 후 차 또는 과일 음료를 제공합니다.",
     "address": "38 Amalfi, SunSet Town, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "LUMI SPA - MASSAGE 2 (Foot Massage Sunset Town)",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJPUyxCwAdCjER5UdXfYlBIEU",
@@ -16172,7 +16237,12 @@
       "Sa": "09:00-00:00",
       "Su": "09:00-00:00"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "description_zh": "LUMI SPA - MASSAGE 2 是一家位于富国岛日落小镇 Amalfi 街 38 号的按摩水疗馆。每日 09:00 至 24:00 营业，提供足部及腿部按摩、芳香精油与热石全身按摩、肩颈指压及草本洗发护理，护理后供应茶饮或果汁。",
+    "description_ru": "LUMI SPA - MASSAGE 2 — массажный спа-салон по адресу 38 Amalfi Street в Сансет-Тауне на Фукуоке. Открыт ежедневно с 09:00 до 24:00; предлагает массаж стоп и ног, массаж тела с аромамаслами и горячими камнями, точечный массаж шеи и плеч и травяное мытьё головы, а после сеанса подаёт чай или фруктовый сок.",
+    "description_ja": "LUMI SPA - MASSAGE 2は、フーコック島のサンセットタウン、Amalfi通り38番地にあるマッサージスパです。毎日09:00〜24:00に営業し、フット＆レッグマッサージ、アロマオイル＆ホットストーンボディマッサージ、首・肩の指圧、ハーバルシャンプーケアを提供しており、施術後にはお茶またはフルーツジュースを用意しています。",
+    "description_hi": "LUMI SPA - MASSAGE 2 फू क्वोक के सनसेट टाउन में 38 Amalfi स्ट्रीट पर स्थित एक मसाज स्पा है। प्रतिदिन 09:00 से 24:00 बजे तक खुला रहने वाला यह स्थान फ़ुट और लेग मसाज, अरोमा ऑयल और हॉट स्टोन बॉडी मसाज, गर्दन व कंधे का एक्यूप्रेशर और हर्बल शैम्पू केयर प्रदान करता है, तथा सत्र के बाद चाय या फलों का जूस परोसता है।",
+    "description_vi": "LUMI SPA - MASSAGE 2 là spa massage tại 38 đường Amalfi, Thị trấn Hoàng Hôn, Phú Quốc. Mở cửa hằng ngày từ 09:00 đến 24:00, spa cung cấp massage chân và bắp chân, massage toàn thân bằng tinh dầu thơm và đá nóng, bấm huyệt cổ vai gáy và gội đầu dưỡng sinh thảo dược, kèm trà hoặc nước ép trái cây sau liệu trình."
   },
   {
     "id": "local-sunset-238",
@@ -20155,8 +20225,8 @@
     "category": "hotels",
     "subcategory": "boutique_hotel",
     "google_place_id": "ChIJ7WFKmwSVpzER8gm7K8E6wZQ",
-    "description_en": "Boutique hotel in Sunset Town along Positano Street with high cleanliness and a 9.5 rating.",
-    "description_ko": "선셋타운 포지타노 거리에 위치한 감성 부티크 호텔. 청결한 시설과 평점 9.5의 높은 만족도.",
+    "description_en": "Boutique hotel at 17 Positano Street in Sunset Town, An Thoi, within walking distance of Kiss Bridge and the An Thoi Cable Car Station. Offers Superior rooms and ocean- or fireworks-view suites—select rooms with balconies—plus a 24-hour front desk, free Wi-Fi, and parking. Check-in 14:00, check-out 12:00.",
+    "description_ko": "안토이 선셋타운 포지타노 거리 17번지에 있는 부티크 호텔로, 키스 브릿지와 안토이 케이블카 역까지 걸어서 이동할 수 있습니다. 수페리어 객실과 오션·불꽃놀이 전망 스위트(일부 발코니 구비)를 갖추고 있으며 24시간 프런트, 무료 Wi-Fi, 주차장을 제공합니다. 체크인 14:00, 체크아웃 12:00입니다.",
     "address": "17 Positano, An Thới, Phú Quốc, Kiên Giang, Vietnam",
     "google_maps_name": "Coastal Living Hotel Phu Quoc",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ7WFKmwSVpzER8gm7K8E6wZQ",
@@ -20192,7 +20262,12 @@
       "Recommended"
     ],
     "lat": 10.0305671,
-    "lng": 104.0061225
+    "lng": 104.0061225,
+    "description_zh": "位于安泰日落小镇 Positano 街 17 号的精品酒店，步行即可到达亲吻桥和安泰缆车站。提供高级客房及海景或烟花景观套房（部分客房带阳台），并配备24小时前台、免费 Wi-Fi 和停车场。入住时间 14:00，退房时间 12:00。",
+    "description_ru": "Бутик-отель по адресу 17 Positano Street в Сансет-Тауне, Ан Тхой, в пешей доступности от Моста Поцелуев и станции канатной дороги Ан Тхой. Предлагает номера Superior и люксы с видом на море или фейерверк (в части номеров есть балконы), а также круглосуточную стойку регистрации, бесплатный Wi-Fi и парковку. Заезд с 14:00, выезд до 12:00.",
+    "description_ja": "アントイのサンセットタウン、Positano通り17番地にあるブティックホテルで、キスブリッジとアントイ・ケーブルカー駅から徒歩圏内です。スーペリアルームおよび海または花火を望むスイート（一部客室はバルコニー付き）を備え、24時間対応フロント、無料Wi-Fi、駐車場を提供しています。チェックイン14:00、チェックアウト12:00。",
+    "description_hi": "अन थोई के सनसेट टाउन में 17 Positano स्ट्रीट पर स्थित बुटीक होटल, जो किस ब्रिज और अन थोई केबल कार स्टेशन से पैदल दूरी पर है। यहाँ सुपीरियर कमरे और समुद्र या आतिशबाज़ी के नज़ारे वाले सुइट्स (चुनिंदा कमरों में बालकनी) के साथ 24 घंटे का फ्रंट डेस्क, मुफ़्त Wi-Fi और पार्किंग उपलब्ध है। चेक-इन 14:00, चेक-आउट 12:00।",
+    "description_vi": "Khách sạn boutique tại 17 đường Positano, Thị trấn Hoàng Hôn, An Thới, trong khoảng cách đi bộ tới Cầu Hôn và Ga cáp treo An Thới. Khách sạn có các phòng Superior và hạng suite hướng biển hoặc ngắm pháo hoa (một số phòng có ban công), cùng lễ tân 24 giờ, Wi-Fi miễn phí và bãi đỗ xe. Nhận phòng 14:00, trả phòng 12:00."
   },
   {
     "id": "local-sunset-casepia-dining",
@@ -20201,8 +20276,8 @@
     "category": "dining",
     "subcategory": "restaurant_and_lounge",
     "google_place_id": "ChIJRxYLYomXpzERCi3mFgoiNp4",
-    "description_en": "Atmospheric dining & lounge at CASEPiA Hotel in Sunset Town. Located right in front of the Kiss of the Sea theater and beachfront.",
-    "description_ko": "선셋타운 소렌토 거리에 위치한 카세피아 호텔의 감성 다이닝 & 라운지. Kiss of the Sea 공연장 및 해변과 인접하여 로맨틱한 식사와 칵테일을 즐길 수 있습니다.",
+    "description_en": "Restaurant and lounge at CASEPiA Hotel on Sorrento Street (302–304) in Sunset Town, near Kiss Bridge. Serves European-Asian fusion dishes, daily breakfast, vegetarian and vegan options, Vietnamese and espresso coffees, fresh juices, craft beers, and cocktails. Open daily 07:00–22:00.",
+    "description_ko": "선셋타운 소렌토 거리(302~304번지) 카세피아 호텔 내 레스토랑 겸 라운지로 키스 브릿지 인근에 있습니다. 유럽·아시안 퓨전 요리와 매일 조식, 채식·비건 메뉴를 제공하며 베트남 커피와 에스프레소, 생과일 주스, 수제 맥주, 칵테일을 함께 즐길 수 있습니다. 매일 07:00~22:00 영업합니다.",
     "address": "302 - 304 đường Sorrento, Sunset Town, An Thới, Phú Quốc",
     "google_maps_name": "CASEPiA Kitchen & Lounge",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJRxYLYomXpzERCi3mFgoiNp4",
@@ -20297,7 +20372,12 @@
       }
     },
     "lat": 10.0245108,
-    "lng": 104.00787
+    "lng": 104.00787,
+    "description_zh": "位于日落小镇 Sorrento 街（302–304号）CASEPiA Hotel 内的餐厅兼酒廊，靠近亲吻桥。供应欧亚融合菜肴、每日早餐、素食及纯素菜品、越南咖啡和意式浓缩咖啡、鲜榨果汁、精酿啤酒和鸡尾酒。每日 07:00–22:00 营业。",
+    "description_ru": "Ресторан и лаунж в отеле CASEPiA Hotel на улице Sorrento (302–304) в Сансет-Тауне, недалеко от Моста Поцелуев. Подаёт блюда европейско-азиатской кухни фьюжн, ежедневные завтраки, вегетарианские и веганские позиции, вьетнамский кофе и эспрессо, свежевыжатые соки, крафтовое пиво и коктейли. Открыто ежедневно 07:00–22:00.",
+    "description_ja": "サンセットタウンのSorrento通り（302–304番地）、キスブリッジ近くにあるCASEPiA Hotel内のレストラン＆ラウンジです。ヨーロッパ・アジアのフュージョン料理、毎日の朝食、ベジタリアン・ヴィーガンメニュー、ベトナムコーヒーやエスプレッソ、フレッシュジュース、クラフトビール、カクテルを提供しています。毎日07:00–22:00営業。",
+    "description_hi": "सनसेट टाउन में किस ब्रिज के पास Sorrento स्ट्रीट (302–304) स्थित CASEPiA Hotel का रेस्तराँ और लाउंज। यहाँ यूरोपीय-एशियाई फ़्यूज़न व्यंजन, दैनिक ब्रेकफ़ास्ट, शाकाहारी और वीगन विकल्प, वियतनामी व एस्प्रेसो कॉफ़ी, ताज़े जूस, क्राफ़्ट बीयर और कॉकटेल परोसे जाते हैं। प्रतिदिन 07:00–22:00 बजे तक खुला।",
+    "description_vi": "Nhà hàng và lounge tại khách sạn CASEPiA Hotel trên đường Sorrento (302–304), Thị trấn Hoàng Hôn, gần Cầu Hôn. Nơi đây phục vụ ẩm thực kết hợp Âu-Á, bữa sáng hằng ngày, các lựa chọn chay và thuần chay, cà phê Việt Nam và espresso, nước ép tươi, bia thủ công và cocktail. Mở cửa hằng ngày 07:00–22:00."
   },
   {
     "id": "khem-banking-king-kong",
@@ -21455,9 +21535,9 @@
     "category": "dining",
     "subcategory": "korean",
     "google_place_id": null,
-    "description_en": "Korean barbecue restaurant on Venice Street (66 Địa Trung Hải) in Sunset Town, grilling Korean-style meats at the table. Open until 10 PM.",
-    "description_ko": "선셋타운 베니스 거리(66 Địa Trung Hải)에 있는 한식 바비큐 전문점으로, 테이블에서 직접 구워 먹는 한국식 고기구이를 즐길 수 있습니다. 밤 10시까지 영업합니다.",
-    "description_vi": "Nhà hàng thịt nướng Hàn Quốc trên đường Venice (66 Địa Trung Hải), Sunset Town, nướng thịt kiểu Hàn ngay tại bàn. Mở cửa đến 22:00.",
+    "description_en": "Korean barbecue restaurant at 66 Dia Trung Hai on Venice Street in Sunset Town, An Thoi. Serves table-grilled charcoal BBQ including pork belly (samgyeopsal), beef, and marinated meats alongside Korean side dishes (banchan), kimchi stew, and tteokbokki. Open daily 11:00–22:00.",
+    "description_ko": "안토이 선셋타운 베니스 거리(66 Địa Trung Hải)에 있는 한식 바비큐 전문점입니다. 삼겹살, 소고기, 양념육 등 숯불 구이 메뉴를 테이블에서 직접 구워 먹을 수 있으며, 한국식 반찬과 김치찌개, 떡볶이 등 전통 한식 요리도 함께 제공합니다. 매일 11:00~22:00 영업합니다.",
+    "description_vi": "Nhà hàng nướng Hàn Quốc tại 66 Địa Trung Hải trên đường Venice, Thị trấn Hoàng Hôn, An Thới. Quán phục vụ thịt nướng than tại bàn gồm ba chỉ heo (samgyeopsal), thịt bò và các loại thịt tẩm ướp, ăn kèm món phụ Hàn Quốc (banchan), canh kim chi và tokbokki. Mở cửa hằng ngày 11:00–22:00.",
     "address": "66 Địa Trung Hải / Đường Venice, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "SURA",
     "google_maps_url": "https://www.google.com/maps/place/SURA/data=!4m2!3m1!1s0x31a7950045f9ece9:0x469d08ed653517ae",
@@ -21505,7 +21585,11 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/SURA/data=!4m2!3m1!1s0x31a7950045f9ece9:0x469d08ed653517ae"
       }
-    ]
+    ],
+    "description_zh": "位于安泰日落小镇 Venice 街 66 Dia Trung Hai 的韩国烤肉餐厅。提供桌边炭火烤肉，包括五花肉（samgyeopsal）、牛肉和腌制烤肉，并搭配韩式小菜（banchan）、泡菜汤和炒年糕。每日 11:00–22:00 营业。",
+    "description_ru": "Ресторан корейского барбекю по адресу 66 Dia Trung Hai на улице Venice в Сансет-Тауне, Ан Тхой. Подаёт барбекю на углях с приготовлением прямо за столом, включая свиную грудинку (самгёпсаль), говядину и маринованное мясо, а также корейские закуски панчхан, суп кимчи и токпокки. Открыт ежедневно 11:00–22:00.",
+    "description_ja": "アントイのサンセットタウン、Venice通りの66 Dia Trung Haiにある韓国バーベキューレストランです。サムギョプサル（豚バラ肉）、牛肉、味付け肉などのテーブル炭火焼きに加え、韓国式おかず（パンチャン）、キムチチゲ、トッポッキを提供しています。毎日11:00–22:00営業。",
+    "description_hi": "अन थोई के सनसेट टाउन में Venice स्ट्रीट पर 66 Dia Trung Hai में स्थित कोरियाई बारबेक्यू रेस्तराँ। यहाँ मेज़ पर चारकोल ग्रिल किया जाने वाला BBQ, जिसमें पोर्क बेली (सैमग्योपसाल), बीफ़ और मैरिनेटेड मीट शामिल हैं, कोरियाई साइड डिश (बंचन), किमची स्टू और टोकबोक्की के साथ परोसा जाता है। प्रतिदिन 11:00–22:00 बजे तक खुला।"
   },
   {
     "id": "local-sunset-319",
@@ -21516,9 +21600,9 @@
     "category": "wellness",
     "subcategory": "spa",
     "google_place_id": null,
-    "description_en": "Third branch of Hanz Sunset Spa, on Positano Street in Sunset Town, offering massage and spa treatments until 11:30 PM.",
-    "description_ko": "선셋타운 포지타노 거리에 있는 한즈 선셋 스파의 3호점으로, 마사지와 스파 케어를 밤 11시 30분까지 받을 수 있습니다.",
-    "description_vi": "Chi nhánh thứ ba của Hanz Sunset Spa trên đường Positano, Sunset Town, cung cấp massage và spa đến 23:30.",
+    "description_en": "Third branch of Hanz Sunset Spa, located at 07 Positano Street in Sunset Town near the night market area. Offers aroma and hot stone body massages, Thai massage, foot massages with herbal foot soaks, pregnancy massage, and hair wash with neck and shoulder massage. Open daily 09:00–23:30.",
+    "description_ko": "선셋타운 포지타노 거리 07번지 야시장 인근에 위치한 한즈 선셋 스파 3호점입니다. 아로마·핫스톤 전신 마사지, 타이 마사지, 허브 족욕을 포함한 발 마사지, 임산부 마사지, 샴푸와 목·어깨 마사지 프로그램을 운영합니다. 매일 09:00~23:30 영업합니다.",
+    "description_vi": "Chi nhánh thứ ba của Hanz Sunset Spa, tọa lạc tại 07 đường Positano, Thị trấn Hoàng Hôn, gần khu vực chợ đêm. Spa cung cấp massage toàn thân bằng tinh dầu và đá nóng, massage Thái, massage chân kèm ngâm chân thảo dược, massage cho mẹ bầu và gội đầu kết hợp massage cổ vai gáy. Mở cửa hằng ngày 09:00–23:30.",
     "address": "07 Đường Positano, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "Hanz Sunset Spa 3",
     "google_maps_url": "https://www.google.com/maps/place/Hanz+Sunset+Spa+3/data=!4m2!3m1!1s0x31a7952ac170d965:0xc7f2a772c7d091c0",
@@ -21566,7 +21650,11 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Hanz+Sunset+Spa+3/data=!4m2!3m1!1s0x31a7952ac170d965:0xc7f2a772c7d091c0"
       }
-    ]
+    ],
+    "description_zh": "Hanz Sunset Spa 第三家分店，位于日落小镇 Positano 街 07 号、靠近夜市区域。提供芳香与热石全身按摩、泰式按摩、配草本泡脚的足部按摩、孕妇按摩，以及洗发配肩颈按摩。每日 09:00–23:30 营业。",
+    "description_ru": "Третий филиал Hanz Sunset Spa, расположенный по адресу 07 Positano Street в Сансет-Тауне рядом с зоной ночного рынка. Предлагает аромамассаж тела и массаж горячими камнями, тайский массаж, массаж стоп с травяной ванночкой, массаж для беременных, а также мытьё головы с массажем шеи и плеч. Открыт ежедневно 09:00–23:30.",
+    "description_ja": "サンセットタウンのナイトマーケット周辺、Positano通り07番地にあるHanz Sunset Spaの3号店です。アロマおよびホットストーンボディマッサージ、タイ式マッサージ、ハーブ足湯付きフットマッサージ、マタニティマッサージ、首・肩マッサージ付き洗髪を提供しています。毎日09:00–23:30営業。",
+    "description_hi": "Hanz Sunset Spa की तीसरी शाखा, जो सनसेट टाउन में नाइट मार्केट क्षेत्र के पास 07 Positano स्ट्रीट पर स्थित है। यहाँ अरोमा और हॉट स्टोन बॉडी मसाज, थाई मसाज, हर्बल फ़ुट सोक के साथ फ़ुट मसाज, प्रेग्नेंसी मसाज तथा गर्दन और कंधे की मसाज के साथ हेयर वॉश की सेवाएँ मिलती हैं। प्रतिदिन 09:00–23:30 बजे तक खुला।"
   },
   {
     "id": "local-sunset-320",
@@ -21641,9 +21729,9 @@
     "category": "bars",
     "subcategory": "cafe",
     "google_place_id": null,
-    "description_en": "Cafe with a souvenir corner on Amalfi Street (89-93) in Sunset Town, combining a coffee stop with gift shopping. Open until 8 PM.",
-    "description_ko": "선셋타운 아말피 거리(89-93)에 있는 기념품 코너를 겸한 카페로, 커피를 마시며 선물용 기념품도 함께 둘러볼 수 있습니다. 저녁 8시까지 영업합니다.",
-    "description_vi": "Quán cà phê kèm góc quà lưu niệm trên đường Amalfi (89-93), Sunset Town, vừa uống cà phê vừa mua quà. Mở cửa đến 20:00.",
+    "description_en": "Cafe and souvenir shop at 89–91–93 Amalfi Street (Sa Pa Building) in Sunset Town, An Thoi. Combines a coffee stop serving highland coffee, traditional Vietnamese drinks, flower and milk teas, and Shan Tuyet tea with a retail corner offering Vietnamese regional specialties and gifts. Open daily 07:00–20:00.",
+    "description_ko": "안토이 선셋타운 아말피 거리 89–91–93번지(사파 빌딩)에 있는 카페 겸 기념품 매장입니다. 고산지대 커피, 베트남 전통 음료, 꽃차·밀크티, 산투옛(Shan Tuyet) 차를 제공하며 베트남 지역 특산품과 기념품을 함께 판매합니다. 매일 07:00~20:00 영업합니다.",
+    "description_vi": "Quán cà phê kết hợp cửa hàng quà lưu niệm tại 89–91–93 đường Amalfi (Tòa nhà Sa Pa), Thị trấn Hoàng Hôn, An Thới. Nơi đây kết hợp điểm dừng chân thưởng thức cà phê vùng cao, đồ uống truyền thống Việt Nam, trà hoa, trà sữa và trà Shan Tuyết cùng gian hàng bán đặc sản vùng miền và quà tặng Việt Nam. Mở cửa hằng ngày 07:00–20:00.",
     "address": "89-91-93 Đường Amalfi, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "Sa Pa Cafe & Souvenir",
     "google_maps_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3",
@@ -21691,7 +21779,11 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3"
       }
-    ]
+    ],
+    "description_zh": "位于安泰日落小镇 Amalfi 街 89–91–93 号（Sa Pa 大楼）的咖啡馆兼纪念品店。集咖啡休憩与零售于一体，供应高山咖啡、越南传统饮品、花茶、奶茶和山雪茶（Shan Tuyet），同时出售越南各地特产与伴手礼。每日 07:00–20:00 营业。",
+    "description_ru": "Кафе и сувенирный магазин по адресу 89–91–93 Amalfi Street (здание Sa Pa Building) в Сансет-Тауне, Ан Тхой. Сочетает кофейню с высокогорным кофе, традиционными вьетнамскими напитками, цветочным и молочным чаем, а также чаем Шан Тует (Shan Tuyet) и торговый уголок с региональными вьетнамскими деликатесами и подарками. Открыто ежедневно 07:00–20:00.",
+    "description_ja": "アントイのサンセットタウン、Amalfi通り89–91–93番地（Sa Paビル）にあるカフェ兼お土産ショップです。高地コーヒー、伝統的なベトナム飲料、フラワーティー、ミルクティー、シャントゥエット（Shan Tuyet）茶を提供するカフェと、ベトナム各地の特産品やギフトを扱う売場を併設しています。毎日07:00–20:00営業。",
+    "description_hi": "अन थोई के सनसेट टाउन में 89–91–93 Amalfi स्ट्रीट (Sa Pa बिल्डिंग) पर स्थित कैफ़े और सोवेनियर शॉप। इसमें हाईलैंड कॉफ़ी, पारंपरिक वियतनामी पेय, फ़्लावर व मिल्क टी और शान तुयेत (Shan Tuyet) चाय परोसने वाले कॉफ़ी स्टॉप के साथ वियतनामी क्षेत्रीय विशेषताएँ और उपहार बेचने वाला रिटेल कॉर्नर शामिल है। प्रतिदिन 07:00–20:00 बजे तक खुला।"
   },
   {
     "id": "local-sunset-322",
@@ -21702,9 +21794,9 @@
     "category": "hotels",
     "subcategory": "boutique_hotel",
     "google_place_id": null,
-    "description_en": "Small resort-style stay on Nguyễn Văn Cừ Road north of Khem Beach, a quieter base about 10 minutes' drive from Sunset Town.",
-    "description_ko": "켐비치 북쪽 응우옌반꾸 도로변에 있는 소규모 리조트형 숙소로, 선셋타운까지 차로 약 10분 거리의 조용한 곳에 머물기 좋습니다.",
-    "description_vi": "Khu nghỉ dạng resort nhỏ trên đường Nguyễn Văn Cừ, phía bắc Bãi Khem, yên tĩnh, cách Sunset Town khoảng 10 phút lái xe.",
+    "description_en": "Small garden resort on Nguyen Van Cu Road in An Thoi, southern Phu Quoc, situated near Sao Beach, Khem Beach, and Phu Quoc Prison within a short drive of Sunset Town. Features wooden bungalows and cabins set in a quiet green garden, an outdoor swimming pool, and a shared kitchen for guests.",
+    "description_ko": "푸꾸옥 남부 안토이 응우옌반꾸(Nguyen Van Cu) 도로변에 있는 소규모 정원형 리조트입니다. 사오 비치, 켐 비치, 푸꾸옥 수용소 인근이며 선셋타운까지 차로 가까운 거리입니다. 조용한 녹지 정원 속에 목조 방갈로·캐빈 객실과 야외 수영장, 공용 주방을 갖추고 있습니다.",
+    "description_vi": "Khu nghỉ dưỡng sân vườn nhỏ nằm trên đường Nguyễn Văn Cừ, An Thới, nam đảo Phú Quốc, gần Bãi Sao, Bãi Kem và Nhà tù Phú Quốc, chỉ cách Thị trấn Hoàng Hôn một quãng lái xe ngắn. Nơi đây có các bungalow và cabin bằng gỗ nằm giữa khu vườn xanh yên tĩnh, hồ bơi ngoài trời và bếp chung cho khách lưu trú.",
     "address": "Đường Nguyễn Văn Cừ, An Thới, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "PHU NAM HOUSE - RESORT",
     "google_maps_url": "https://www.google.com/maps/place/PHU+NAM+HOUSE+-+RESORT/data=!4m2!3m1!1s0x31a79149856fb437:0xe1f304a1365c167f",
@@ -21755,7 +21847,11 @@
     ],
     "badges": [
       "Nearby (An Thoi)"
-    ]
+    ],
+    "description_zh": "位于富国岛南部安泰 Nguyen Van Cu 路上的小型花园度假村，靠近白沙滩（Sao Beach）、科姆海滩（Khem Beach）和富国岛监狱，驱车短程即可到达日落小镇。设有坐落于静谧绿意花园中的木屋与小木屋客房、室外泳池以及供住客使用的公共厨房。",
+    "description_ru": "Небольшой курортный отель с садом на улице Nguyen Van Cu в Ан Тхое на юге Фукуока, недалеко от пляжей Сао (Sao Beach), Кхем (Khem Beach) и тюрьмы Фукуока, в нескольких минутах езды от Сансет-Тауна. Располагает деревянными бунгало и домиками в тихом зелёном саду, открытым бассейном и общей кухней для гостей.",
+    "description_ja": "フーコック島南部アントイのNguyen Van Cu通り沿いにある小規模なガーデンリゾートで、サオビーチ、ケムビーチ、フーコック刑務所の近くにあり、サンセットタウンへも車で短時間でアクセスできます。静かな緑の庭園に佇む木造バンガローとキャビン、屋外プール、宿泊客向けの共用キッチンを備えています。",
+    "description_hi": "दक्षिणी फू क्वोक के अन थोई में Nguyen Van Cu रोड पर स्थित एक छोटा गार्डन रिज़ॉर्ट, जो साओ बीच, खेम बीच और फू क्वोक प्रिज़न के पास तथा सनसेट टाउन से थोड़ी ही ड्राइव की दूरी पर है। इसमें शांत हरे-भरे बगीचे के बीच लकड़ी के बंगले और केबिन, एक आउटडोर स्विमिंग पूल और मेहमानों के लिए साझा रसोई उपलब्ध है।"
   },
   {
     "id": "local-sunset-323",
@@ -21831,9 +21927,9 @@
     "category": "hotels",
     "subcategory": "boutique_hotel",
     "google_place_id": null,
-    "description_en": "Boutique hotel on Milan Street (58) in Sunset Town, within walking distance of Kiss Bridge, the night market and the seafront promenade.",
-    "description_ko": "선셋타운 밀라노 거리(58)에 있는 부티크 호텔로, 키스 브릿지와 야시장, 해안 산책로까지 걸어서 이동할 수 있습니다.",
-    "description_vi": "Khách sạn boutique trên đường Milan (58), Sunset Town, đi bộ được đến Cầu Hôn, chợ đêm và đường dạo biển.",
+    "description_en": "Independent boutique hotel at 58 Milan Street in Sunset Town, An Thoi, close to the An Thoi Cable Car Station and Sunset Town beaches. Offers guest rooms with balconies overlooking the sea or hills, along with an on-site bar, sun terrace, shared lounge with a pool table, free Wi-Fi, and pet-friendly stays.",
+    "description_ko": "안토이 선셋타운 밀라노 거리 58번지에 위치한 독립 부티크 호텔로, 안토이 케이블카 역과 선셋타운 해변에서 가깝습니다. 바다 또는 언덕 전망의 발코니 객실을 갖추고 있으며, 구내 바, 선 테라스, 당구대가 있는 공용 라운지, 무료 Wi-Fi 및 반려동물 동반 투숙을 지원합니다.",
+    "description_vi": "Khách sạn boutique độc lập tại 58 đường Milan, Thị trấn Hoàng Hôn, An Thới, gần Ga cáp treo An Thới và các bãi biển Thị trấn Hoàng Hôn. Khách sạn cung cấp các phòng nghỉ có ban công hướng biển hoặc đồi, cùng quầy bar trong khuôn viên, sân hiên tắm nắng, khu sinh hoạt chung có bàn bi-a, Wi-Fi miễn phí và hỗ trợ lưu trú cùng thú cưng.",
     "address": "58 Đường Milan, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "Hotel Dell Alba",
     "google_maps_url": "https://www.google.com/maps/place/Hotel+Dell+Alba/data=!4m2!3m1!1s0x31a797006cdec165:0x7dcac7f78ceb24ed",
@@ -21874,7 +21970,11 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Hotel+Dell+Alba/data=!4m2!3m1!1s0x31a797006cdec165:0x7dcac7f78ceb24ed"
       }
-    ]
+    ],
+    "description_zh": "位于安泰日落小镇 Milan 街 58 号的独立精品酒店，靠近安泰缆车站和日落小镇海滩。提供带海景或山景阳台的客房，以及酒店内酒吧、阳光露台、配台球桌的公共休息室、免费 Wi-Fi，并支持携带宠物入住。",
+    "description_ru": "Независимый бутик-отель по адресу 58 Milan Street в Сансет-Тауне, Ан Тхой, рядом со станцией канатной дороги Ан Тхой и пляжами Сансет-Тауна. Предлагает номера с балконами с видом на море или холмы, а также бар на территории, солнечную террасу, общий лаунж с бильярдным столом, бесплатный Wi-Fi и размещение с домашними животными.",
+    "description_ja": "アントイのサンセットタウン、Milan通り58番地にある独立系ブティックホテルで、アントイ・ケーブルカー駅とサンセットタウンのビーチに近接しています。海または丘を望むバルコニー付き客室に加え、館内バー、サンテラス、ビリヤード台を備えた共用ラウンジ、無料Wi-Fi、ペット同伴宿泊を提供しています。",
+    "description_hi": "अन थोई के सनसेट टाउन में 58 Milan स्ट्रीट पर स्थित स्वतंत्र बुटीक होटल, जो अन थोई केबल कार स्टेशन और सनसेट टाउन के समुद्र तटों के पास है। यह समुद्र या पहाड़ियों के नज़ारे वाली बालकनी युक्त कमरे, ऑन-साइट बार, सन टेरेस, पूल टेबल वाला साझा लाउंज, मुफ़्त Wi-Fi और पेट-फ़्रेंडली ठहराव की सुविधा प्रदान करता है।"
   },
   {
     "id": "local-sunset-325",
