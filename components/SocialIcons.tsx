@@ -9,5 +9,5 @@ const icons={
 
 export function SocialIcons(p:Props){
   const links=[['website',p.website],['facebook',p.facebook],['instagram',p.instagram],['tiktok',p.tiktok]] as const
-  return <div className="socialIcons">{links.filter(([,url])=>url).map(([k,url])=><a key={k} href={url!} target="_blank" rel="noreferrer" aria-label={k} data-analytics-type="business-social" data-analytics-id={p.businessId||undefined}>{icons[k]}</a>)}</div>
+  return <div className="socialIcons">{links.filter(([,url])=>typeof url==="string"&&/^https?:\/\//i.test(url)).map(([k,url])=><a key={k} href={url!} target="_blank" rel="noreferrer" aria-label={k} data-analytics-type="business-social" data-analytics-id={p.businessId||undefined}>{icons[k]}</a>)}</div>
 }

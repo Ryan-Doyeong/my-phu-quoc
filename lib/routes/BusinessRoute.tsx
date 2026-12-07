@@ -1,3 +1,4 @@
+import { FOR_BUSINESSES_OPEN } from '@/lib/siteFlags'
 import Link from 'next/link'
 import { SiteHeader } from '@/components/SiteHeader'
 import { notFound, permanentRedirect, redirect } from 'next/navigation'
@@ -552,16 +553,20 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
                   >
                     {sourceText} ↗
                   </a>
-                  <span style={{ opacity: 0.5, margin: '0 6px' }}>·</span>
-                  <Link
-                    href={localePath(
-                      locale,
-                      `/for-businesses?public_name=${encodeURIComponent(b.public_name)}&slug=${encodeURIComponent(b.slug)}#claim`
-                    )}
-                    style={{ textDecoration: 'underline', color: 'inherit' }}
-                  >
-                    {PHOTO_REQUEST_LINK[locale] || PHOTO_REQUEST_LINK.en}
-                  </Link>
+                  {FOR_BUSINESSES_OPEN && (
+                    <>
+                    <span style={{ opacity: 0.5, margin: '0 6px' }}>·</span>
+                    <Link
+                      href={localePath(
+                        locale,
+                        `/for-businesses?public_name=${encodeURIComponent(b.public_name)}&slug=${encodeURIComponent(b.slug)}#claim`
+                      )}
+                      style={{ textDecoration: 'underline', color: 'inherit' }}
+                    >
+                      {PHOTO_REQUEST_LINK[locale] || PHOTO_REQUEST_LINK.en}
+                    </Link>
+                    </>
+                  )}
                 </div>
               </div>
             )
@@ -624,16 +629,20 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
                   >
                     {sourceText} ↗
                   </a>
-                  <span style={{ opacity: 0.5 }}>·</span>
-                  <Link
-                    href={localePath(
-                      locale,
-                      `/for-businesses?public_name=${encodeURIComponent(b.public_name)}&slug=${encodeURIComponent(b.slug)}#claim`
-                    )}
-                    style={{ textDecoration: 'underline', color: 'inherit' }}
-                  >
-                    {PHOTO_REQUEST_LINK[locale] || PHOTO_REQUEST_LINK.en}
-                  </Link>
+                  {FOR_BUSINESSES_OPEN && (
+                    <>
+                    <span style={{ opacity: 0.5 }}>·</span>
+                    <Link
+                      href={localePath(
+                        locale,
+                        `/for-businesses?public_name=${encodeURIComponent(b.public_name)}&slug=${encodeURIComponent(b.slug)}#claim`
+                      )}
+                      style={{ textDecoration: 'underline', color: 'inherit' }}
+                    >
+                      {PHOTO_REQUEST_LINK[locale] || PHOTO_REQUEST_LINK.en}
+                    </Link>
+                    </>
+                  )}
                 </div>
               </div>
             )
