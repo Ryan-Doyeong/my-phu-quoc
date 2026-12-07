@@ -17583,5 +17583,4542 @@
         "price_approx": "35,000 ~ 220,000 VND"
       }
     ]
+  },
+  "ChIJ4VVaNjOVpzERHr3Zajuks9w": {
+    "name_google": "Maa Indian Restaurant",
+    "name_display": "Maa Indian Restaurant",
+    "place_id": "ChIJ4VVaNjOVpzERHr3Zajuks9w",
+    "master_category": "2. 식당 & 레스토랑",
+    "info_level": "A",
+    "status": "complete",
+    "menu_date": "2026-12",
+    "stale": false,
+    "currency": "VND",
+    "price_note_global": "현지 배달 플랫폼(EAT IT) 등록 가격 기준(VND). 매장 식사 가격과 일부 차이가 있을 수 있음.",
+    "sources": [
+      {
+        "id": "s1",
+        "type": "delivery_app",
+        "url": "https://eatit.vn/venue/maa-indian-restaurant/",
+        "accessed": "2026-12-07",
+        "note": "EAT IT 푸꾸옥 배달 플랫폼 Maa Indian Restaurant(174 Amalfi, Sunset Town) 전체 메뉴 및 정가"
+      }
+    ],
+    "sections": [
+      {
+        "section_original": "Vegetarian starters",
+        "section_ko": "채식 전채 요리 (Vegetarian Starters)",
+        "items": [
+          {
+            "name_original": "Baby corn and mushroom chilli",
+            "name_ko": "베이비콘 & 머쉬룸 칠리 (아기 옥수수·버섯 매콤 볶음)",
+            "description_original": null,
+            "description_ko": "아기 옥수수와 버섯을 매콤한 칠리 소스에 볶아낸 채식 전채 요리",
+            "price_vnd": 312000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paneer lahsuni tikka",
+            "name_ko": "파니르 라수니 티카 (마늘 양념 인도 치즈 구이)",
+            "description_original": null,
+            "description_ko": "마늘과 향신료로 양념한 인도식 코티지 치즈(파니르) 구이",
+            "price_vnd": 312000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paneer butter tikka",
+            "name_ko": "파니르 버터 티카 (버터 풍미 인도 치즈 구이)",
+            "description_original": null,
+            "description_ko": "부드러운 버터와 향신료로 구워낸 파니르 티카",
+            "price_vnd": 288000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chilli paneer dry",
+            "name_ko": "칠리 파니르 드라이 (매콤한 인도 치즈 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 파니르를 매콤한 칠리 소스에 볶아낸 드라이 스타일 요리",
+            "price_vnd": 312000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chilli paneer gravy",
+            "name_ko": "칠리 파니르 그레이비 (매콤한 칠리 소스 파니르)",
+            "description_original": null,
+            "description_ko": "진한 칠리 그레이비 소스에 파니르를 버무린 인도-중화풍 요리",
+            "price_vnd": 288000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Manchurian gravy",
+            "name_ko": "만추리안 그레이비 (인도-중화풍 채소 완자 소스 볶음)",
+            "description_original": null,
+            "description_ko": "튀긴 채소 완자를 진한 인도-중화풍 그레이비 소스로 볶은 요리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Manchurian dry",
+            "name_ko": "만추리안 드라이 (바삭한 채소 완자 볶음)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀긴 채소 완자를 향신료 소스에 버무린 드라이 스타일 요리",
+            "price_vnd": 288000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Malai paneer tikka",
+            "name_ko": "말라이 파니르 티카 (크림 양념 인도 치즈 구이)",
+            "description_original": null,
+            "description_ko": "부드러운 크림과 향신료로 재워 구운 순한 맛 파니르 티카",
+            "price_vnd": 288000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paneer tikka",
+            "name_ko": "파니르 티카 (향신료 인도 치즈 구이)",
+            "description_original": null,
+            "description_ko": "요거트와 향신료에 재워 화덕에 구운 대표 채식 파니르 요리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Honey chilli potato",
+            "name_ko": "허니 칠리 포테이토 (매콤달콤 감자튀김 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 감자튀김을 꿀과 매콤한 칠리 소스에 버무린 인기 간식",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chilli potato",
+            "name_ko": "칠리 포테이토 (매콤한 감자튀김 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 감자를 매콤한 인도-중화풍 칠리 소스에 볶은 요리",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Masala garlic chaap",
+            "name_ko": "마살라 갈릭 차압 (마늘 향신료 콩고기 구이)",
+            "description_original": null,
+            "description_ko": "마늘과 마살라 향신료로 양념해 구운 소야 차압",
+            "price_vnd": 270000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Peshawari chaap",
+            "name_ko": "페샤와리 차압 (향신료 양념 콩고기 구이)",
+            "description_original": null,
+            "description_ko": "페샤와르 스타일 향신료로 풍부한 맛을 낸 소야 차압 구이",
+            "price_vnd": 260000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tandoori chaap",
+            "name_ko": "탄두리 차압 (화덕 구이 콩고기)",
+            "description_original": null,
+            "description_ko": "탄두리 양념에 재워 화덕에 구워낸 소야 차압",
+            "price_vnd": 250000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "🥤 Beverages",
+        "section_ko": "음료 (Beverages)",
+        "items": [
+          {
+            "name_original": "Soft drink can Coca-Cola, Fanta, Pepsi, Sprite",
+            "name_ko": "탄산음료 캔 (코카콜라·환타·펩시·스프라이트)",
+            "description_original": "1 can; your choice of brand",
+            "description_ko": "코카콜라, 환타, 펩시, 스프라이트 중 선택 가능한 캔 음료",
+            "price_vnd": 36000,
+            "unit_original": "1 can; your choice of brand",
+            "unit_ko": "1캔",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Sweet lassi",
+            "name_ko": "스위트 라씨 (달콤한 인도 요거트 음료)",
+            "description_original": null,
+            "description_ko": "부드럽고 달콤하게 즐기는 인도 전통 요거트 음료",
+            "price_vnd": 72000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Masala chaach",
+            "name_ko": "마살라 차치 (향신료 버터밀크 음료)",
+            "description_original": null,
+            "description_ko": "커민 등 향신료를 더해 시원하고 개운한 인도 전통 버터밀크",
+            "price_vnd": 60000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Hot milk",
+            "name_ko": "핫 밀크 (따뜻한 우유)",
+            "description_original": null,
+            "description_ko": "따뜻하게 데워 제공하는 우유",
+            "price_vnd": 72000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Coffee",
+            "name_ko": "커피",
+            "description_original": null,
+            "description_ko": "따뜻하게 즐기는 커피",
+            "price_vnd": 72000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Momos",
+        "section_ko": "모모 (인도·티베트식 만두)",
+        "items": [
+          {
+            "name_original": "Veg fried momos",
+            "name_ko": "베지 프라이드 모모 (채소 군만두 8조각)",
+            "description_original": "8 pcs",
+            "description_ko": "신선한 채소 속을 채워 바삭하게 튀겨낸 모모 8조각",
+            "price_vnd": 240000,
+            "unit_original": "8 pcs",
+            "unit_ko": "8 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Veg steam momos",
+            "name_ko": "베지 스팀 모모 (채소 찐만두 8조각)",
+            "description_original": "8 pcs",
+            "description_ko": "담백한 채소 속을 채워 촉촉하게 쪄낸 모모 8조각",
+            "price_vnd": 216000,
+            "unit_original": "8 pcs",
+            "unit_ko": "8 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Appetizers",
+        "section_ko": "에피타이저 (Appetizers)",
+        "items": [
+          {
+            "name_original": "Samosa pav",
+            "name_ko": "사모사 파브 (사모사 인도식 빵 샌드위치 2개)",
+            "description_original": "2 pcs",
+            "description_ko": "바삭한 사모사를 부드러운 파브 빵 사이에 끼워 먹는 간식 2개",
+            "price_vnd": 168000,
+            "unit_original": "2 pcs",
+            "unit_ko": "2 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Samosa chaat",
+            "name_ko": "사모사 차트 (사모사 요거트·처트니 샐러드 2개)",
+            "description_original": "2 pcs",
+            "description_ko": "바삭한 사모사에 요거트와 새콤달콤한 처트니를 얹은 차트 2개",
+            "price_vnd": 168000,
+            "unit_original": "2 pcs",
+            "unit_ko": "2 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Samosa",
+            "name_ko": "사모사 (향신료 감자 튀김 만두 2개)",
+            "description_original": "2 pcs",
+            "description_ko": "향신료로 버무린 감자와 완두콩을 넣어 바삭하게 튀긴 인도 대표 간식 2개",
+            "price_vnd": 120000,
+            "unit_original": "2 pcs",
+            "unit_ko": "2 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "South Indian",
+        "section_ko": "남인도 요리 (South Indian)",
+        "items": [
+          {
+            "name_original": "Vada sambhar",
+            "name_ko": "바다 삼바르 (렌틸콩 도넛 튀김 & 향신료 스튜)",
+            "description_original": null,
+            "description_ko": "겉은 바삭하고 속은 부드러운 남인도식 바다와 삼바르 스튜",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tomato onion uttapam",
+            "name_ko": "토마토 어니언 우타팜 (토마토·양파 남인도 팬케이크)",
+            "description_original": null,
+            "description_ko": "발효 쌀 반죽에 토마토와 양파를 듬뿍 얹어 구운 남인도식 팬케이크",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Onion uttapam",
+            "name_ko": "어니언 우타팜 (양파 남인도 팬케이크)",
+            "description_original": null,
+            "description_ko": "다진 양파를 올려 고소하게 구워낸 남인도식 쌀 팬케이크",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mix uttapam",
+            "name_ko": "믹스 우타팜 (모둠 채소 남인도 팬케이크)",
+            "description_original": null,
+            "description_ko": "여러 가지 채소를 얹어 구워낸 두툼한 남인도식 쌀 팬케이크",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Masala idli",
+            "name_ko": "마살라 이들리 (향신료 볶음 남인도 쌀떡)",
+            "description_original": null,
+            "description_ko": "부드러운 이들리를 향신료와 함께 매콤하게 볶아낸 남인도 요리",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Idli with sambhar",
+            "name_ko": "이들리 & 삼바르 (남인도 찐 쌀떡 3개 & 스튜)",
+            "description_original": "3 pcs",
+            "description_ko": "폭신하게 찐 남인도 쌀떡 이들리 3개와 삼바르 스튜",
+            "price_vnd": 240000,
+            "unit_original": "3 pcs",
+            "unit_ko": "3 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paneer masala dosa",
+            "name_ko": "파니르 마살라 도사 (인도 치즈·감자 크레페)",
+            "description_original": null,
+            "description_ko": "바삭한 발효 쌀 크레페 속에 파니르와 감자 마살라를 채운 남인도 요리",
+            "price_vnd": 300000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Pepper masala dosa",
+            "name_ko": "페퍼 마살라 도사 (후추 향 감자 크레페)",
+            "description_original": null,
+            "description_ko": "알싸한 후추 향을 더한 바삭한 남인도식 마살라 도사",
+            "price_vnd": 276000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mysore masala dosa",
+            "name_ko": "마이소르 마살라 도사 (매콤한 처트니 감자 크레페)",
+            "description_original": null,
+            "description_ko": "매콤한 마이소르 특제 처트니를 발라 구운 남인도식 마살라 도사",
+            "price_vnd": 300000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Masala dosa",
+            "name_ko": "마살라 도사 (향신료 감자 남인도 크레페)",
+            "description_original": null,
+            "description_ko": "바삭하게 구운 쌀 크레페 안에 향신료 감자 소를 넣은 남인도 대표 요리",
+            "price_vnd": 300000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "🍚 Rice",
+        "section_ko": "밥 & 비리야니 (Rice & Biryani)",
+        "items": [
+          {
+            "name_original": "Fried rice",
+            "name_ko": "프라이드 라이스 (채소 볶음밥)",
+            "description_original": null,
+            "description_ko": "각종 채소와 향신료로 고슬고슬하게 볶아낸 볶음밥",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Veg biryani",
+            "name_ko": "베지 비리야니 (채소 향신료 볶음밥)",
+            "description_original": null,
+            "description_ko": "향긋한 바스마티 쌀에 채소와 인도 향신료를 넣어 지은 채식 비리야니",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Kashmiri pulao",
+            "name_ko": "카슈미리 풀라오 (건과일·견과류 향신료 밥)",
+            "description_original": null,
+            "description_ko": "견과류와 건과일을 더해 은은한 단맛과 향이 어우러진 카슈미르식 풀라오",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paneer pulao",
+            "name_ko": "파니르 풀라오 (인도 치즈 향신료 밥)",
+            "description_original": null,
+            "description_ko": "부드러운 파니르 큐브와 향신료를 함께 지은 바스마티 쌀밥",
+            "price_vnd": 192000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Vegetable pulao",
+            "name_ko": "베지터블 풀라오 (채소 향신료 밥)",
+            "description_original": null,
+            "description_ko": "신선한 채소와 은은한 향신료를 넣어 지은 인도식 볶음밥",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Matar pulao",
+            "name_ko": "마타르 풀라오 (완두콩 향신료 밥)",
+            "description_original": null,
+            "description_ko": "달콤한 완두콩과 바스마티 쌀을 향신료와 함께 지은 풀라오",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Jeera rice",
+            "name_ko": "지라 라이스 (커민 씨 볶음밥)",
+            "description_original": null,
+            "description_ko": "커민 씨(지라)로 향을 내어 커리와 잘 어울리는 바스마티 쌀밥",
+            "price_vnd": 120000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Plain rice",
+            "name_ko": "플레인 라이스 (바스마티 흰밥)",
+            "description_original": null,
+            "description_ko": "커리와 곁들이기 좋은 고슬고슬한 흰쌀밥",
+            "price_vnd": 96000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Tandoor",
+        "section_ko": "탄두르 & 인도 빵 (Tandoor & Breads)",
+        "items": [
+          {
+            "name_original": "Masala papad",
+            "name_ko": "마살라 파파드 (토핑 얹은 바삭한 렌틸칩)",
+            "description_original": null,
+            "description_ko": "바삭한 파파드 위에 다진 양파, 토마토, 향신료를 얹은 에피타이저",
+            "price_vnd": 144000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Papad",
+            "name_ko": "파파드 (인도식 바삭한 렌틸칩)",
+            "description_original": null,
+            "description_ko": "렌틸콩 가루로 만든 얇고 바삭한 인도 전통 칩",
+            "price_vnd": 96000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Aloo/onion/gobhi paratha",
+            "name_ko": "알루/어니언/고비 파라타 (감자·양파·콜리플라워 속빵)",
+            "description_original": null,
+            "description_ko": "감자, 양파, 콜리플라워 중 선택한 속을 채워 구운 인도식 납작빵",
+            "price_vnd": 120000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paneer paratha",
+            "name_ko": "파니르 파라타 (인도 치즈 속빵)",
+            "description_original": null,
+            "description_ko": "향신료로 간한 파니르를 채워 고소하게 구워낸 파라타",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Stuffed naan",
+            "name_ko": "스터프드 난 (속을 채운 인도 화덕빵)",
+            "description_original": null,
+            "description_ko": "향신료 속재료를 채워 화덕에 구워낸 쫄깃한 난",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Garlic butter naan",
+            "name_ko": "갈릭 버터 난 (마늘 버터 화덕빵)",
+            "description_original": null,
+            "description_ko": "다진 마늘과 고소한 버터를 발라 화덕에 구운 인기 난",
+            "price_vnd": 144000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Laccha paratha",
+            "name_ko": "라차 파라타 (결이 살아있는 겹겹 납작빵)",
+            "description_original": null,
+            "description_ko": "여러 겹으로 말아 바삭하고 고소하게 구워낸 전통 파라타",
+            "price_vnd": 144000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Butter naan",
+            "name_ko": "버터 난 (버터 바른 인도 화덕빵)",
+            "description_original": null,
+            "description_ko": "갓 구운 쫄깃한 난에 고소한 버터를 듬뿍 바른 기본 난",
+            "price_vnd": 108000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Plain naan",
+            "name_ko": "플레인 난 (인도 전통 화덕빵)",
+            "description_original": null,
+            "description_ko": "화덕(탄두르)에 구워 커리와 곁들이는 담백한 인도 빵",
+            "price_vnd": 100000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tawa butter roti",
+            "name_ko": "타와 버터 로티 (팬에 구운 통밀 버터빵)",
+            "description_original": null,
+            "description_ko": "철판(타와)에 구운 통밀 로티에 버터를 바른 납작빵",
+            "price_vnd": 114000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tawa roti",
+            "name_ko": "타와 로티 (팬에 구운 통밀 납작빵)",
+            "description_original": null,
+            "description_ko": "철판(타와)에 담백하게 구워낸 인도 통밀 납작빵",
+            "price_vnd": 60000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tandoori butter roti",
+            "name_ko": "탄두리 버터 로티 (화덕에 구운 통밀 버터빵)",
+            "description_original": null,
+            "description_ko": "탄두르 화덕에 구운 통밀 로티에 버터를 더한 빵",
+            "price_vnd": 60000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Paneer",
+        "section_ko": "파니르 커리 (Paneer Curries)",
+        "items": [
+          {
+            "name_original": "Maa special paneer",
+            "name_ko": "마 스페셜 파니르 (시그니처 인도 치즈 커리)",
+            "description_original": null,
+            "description_ko": "마 인디안 레스토랑의 특제 향신료 소스로 끓인 시그니처 파니르 커리",
+            "price_vnd": 360000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chola paneer",
+            "name_ko": "촐라 파니르 (병아리콩 & 인도 치즈 커리)",
+            "description_original": null,
+            "description_ko": "고소한 병아리콩과 부드러운 파니르가 어우러진 진한 커리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Matar paneer",
+            "name_ko": "마타르 파니르 (완두콩 & 인도 치즈 커리)",
+            "description_original": null,
+            "description_ko": "완두콩과 파니르를 토마토·양파 향신료 소스에 끓여낸 북인도 커리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paneer butter masala",
+            "name_ko": "파니르 버터 마살라 (토마토 버터 크림 치즈 커리)",
+            "description_original": null,
+            "description_ko": "부드러운 파니르를 진하고 달콤한 토마토 버터 크림 소스에 끓인 인기 커리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Kadai paneer",
+            "name_ko": "카다이 파니르 (피망·향신료 볶음 치즈 커리)",
+            "description_original": null,
+            "description_ko": "피망, 양파, 파니르를 굵게 간 향신료와 함께 볶아낸 매콤한 커리",
+            "price_vnd": 288000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Handi paneer",
+            "name_ko": "한디 파니르 (전통 냄비 크림 치즈 커리)",
+            "description_original": null,
+            "description_ko": "전통 냄비(한디) 스타일의 진하고 부드러운 향신료 파니르 커리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Shahi paneer",
+            "name_ko": "샤히 파니르 (왕실풍 크림·견과류 치즈 커리)",
+            "description_original": null,
+            "description_ko": "견과류와 크림을 더해 부드럽고 고급스러운 맛을 낸 왕실풍 파니르 커리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "🍳 Breakfast",
+        "section_ko": "조식 & 브런치 (Breakfast)",
+        "items": [
+          {
+            "name_original": "Chowmein/noodles",
+            "name_ko": "차우멘 / 누들 (인도-중화풍 채소 볶음면)",
+            "description_original": null,
+            "description_ko": "채소와 향신료 소스로 볶아낸 인도식 볶음면",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chole bhature",
+            "name_ko": "촐레 바투레 (병아리콩 커리 & 튀긴 빵 2개)",
+            "description_original": "2 pcs",
+            "description_ko": "매콤한 병아리콩 커리(촐레)와 폭신하게 튀긴 빵(바투레) 2개 세트",
+            "price_vnd": 168000,
+            "unit_original": "2 pcs",
+            "unit_ko": "2 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chole poori",
+            "name_ko": "촐레 푸리 (병아리콩 커리 & 통밀 튀김빵 4개)",
+            "description_original": "4 pcs",
+            "description_ko": "병아리콩 커리와 바삭하게 부풀린 통밀 튀김빵(푸리) 4개 세트",
+            "price_vnd": 168000,
+            "unit_original": "4 pcs",
+            "unit_ko": "4 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paratha with curd",
+            "name_ko": "파라타 & 커드 (인도 납작빵 & 요거트)",
+            "description_original": null,
+            "description_ko": "따뜻한 파라타와 시원한 플레인 요거트를 함께 즐기는 조식",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Paratha only",
+            "name_ko": "파라타 단품 (인도 납작빵)",
+            "description_original": null,
+            "description_ko": "고소하게 구워낸 인도식 납작빵 단품",
+            "price_vnd": 120000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Vegetable specials",
+        "section_ko": "채소 특선 커리 (Vegetable Specials)",
+        "items": [
+          {
+            "name_original": "Palak matar",
+            "name_ko": "팔락 마타르 (시금치 & 완두콩 커리)",
+            "description_original": null,
+            "description_ko": "곱게 간 시금치 소스에 완두콩을 넣어 끓인 담백한 채식 커리",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Aloo zeera",
+            "name_ko": "알루 지라 (커민 향 감자 볶음)",
+            "description_original": null,
+            "description_ko": "감자를 커민 씨와 향신료로 고소하게 볶아낸 북인도 가정식",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Aloo chola",
+            "name_ko": "알루 촐라 (감자 & 병아리콩 커리)",
+            "description_original": null,
+            "description_ko": "감자와 병아리콩을 진한 마살라 소스에 끓여낸 든든한 채식 커리",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Malai kofta",
+            "name_ko": "말라이 코프타 (크림 소스 감자·치즈 완자 커리)",
+            "description_original": null,
+            "description_ko": "감자와 파니르 완자를 부드러운 크림 커리 소스에 담은 북인도 별미",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chana masala",
+            "name_ko": "차나 마살라 (향신료 병아리콩 커리)",
+            "description_original": null,
+            "description_ko": "병아리콩을 토마토와 마살라 향신료에 푹 끓여낸 대표 채식 커리",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mix veg",
+            "name_ko": "믹스 베지 (모둠 채소 커리)",
+            "description_original": null,
+            "description_ko": "계절 채소를 향신료 소스에 볶아 끓인 다채로운 채식 커리",
+            "price_vnd": 288000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Chaat",
+        "section_ko": "차트 & 인도 길거리 간식 (Chaat)",
+        "items": [
+          {
+            "name_original": "Hara bhara kabab",
+            "name_ko": "하라 바라 케밥 (시금치·완두콩 채소 패티)",
+            "description_original": null,
+            "description_ko": "시금치, 완두콩, 감자에 향신료를 더해 노릇하게 구운 채식 케밥",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Extra pav",
+            "name_ko": "엑스트라 파브 (인도식 부드러운 빵 추가)",
+            "description_original": null,
+            "description_ko": "파브 바지 등에 곁들이는 추가 파브 빵",
+            "price_vnd": 72000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Pav bhaji",
+            "name_ko": "파브 바지 (매콤한 채소 매시 커리 & 버터 빵)",
+            "description_original": null,
+            "description_ko": "향신료로 볶아 으깬 채소 커리(바지)와 버터에 구운 빵(파브) 세트",
+            "price_vnd": 192000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "French fries",
+            "name_ko": "프렌치 프라이 (감자튀김)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀겨낸 감자튀김",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Aloo tikki",
+            "name_ko": "알루 티키 (향신료 감자 패티)",
+            "description_original": null,
+            "description_ko": "향신료로 양념한 으깬 감자를 바삭하게 지져낸 인도 길거리 간식",
+            "price_vnd": 192000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bhelpuri",
+            "name_ko": "벨푸리 (퍼프드 라이스 새콤달콤 차트)",
+            "description_original": null,
+            "description_ko": "바삭한 퍼프드 라이스에 채소와 타마린드 처트니를 버무린 차트",
+            "price_vnd": 120000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Golgappa",
+            "name_ko": "골가파 (파니푸리 6개)",
+            "description_original": "6 pcs",
+            "description_ko": "바삭한 속빈 과자에 감자와 매콤새콤한 향신료 물을 채워 먹는 인도 간식 6개",
+            "price_vnd": 96000,
+            "unit_original": "6 pcs",
+            "unit_ko": "6 개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Sandwiches",
+        "section_ko": "샌드위치 (Sandwiches)",
+        "items": [
+          {
+            "name_original": "Cheese grill sandwich",
+            "name_ko": "치즈 그릴 샌드위치",
+            "description_original": null,
+            "description_ko": "녹아내리는 치즈를 채워 노릇하게 구운 그릴 샌드위치",
+            "price_vnd": 192000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Masala aloo sandwich",
+            "name_ko": "마살라 알루 샌드위치 (향신료 감자 샌드위치)",
+            "description_original": null,
+            "description_ko": "인도 향신료로 버무린 감자 속을 채워 구운 샌드위치",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Dal",
+        "section_ko": "달 커리 (렌틸콩 커리)",
+        "items": [
+          {
+            "name_original": "Dal tadka",
+            "name_ko": "달 타드카 (향신료 기름 더한 노란 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "부드럽게 끓인 노란 렌틸콩에 마늘·커민 향신료 기름을 더한 대표 달 커리",
+            "price_vnd": 180000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Curd and raita",
+        "section_ko": "요거트 & 라이타 (Curd & Raita)",
+        "items": [
+          {
+            "name_original": "Vegetable raita",
+            "name_ko": "베지터블 라이타 (채소 요거트 딥)",
+            "description_original": null,
+            "description_ko": "신선한 다진 채소와 향신료를 섞은 시원한 요거트 곁들임",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Plain curd",
+            "name_ko": "플레인 커드 (인도식 플레인 요거트)",
+            "description_original": null,
+            "description_ko": "매콤한 커리와 함께 곁들이기 좋은 담백한 플레인 요거트",
+            "price_vnd": 96000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Special paneer",
+        "section_ko": "스페셜 파니르 구이 (Special Paneer)",
+        "items": [
+          {
+            "name_original": "Malai paneer tikka",
+            "name_ko": "말라이 파니르 티카 (크림 양념 인도 치즈 구이)",
+            "description_original": null,
+            "description_ko": "부드러운 크림과 향신료로 재워 구운 순한 맛 파니르 티카",
+            "price_vnd": 288000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tandoori paneer tikka",
+            "name_ko": "탄두리 파니르 티카 (화덕 구이 인도 치즈)",
+            "description_original": null,
+            "description_ko": "탄두리 마살라 양념을 입혀 화덕에서 불향을 살려 구운 파니르",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Pasta",
+        "section_ko": "파스타 (Pasta)",
+        "items": [
+          {
+            "name_original": "Pink sauce pasta",
+            "name_ko": "핑크 소스 파스타 (로제 소스 파스타)",
+            "description_original": null,
+            "description_ko": "토마토와 크림 소스가 어우러진 부드러운 핑크 소스 파스타",
+            "price_vnd": 276000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Cheese pasta",
+            "name_ko": "치즈 파스타",
+            "description_original": null,
+            "description_ko": "진하고 고소한 치즈 소스로 버무린 파스타",
+            "price_vnd": 264000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "White pasta",
+            "name_ko": "화이트 파스타 (크림 소스 파스타)",
+            "description_original": null,
+            "description_ko": "부드러운 화이트 크림 소스로 만든 파스타",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Red pasta",
+            "name_ko": "레드 파스타 (토마토 소스 파스타)",
+            "description_original": null,
+            "description_ko": "새콤달콤하고 매콤한 토마토 소스로 만든 파스타",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Specials",
+        "section_ko": "스페셜 메뉴 (Specials)",
+        "items": [
+          {
+            "name_original": "Honey chilli potato",
+            "name_ko": "허니 칠리 포테이토 (매콤달콤 감자튀김 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 감자튀김을 꿀과 매콤한 칠리 소스에 버무린 인기 간식",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chilli potato",
+            "name_ko": "칠리 포테이토 (매콤한 감자튀김 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 감자를 매콤한 인도-중화풍 칠리 소스에 볶은 요리",
+            "price_vnd": 216000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Manchurian",
+            "name_ko": "만추리안 (인도-중화풍 채소 완자 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 채소 완자를 향신료 소스에 버무린 인도-중화풍 요리",
+            "price_vnd": 240000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Maggi",
+        "section_ko": "매기 누들 (인도식 볶음면)",
+        "items": [
+          {
+            "name_original": "Cheese Maggi",
+            "name_ko": "치즈 매기 (치즈 인도식 볶음면)",
+            "description_original": null,
+            "description_ko": "인도 국민 라면 매기에 진한 치즈를 더한 별미 누들",
+            "price_vnd": 192000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Peri peri Maggi",
+            "name_ko": "페리페리 매기 (매콤한 페리페리 볶음면)",
+            "description_original": null,
+            "description_ko": "알싸한 페리페리 시즈닝으로 매콤하게 조리한 매기 누들",
+            "price_vnd": 180000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mix veg Maggi",
+            "name_ko": "믹스 베지 매기 (모둠 채소 볶음면)",
+            "description_original": null,
+            "description_ko": "다채로운 채소를 듬뿍 넣어 조리한 인도식 매기 누들",
+            "price_vnd": 168000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Plain Maggi",
+            "name_ko": "플레인 매기 (오리지널 인도식 누들)",
+            "description_original": null,
+            "description_ko": "클래식한 향신료 맛으로 즐기는 오리지널 매기 누들",
+            "price_vnd": 144000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      }
+    ],
+    "known_dishes": [],
+    "price_range": {
+      "min": 36000,
+      "max": 360000,
+      "basis": "EAT IT 등록 메뉴 97개 품목 실측 기준"
+    },
+    "conflicts": [],
+    "db_corrections": [],
+    "worker_notes": "선셋타운 아말피 거리 소재 Maa Indian Restaurant의 EAT IT 등록 전체 메뉴 18개 섹션 97개 품목 정가 추출 완료."
+  },
+  "ChIJV9MSawCVpzERXkk3kIRw9Fk": {
+    "name_google": "Swad Kitchen",
+    "name_display": "Swad Kitchen (Swad Kitchen 3)",
+    "place_id": "ChIJV9MSawCVpzERXkk3kIRw9Fk",
+    "master_category": "2. 식당 & 레스토랑",
+    "info_level": "A",
+    "status": "complete",
+    "menu_date": "2026-05",
+    "stale": false,
+    "currency": "VND",
+    "price_note_global": "공식 웹사이트 게시 Swad Kitchen 3 메뉴판 기준(VND). 메뉴판 내 별도 세금·봉사료(++) 표기 없음.",
+    "sources": [
+      {
+        "id": "s1",
+        "type": "official_website",
+        "url": "https://bestrestaurantsinphuquoc.com/branches/chi-nhanh-12-swad-kitchen-3/",
+        "via": "https://swadkitchen3.blogspot.com/",
+        "accessed": "2026-12-07",
+        "note": "Swad Kitchen 3(AMA55, Amalfi, Sunset Town) 공식 웹사이트 게시 48페이지 전체 메뉴판 이미지"
+      }
+    ],
+    "sections": [
+      {
+        "section_original": "Veg Soup",
+        "section_ko": "채식 수프 (Veg Soup)",
+        "items": [
+          {
+            "name_original": "MANCHOW SOUP",
+            "name_ko": "만초우 수프 (인도-중화풍 매콤 채소 수프)",
+            "description_original": null,
+            "description_ko": "다진 채소와 생강·마늘 향이 어우러진 진하고 매콤한 인도-중화풍 수프",
+            "price_vnd": 89000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "LEMON CORIANDER SOUP",
+            "name_ko": "레몬 고수 수프 (상큼한 채소 맑은 수프)",
+            "description_original": null,
+            "description_ko": "신선한 고수와 레몬즙, 다진 채소가 어우러진 가볍고 상큼한 인도식 맑은 수프",
+            "price_vnd": 89000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "TOMATO SHORBA",
+            "name_ko": "토마토 쇼르바 (인도식 향신료 토마토 수프)",
+            "description_original": null,
+            "description_ko": "신선한 토마토에 인도 향신료를 더해 부드럽게 끓여낸 전통 토마토 수프",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "HOT & SOUR SOUP",
+            "name_ko": "핫 앤 사워 수프 (인도-중화풍 산라탕)",
+            "description_original": null,
+            "description_ko": "고추, 생강, 당근, 두부, 간장, 식초로 매콤하고 새콤하게 끓인 수프",
+            "price_vnd": 69000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "DHAL SOUP",
+            "name_ko": "달 수프 (인도식 렌틸콩 수프)",
+            "description_original": null,
+            "description_ko": "향신료와 채소를 넣고 부드럽게 끓여낸 영양이 풍부한 인도 렌틸콩 수프",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Non Veg Soup",
+        "section_ko": "논베지 수프 (Non Veg Soup)",
+        "items": [
+          {
+            "name_original": "CHICKEN MANCHOW SOUP",
+            "name_ko": "치킨 만초우 수프 (매콤한 인도-중화풍 닭고기 수프)",
+            "description_original": null,
+            "description_ko": "다진 닭고기와 채소, 생강·마늘 향이 어우러지고 바삭한 면을 곁들인 진한 수프",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN SWEET CORN SOUP",
+            "name_ko": "치킨 스위트콘 수프 (닭고기 옥수수 수프)",
+            "description_original": null,
+            "description_ko": "부드러운 닭고기와 달콤한 옥수수, 달걀이 어우러진 담백한 수프",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CREAM OF CHICKEN SOUP",
+            "name_ko": "크림 오브 치킨 수프 (치킨 크림 수프)",
+            "description_original": null,
+            "description_ko": "닭고기 육수와 크림으로 진하고 고소하게 끓여낸 크림 수프",
+            "price_vnd": 119000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Chaat Bhandaar",
+        "section_ko": "차트 & 인도 길거리 간식 (Chaat Bhandaar)",
+        "items": [
+          {
+            "name_original": "SAMOSA",
+            "name_ko": "사모사 (향신료 감자 튀김 만두)",
+            "description_original": null,
+            "description_ko": "향신료로 버무린 감자, 양파, 완두콩을 채워 바삭하게 튀긴 인도 대표 간식",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "FRY PAPAD/ ROASTED PAPAD",
+            "name_ko": "프라이 파파드 / 로스티드 파파드 (튀김·구운 렌틸칩)",
+            "description_original": null,
+            "description_ko": "렌틸콩 또는 병아리콩 가루로 만든 얇고 바삭한 인도 전통 칩",
+            "price_vnd": 39000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MASALA PAPAD",
+            "name_ko": "마살라 파파드 (토핑 얹은 바삭한 렌틸칩)",
+            "description_original": null,
+            "description_ko": "바삭한 파파드 위에 다진 양파, 토마토, 향신료를 올린 에피타이저",
+            "price_vnd": 59000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PAAPDI CHAAT",
+            "name_ko": "파프디 차트 (바삭한 과자 요거트·처트니 샐러드)",
+            "description_original": null,
+            "description_ko": "바삭한 파프디 위에 새콤달콤하고 매콤한 소스와 요거트를 얹은 북인도 길거리 간식",
+            "price_vnd": 89000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "SAMOSA CHOLE CHAAT",
+            "name_ko": "사모사 촐레 차트 (사모사 병아리콩 커리 차트)",
+            "description_original": null,
+            "description_ko": "부순 사모사 위에 매콤한 병아리콩 커리(촐레)와 소스를 듬뿍 얹은 간식",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANI PURI",
+            "name_ko": "파니 푸리 (매콤새콤 향신료 물 채운 바삭한 간식)",
+            "description_original": null,
+            "description_ko": "속이 빈 바삭한 푸리에 감자와 매콤새콤한 향신료 물을 채워 한입에 먹는 인도 간식",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "DAHI PURI",
+            "name_ko": "다히 푸리 (요거트 얹은 바삭한 푸리 간식)",
+            "description_original": null,
+            "description_ko": "바삭한 푸리에 차갑고 달콤한 요거트와 처트니를 듬뿍 채운 인도 차트",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ALOO TIKKI",
+            "name_ko": "알루 티키 (향신료 감자 패티)",
+            "description_original": null,
+            "description_ko": "향신료로 버무린 으깬 감자를 겉면이 노릇하고 바삭하게 구워낸 인도 간식",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ALOO CHOLE TIKKI",
+            "name_ko": "알루 촐레 티키 (병아리콩 커리 얹은 감자 패티)",
+            "description_original": null,
+            "description_ko": "바삭한 감자 패티(알루 티키)에 매콤한 병아리콩 커리를 곁들인 요리",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Veg Starters",
+        "section_ko": "채식 전채 요리 (Veg Starters)",
+        "items": [
+          {
+            "name_original": "FRENCH FRIES",
+            "name_ko": "프렌치 프라이 (감자튀김)",
+            "description_original": null,
+            "description_ko": "겉은 바삭하고 속은 포슬포슬하게 튀겨낸 감자튀김",
+            "price_vnd": 89000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "KURKURE BHINDI",
+            "name_ko": "쿠르쿠레 빈디 (바삭한 오크라 튀김)",
+            "description_original": null,
+            "description_ko": "얇게 썬 오크라에 향신료 옷을 입혀 바삭하게 튀겨낸 북인도 전채 요리",
+            "price_vnd": 119000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER PAKODA",
+            "name_ko": "파니르 파코라 (인도 치즈 튀김)",
+            "description_original": null,
+            "description_ko": "인도식 코티지 치즈(파니르)에 병아리콩 반죽을 입혀 바삭하게 튀긴 간식",
+            "price_vnd": 159000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ONION PAKODA",
+            "name_ko": "어니언 파코라 (양파 튀김)",
+            "description_original": null,
+            "description_ko": "얇게 썬 양파를 향신료 병아리콩 반죽에 버무려 바삭하게 튀긴 인도식 튀김",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MIX PAKODA",
+            "name_ko": "믹스 파코라 (모둠 채소 튀김)",
+            "description_original": null,
+            "description_ko": "양파, 감자, 파니르, 콜리플라워, 피망 등을 병아리콩 반죽으로 튀긴 모둠 튀김",
+            "price_vnd": 149000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "TANDOORI MUSHROOM",
+            "name_ko": "탄두리 머쉬룸 (화덕 구이 양념 버섯)",
+            "description_original": null,
+            "description_ko": "향신료 요거트에 재운 버섯을 탄두르 화덕에서 노릇하게 구워낸 전채 요리",
+            "price_vnd": 149000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER TIKKA",
+            "name_ko": "파니르 티카 (향신료 인도 치즈 화덕 구이)",
+            "description_original": null,
+            "description_ko": "파니르와 채소를 향신료 요거트에 재워 숯불 향을 입혀 구운 대표 채식 구이",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER MALAI TIKKA",
+            "name_ko": "파니르 말라이 티카 (크림 양념 인도 치즈 구이)",
+            "description_original": null,
+            "description_ko": "크림과 부드러운 향신료로 양념해 순하고 고소하게 구운 파니르 티카",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MALAI BROCCOLI",
+            "name_ko": "말라이 브로콜리 (크림 양념 브로콜리 구이)",
+            "description_original": null,
+            "description_ko": "신선한 브로콜리를 크림 마리네이드에 재워 구워낸 부드러운 채식 에피타이저",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER HARYALI TIKKA",
+            "name_ko": "파니르 하리얄리 티카 (민트·고수 허브 치즈 구이)",
+            "description_original": null,
+            "description_ko": "민트와 고수 등 초록 허브 양념에 재워 구워낸 향긋한 파니르 티카",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "LASOONI PANEER TIKKA",
+            "name_ko": "라수니 파니르 티카 (마늘 양념 인도 치즈 구이)",
+            "description_original": null,
+            "description_ko": "풍부한 마늘 향신료 양념에 재워 화덕에 구워낸 파니르 티카",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEG SEEKH KEBAB",
+            "name_ko": "베지 시크 케밥 (채소 꼬치 화덕 구이)",
+            "description_original": null,
+            "description_ko": "다진 채소와 향신료를 꼬치에 빚어 탄두르 화덕에 구워낸 채식 케밥",
+            "price_vnd": 200000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "TANDOORI GOBI",
+            "name_ko": "탄두리 고비 (화덕 구이 양념 콜리플라워)",
+            "description_original": null,
+            "description_ko": "향신료 요거트에 재운 콜리플라워를 화덕에 노릇하게 구워낸 요리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ACHARI PANEER TIKKA",
+            "name_ko": "아차리 파니르 티카 (피클 향신료 치즈 구이)",
+            "description_original": null,
+            "description_ko": "새콤하고 매콤한 인도식 피클(아차르) 향신료로 양념해 구운 파니르 티카",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "HARA BHARA KEBAB",
+            "name_ko": "하라 바라 케밥 (시금치·완두콩 채소 패티)",
+            "description_original": null,
+            "description_ko": "시금치, 완두콩, 감자에 향신료를 섞어 구워낸 담백한 채식 패티",
+            "price_vnd": 200000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER 65",
+            "name_ko": "파니르 65 (남인도식 매콤한 치즈 튀김)",
+            "description_original": null,
+            "description_ko": "남인도 스타일 향신료와 커리 잎으로 매콤하고 바삭하게 튀긴 파니르 요리",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Non Veg Starters",
+        "section_ko": "논베지 전채 요리 (Non Veg Starters)",
+        "items": [
+          {
+            "name_original": "FISH TIKKA",
+            "name_ko": "피쉬 티카 (향신료 생선 화덕 구이)",
+            "description_original": null,
+            "description_ko": "향신료 요거트에 재운 생선 살을 탄두르 화덕에 구워낸 전채 요리",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN TIKKA",
+            "name_ko": "치킨 티카 (뼈 없는 향신료 닭고기 화덕 구이)",
+            "description_original": null,
+            "description_ko": "향신료와 요거트에 재운 닭고기를 화덕에 구워 불향을 살린 인도 대표 구이",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN MALAI TIKKA",
+            "name_ko": "치킨 말라이 티카 (크림 양념 닭고기 구이)",
+            "description_original": null,
+            "description_ko": "크림과 순한 향신료에 재워 촉촉하고 부드럽게 구워낸 치킨 티카",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ACHARI CHICKEN TIKKA",
+            "name_ko": "아차리 치킨 티카 (피클 향신료 닭고기 구이)",
+            "description_original": null,
+            "description_ko": "새콤매콤한 인도 피클(아차르) 향신료로 양념해 구운 치킨 티카",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "LASOONI CHICKEN TIKKA",
+            "name_ko": "라수니 치킨 티카 (마늘 양념 닭고기 구이)",
+            "description_original": null,
+            "description_ko": "마늘과 향신료로 깊은 풍미를 더해 화덕에 구운 치킨 티카",
+            "price_vnd": 179000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "KOLIWADA PRAWNS",
+            "name_ko": "콜리와다 프라운 (뭄바이식 매콤 새우 튀김)",
+            "description_original": null,
+            "description_ko": "향신료와 병아리콩 반죽을 입혀 겉은 바삭하고 톡 쏘는 맛으로 튀긴 새우 요리",
+            "price_vnd": 239000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "AMRITSARI FISH FRY",
+            "name_ko": "암리차리 피쉬 프라이 (펀자브식 향신료 생선 튀김)",
+            "description_original": null,
+            "description_ko": "펀자브 지방 특유의 향신료 반죽을 입혀 바삭하게 튀겨낸 생선 요리",
+            "price_vnd": 200000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN 65",
+            "name_ko": "치킨 65 (남인도식 매콤한 닭튀김)",
+            "description_original": null,
+            "description_ko": "고추와 커리 잎 등 남인도 향신료로 매콤하고 바삭하게 튀긴 순살 치킨",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Indo Chinese",
+        "section_ko": "인도-중화풍 요리 (Indo Chinese)",
+        "items": [
+          {
+            "name_original": "VEG MANCHURIAN (DRY/SEMIGRAVY)",
+            "name_ko": "베지 만추리안 (채소 완자 볶음 - 드라이/세미그레이비)",
+            "description_original": null,
+            "description_ko": "튀긴 채소 완자를 인도-중화풍 마늘·간장·칠리 소스에 볶은 요리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER CHILLY (DRY/ SEMI GRAVY)",
+            "name_ko": "파니르 칠리 (매콤한 치즈 볶음 - 드라이/세미그레이비)",
+            "description_original": null,
+            "description_ko": "바삭한 파니르와 피망, 양파를 매콤한 칠리 소스에 볶아낸 요리",
+            "price_vnd": 179000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "GOBI MANCHURIAN (DRY/SEMIGRAVY)",
+            "name_ko": "고비 만추리안 (콜리플라워 볶음 - 드라이/세미그레이비)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀긴 콜리플라워를 인도-중화풍 소스에 버무린 인기 채식 요리",
+            "price_vnd": 159000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHILLY CHICKEN (DRY/SEMIGRAVY)",
+            "name_ko": "칠리 치킨 (매콤한 닭고기 볶음 - 드라이/세미그레이비)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀긴 닭고기를 매콤하고 윤기 나는 칠리 소스에 볶아낸 요리",
+            "price_vnd": 155000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHILLY PRAWNS (DRY/ SEMIGRAVY)",
+            "name_ko": "칠리 프라운 (매콤한 새우 볶음 - 드라이/세미그레이비)",
+            "description_original": null,
+            "description_ko": "탱글한 새우를 피망·양파와 함께 매콤한 칠리 소스에 볶은 요리",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEG CRISPY",
+            "name_ko": "베지 크리스피 (바삭한 모둠 채소 볶음)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀긴 채소를 매콤달콤한 인도-중화풍 소스에 버무린 요리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "HONEY CHILLY POTATO",
+            "name_ko": "허니 칠리 포테이토 (매콤달콤 감자튀김 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 감자튀김에 꿀과 매콤한 칠리 소스를 입힌 인기 메뉴",
+            "price_vnd": 140000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHILLY POTATO",
+            "name_ko": "칠리 포테이토 (매콤한 감자튀김 볶음)",
+            "description_original": null,
+            "description_ko": "바삭한 감자를 매콤한 칠리·마늘 소스에 볶아낸 요리",
+            "price_vnd": 159000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Noodles",
+        "section_ko": "누들 & 볶음면 (Noodles)",
+        "items": [
+          {
+            "name_original": "HAKKA NOODLES (VEG/CHICKEN)",
+            "name_ko": "하카 누들 (인도-중화풍 볶음면 - 채식/치킨)",
+            "description_original": null,
+            "description_ko": "채소 또는 닭고기와 함께 센 불에 볶아낸 인도-중화풍 볶음면",
+            "price_vnd": 155000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": "채식 155,000 VND / 치킨 165,000 VND",
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHILLY GARLIC NOODLES",
+            "name_ko": "칠리 갈릭 누들 (매콤한 마늘 볶음면)",
+            "description_original": null,
+            "description_ko": "알싸한 마늘과 고추 향이 돋보이는 매콤한 볶음면",
+            "price_vnd": 155000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "EGG NOODLES",
+            "name_ko": "에그 누들 (달걀 볶음면)",
+            "description_original": null,
+            "description_ko": "고소한 달걀과 채소를 함께 볶아낸 담백한 볶음면",
+            "price_vnd": 155000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "SEZWAN NOODLES (VEG / CHICKEN )",
+            "name_ko": "사천 누들 (매콤한 사천식 볶음면 - 채식/치킨)",
+            "description_original": null,
+            "description_ko": "매콤한 사천(셰즈완) 소스로 강렬한 풍미를 낸 인도-중화풍 볶음면",
+            "price_vnd": 165000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": "채식 165,000 VND / 치킨 175,000 VND",
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Veg Mains",
+        "section_ko": "채식 메인 커리 (Veg Mains)",
+        "items": [
+          {
+            "name_original": "KADHAI PANEER",
+            "name_ko": "카다이 파니르 (피망·향신료 볶음 치즈 커리)",
+            "description_original": null,
+            "description_ko": "파니르와 피망, 양파를 굵게 간 향신료와 토마토 소스에 볶아낸 커리",
+            "price_vnd": 230000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER TIKKA MASALA",
+            "name_ko": "파니르 티카 마살라 (화덕 구이 치즈 토마토 커리)",
+            "description_original": null,
+            "description_ko": "화덕에 구운 파니르 티카를 진한 토마토 마살라 소스에 끓여낸 인기 커리",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER LABABDAR",
+            "name_ko": "파니르 라밥다르 (진한 토마토·캐슈넛 크림 치즈 커리)",
+            "description_original": null,
+            "description_ko": "토마토와 캐슈넛, 크림으로 풍부하고 부드러운 맛을 낸 파니르 커리",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PALAK PANEER",
+            "name_ko": "팔락 파니르 (시금치 인도 치즈 커리)",
+            "description_original": null,
+            "description_ko": "부드러운 파니르 큐브를 곱게 간 시금치 향신료 소스에 끓인 대표 채식 커리",
+            "price_vnd": 215000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ACHARI PANEER",
+            "name_ko": "아차리 파니르 (피클 향신료 치즈 커리)",
+            "description_original": null,
+            "description_ko": "인도 전통 피클 향신료를 더해 새콤매콤한 감칠맛이 돋보이는 파니르 커리",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "SHAHI PANEER",
+            "name_ko": "샤히 파니르 (왕실풍 크림·견과류 치즈 커리)",
+            "description_original": null,
+            "description_ko": "크림과 견과류로 고급스럽고 부드러운 풍미를 낸 북인도 왕실풍 커리",
+            "price_vnd": 230000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER BUTTER MASALA",
+            "name_ko": "파니르 버터 마살라 (토마토 버터 크림 치즈 커리)",
+            "description_original": null,
+            "description_ko": "버터와 크림을 듬뿍 넣은 달콤하고 부드러운 토마토 소스의 파니르 커리",
+            "price_vnd": 215000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER DO PYAZA",
+            "name_ko": "파니르 도 피아자 (양파 듬뿍 치즈 커리)",
+            "description_original": null,
+            "description_ko": "다진 양파와 큼직한 양파를 두 번 넣어 달큰하고 진한 맛을 낸 파니르 커리",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER ADRAKEE",
+            "name_ko": "파니르 아드라키 (생강 향 치즈 커리)",
+            "description_original": null,
+            "description_ko": "신선한 생강의 알싸한 향이 어우러진 풍미 깊은 파니르 커리",
+            "price_vnd": 215000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER KHURCHAN",
+            "name_ko": "파니르 쿠르찬 (채썬 치즈·피망 볶음 커리)",
+            "description_original": null,
+            "description_ko": "길게 썬 파니르와 피망, 토마토를 진한 향신료에 볶아낸 북인도 요리",
+            "price_vnd": 230000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER BHURJEE",
+            "name_ko": "파니르 부르지 (스크램블 스타일 치즈 볶음)",
+            "description_original": null,
+            "description_ko": "으깬 파니르를 양파, 토마토, 향신료와 함께 고소하게 볶아낸 요리",
+            "price_vnd": 219000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MIX VEG",
+            "name_ko": "믹스 베지 (모둠 채소 커리)",
+            "description_original": null,
+            "description_ko": "여러 가지 신선한 채소를 향신료 소스에 조리한 클래식 채식 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEG KOLHAPURI",
+            "name_ko": "베지 콜라푸리 (매콤한 마하라슈트라식 채소 커리)",
+            "description_original": null,
+            "description_ko": "진하고 매콤한 콜라푸리 향신료 소스에 모둠 채소를 끓여낸 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEGETABLE HANDI",
+            "name_ko": "베지터블 한디 (전통 냄비 채소 커리)",
+            "description_original": null,
+            "description_ko": "전통 냄비(한디) 스타일로 부드럽고 진하게 끓여낸 모둠 채소 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEG KOFTA",
+            "name_ko": "베지 코프타 (채소 완자 커리)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀긴 채소 완자를 향긋한 커리 소스에 담은 북인도 요리",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MALAI KOFTA",
+            "name_ko": "말라이 코프타 (크림 소스 감자·치즈 완자 커리)",
+            "description_original": null,
+            "description_ko": "감자와 파니르 완자를 부드럽고 진한 크림 커리에 담은 북인도 별미",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ALOO METHI",
+            "name_ko": "알루 메티 (감자·호로파 잎 볶음)",
+            "description_original": null,
+            "description_ko": "감자와 향긋한 호로파 잎(메티)을 향신료와 함께 볶아낸 채식 가정식",
+            "price_vnd": 179000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "JEERA ALOO",
+            "name_ko": "지라 알루 (커민 씨 감자 볶음)",
+            "description_original": null,
+            "description_ko": "감자를 커민 씨(지라)와 향신료로 고소하게 볶아낸 북인도 기본 요리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ALOO GOBI",
+            "name_ko": "알루 고비 (감자 & 콜리플라워 볶음 커리)",
+            "description_original": null,
+            "description_ko": "감자와 콜리플라워를 강황·커민 등 향신료로 볶아낸 인기 채식 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ALOO MATTAR TAMATAR",
+            "name_ko": "알루 마타르 타마타르 (감자·완두콩 토마토 커리)",
+            "description_original": null,
+            "description_ko": "감자와 완두콩을 새콤하고 진한 토마토 향신료 소스에 끓인 가정식 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "LASANYA BATATA",
+            "name_ko": "라사냐 바타타 (마늘 풍미 감자 커리)",
+            "description_original": null,
+            "description_ko": "진한 마늘 향신료 소스로 감자를 조리한 매콤고소한 채식 커리",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MUSHROOM MATTAR MASALA",
+            "name_ko": "머쉬룸 마타르 마살라 (버섯 & 완두콩 커리)",
+            "description_original": null,
+            "description_ko": "쫄깃한 버섯과 완두콩을 진한 마살라 소스에 끓여낸 채식 커리",
+            "price_vnd": 199000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BAINGAN KA BHARTA",
+            "name_ko": "바이간 카 바르타 (구운 가지 으깬 커리)",
+            "description_original": null,
+            "description_ko": "불에 구워 훈연 향을 입힌 가지를 으깨 양파·토마토·향신료와 볶은 요리",
+            "price_vnd": 199000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "KAJU CURRY",
+            "name_ko": "카주 커리 (캐슈넛 크림 커리)",
+            "description_original": null,
+            "description_ko": "고소하게 볶은 캐슈넛을 토마토·양파·크림 소스에 끓여낸 진한 커리",
+            "price_vnd": 199000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHANA MASALA",
+            "name_ko": "차나 마살라 (병아리콩 향신료 커리)",
+            "description_original": null,
+            "description_ko": "병아리콩을 매콤하고 깊은 맛의 토마토 베이스 소스에 끓인 대표 채식 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHOLE BHATURE",
+            "name_ko": "촐레 바투레 (병아리콩 커리 & 튀긴 빵)",
+            "description_original": null,
+            "description_ko": "매콤새콤한 병아리콩 커리(촐레)와 폭신하게 튀긴 발효 빵(바투레) 세트",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHOLE PURI",
+            "name_ko": "촐레 푸리 (병아리콩 커리 & 통밀 튀김빵)",
+            "description_original": null,
+            "description_ko": "진한 병아리콩 커리와 노릇하게 부풀린 통밀 튀김빵(푸리) 세트",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Non Veg Mains",
+        "section_ko": "논베지 메인 커리 (Non Veg Mains)",
+        "items": [
+          {
+            "name_original": "TAWA CHICKEN",
+            "name_ko": "타와 치킨 (철판 향신료 닭고기 커리)",
+            "description_original": null,
+            "description_ko": "철판(타와)에서 진한 향신료 소스와 함께 볶아 끓인 닭고기 요리",
+            "price_vnd": 219000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN CHANGEZI",
+            "name_ko": "치킨 찬게지 (무굴풍 크림·토마토 닭고기 커리)",
+            "description_original": null,
+            "description_ko": "토마토, 크림, 우유, 향신료로 깊고 진한 풍미를 낸 델리 명물 치킨 커리",
+            "price_vnd": 229000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN TIKKA MASALA",
+            "name_ko": "치킨 티카 마살라 (화덕 구이 닭고기 토마토 커리)",
+            "description_original": null,
+            "description_ko": "화덕에 구운 치킨 티카를 진한 토마토 마살라 소스에 끓여낸 세계적 인기 커리",
+            "price_vnd": 219000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN TIKKA LABABDAR",
+            "name_ko": "치킨 티카 라밥다르 (크림·캐슈넛 치킨 티카 커리)",
+            "description_original": null,
+            "description_ko": "구운 치킨 티카를 토마토·캐슈넛·크림의 진한 소스에 버무린 커리",
+            "price_vnd": 229000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BUTTER CHICKEN",
+            "name_ko": "버터 치킨 (토마토 버터 크림 치킨 커리)",
+            "description_original": null,
+            "description_ko": "부드러운 닭고기를 진하고 달콤한 토마토 버터 크림 소스에 끓인 대표 커리",
+            "price_vnd": 235000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "KALI MIRCH CHICKEN",
+            "name_ko": "칼리 미르치 치킨 (흑후추 크림 치킨 커리)",
+            "description_original": null,
+            "description_ko": "알싸한 흑후추와 부드러운 크림 소스가 조화를 이루는 치킨 커리",
+            "price_vnd": 229000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "LASSONI MURGH",
+            "name_ko": "라수니 무르그 (마늘 향신료 치킨 커리)",
+            "description_original": null,
+            "description_ko": "마늘의 깊은 풍미와 향신료가 어우러진 치킨 커리",
+            "price_vnd": 219000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MUGHLAI CHICKEN",
+            "name_ko": "무굴라이 치킨 (왕실풍 견과류 크림 치킨 커리)",
+            "description_original": null,
+            "description_ko": "견과류, 크림, 고급 향신료로 풍부하고 부드럽게 끓인 무굴 왕실풍 치킨 커리",
+            "price_vnd": 235000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "AFGANI CHICKEN",
+            "name_ko": "아프가니 치킨 (크림·캐슈넛 순한 치킨 커리)",
+            "description_original": null,
+            "description_ko": "크림과 캐슈넛, 순한 향신료로 부드럽고 고소하게 조리한 치킨 요리",
+            "price_vnd": 235000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "SAAG CHICKEN",
+            "name_ko": "사그 치킨 (시금치 치킨 커리)",
+            "description_original": null,
+            "description_ko": "곱게 간 시금치와 허브 소스에 부드러운 닭고기를 넣고 끓인 커리",
+            "price_vnd": 229000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN NEELGIRI",
+            "name_ko": "치킨 닐기리 (고수·민트 허브 치킨 커리)",
+            "description_original": null,
+            "description_ko": "신선한 고수와 민트 등 초록 허브를 갈아 넣어 향긋한 남인도풍 치킨 커리",
+            "price_vnd": 219000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN KORMA",
+            "name_ko": "치킨 코르마 (요거트·견과류 부드러운 치킨 커리)",
+            "description_original": null,
+            "description_ko": "요거트와 견과류, 크림을 더해 순하고 고소하게 끓여낸 전통 코르마",
+            "price_vnd": 235000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN COCONUT CURRY",
+            "name_ko": "치킨 코코넛 커리 (코코넛 밀크 치킨 커리)",
+            "description_original": null,
+            "description_ko": "부드러운 코코넛 밀크와 향신료가 어우러진 풍미 깊은 치킨 커리",
+            "price_vnd": 235000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN VINDALO",
+            "name_ko": "치킨 빈달루 (고아식 매콤새콤 치킨 커리)",
+            "description_original": null,
+            "description_ko": "고추와 식초, 향신료로 강렬하고 매콤새콤한 맛을 낸 고아 지방 대표 커리",
+            "price_vnd": 235000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "EGG CURRY",
+            "name_ko": "에그 커리 (삶은 달걀 향신료 커리)",
+            "description_original": null,
+            "description_ko": "삶은 달걀을 진한 양파·토마토 마살라 소스에 끓여낸 인도 가정식 커리",
+            "price_vnd": 195000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "EGG MASALA",
+            "name_ko": "에그 마살라 (진한 마살라 달걀 커리)",
+            "description_original": null,
+            "description_ko": "향신료가 진하게 배어든 토마토·양파 마살라 소스의 달걀 요리",
+            "price_vnd": 199000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "EGG BHURJEE",
+            "name_ko": "에그 부르지 (인도식 향신료 스크램블 에그)",
+            "description_original": null,
+            "description_ko": "양파, 토마토, 고추, 향신료를 넣어 매콤하게 볶은 인도식 스크램블 에그",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "EGG OMELETTE",
+            "name_ko": "에그 오믈렛 (인도식 향신료 오믈렛)",
+            "description_original": null,
+            "description_ko": "다진 양파와 허브, 향신료를 넣어 노릇하게 부쳐낸 오믈렛",
+            "price_vnd": 135000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "FISH CURRY",
+            "name_ko": "피쉬 커리 (인도식 생선 커리)",
+            "description_original": null,
+            "description_ko": "신선한 생선을 향긋한 인도 향신료 소스에 끓여낸 생선 커리",
+            "price_vnd": 229000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "AMRITSARI FISH CURRY",
+            "name_ko": "암리차리 피쉬 커리 (펀자브식 생선 커리)",
+            "description_original": null,
+            "description_ko": "펀자브 지방 스타일의 깊고 진한 향신료로 끓여낸 생선 커리",
+            "price_vnd": 249000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PRAWN CURRY",
+            "name_ko": "프라운 커리 (인도식 새우 커리)",
+            "description_original": null,
+            "description_ko": "탱글한 새우를 진한 토마토·양파 향신료 소스에 끓여낸 커리",
+            "price_vnd": 260000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PRAWN COCONUT CURRY",
+            "name_ko": "프라운 코코넛 커리 (코코넛 밀크 새우 커리)",
+            "description_original": null,
+            "description_ko": "고소한 코코넛 밀크와 향신료에 새우를 끓여낸 부드러운 해산물 커리",
+            "price_vnd": 269000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MUTTON CURRY",
+            "name_ko": "머튼 커리 (인도식 양고기 커리)",
+            "description_original": null,
+            "description_ko": "양고기를 향신료와 함께 푹 끓여 부드럽고 깊은 맛을 낸 전통 커리",
+            "price_vnd": 309000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MUTTON TIKKA MASALA",
+            "name_ko": "머튼 티카 마살라 (화덕 구이 양고기 토마토 커리)",
+            "description_original": null,
+            "description_ko": "구운 양고기 티카를 진한 토마토 마살라 소스에 끓여낸 커리",
+            "price_vnd": 309000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MUTTON ROGAN JOSH (BONELESS)",
+            "name_ko": "머튼 로간 조쉬 (카슈미르식 순살 양고기 커리)",
+            "description_original": null,
+            "description_ko": "뼈 없는 양고기를 카슈미르산 고추와 향신료에 오래 끓여낸 대표 양고기 커리",
+            "price_vnd": 319000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MUTTON VINDALO",
+            "name_ko": "머튼 빈달루 (고아식 매콤새콤 양고기 커리)",
+            "description_original": null,
+            "description_ko": "식초와 고추 향신료로 매콤새콤하게 끓여낸 고아 스타일 양고기 커리",
+            "price_vnd": 319000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Indian Lentils Dal",
+        "section_ko": "달 커리 (인도 렌틸콩 커리)",
+        "items": [
+          {
+            "name_original": "DAL TADKA",
+            "name_ko": "달 타드카 (향신료 기름 더한 노란 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "부드럽게 끓인 노란 렌틸콩에 마늘·커민 향신료 기름을 더한 인도 국민 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "DAL FRY",
+            "name_ko": "달 프라이 (양파·토마토 볶은 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "삶은 렌틸콩을 양파, 토마토, 향신료와 함께 진하게 볶아 끓인 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "DAL PALAK",
+            "name_ko": "달 팔락 (시금치 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "영양 가득한 렌틸콩과 신선한 시금치를 함께 끓여낸 담백한 커리",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "JEERA DAL",
+            "name_ko": "지라 달 (커민 향 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "향긋한 커민 씨(지라) 풍미를 살려 담백하게 끓여낸 렌틸콩 커리",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "DAL MAKHNI",
+            "name_ko": "달 마크니 (버터·크림 검은 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "검은 렌틸콩을 버터와 크림, 토마토와 함께 약불에 오래 끓여낸 진한 커리",
+            "price_vnd": 199000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "RAJMA MASALA",
+            "name_ko": "라즈마 마살라 (붉은 강낭콩 커리)",
+            "description_original": null,
+            "description_ko": "붉은 강낭콩을 진한 토마토·양파 마살라 소스에 푹 끓인 북인도 가정식",
+            "price_vnd": 179000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Rolls & Wraps",
+        "section_ko": "롤 & 랩 (Rolls & Wraps)",
+        "items": [
+          {
+            "name_original": "EGG ROLL",
+            "name_ko": "에그 롤 (달걀 인도식 랩 롤)",
+            "description_original": null,
+            "description_ko": "달걀을 입혀 구운 파라타 빵에 채소와 소스를 말아낸 인도식 랩",
+            "price_vnd": 149000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN TIKKA ROLL",
+            "name_ko": "치킨 티카 롤 (화덕 구이 치킨 랩 롤)",
+            "description_original": null,
+            "description_ko": "화덕에 구운 치킨 티카와 채소, 처트니를 파라타 빵에 말아낸 랩",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER TIKKA ROLL",
+            "name_ko": "파니르 티카 롤 (인도 치즈 구이 랩 롤)",
+            "description_original": null,
+            "description_ko": "향신료 파니르 티카와 신선한 채소를 파라타에 말아낸 채식 랩",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CRISPY FRIED PRAWNS ROLL",
+            "name_ko": "크리스피 프라이드 프라운 롤 (바삭한 새우튀김 랩 롤)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀긴 새우와 소스를 파라타 빵에 말아낸 랩",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEG NOODLES ROLL",
+            "name_ko": "베지 누들 롤 (채소 볶음면 랩 롤)",
+            "description_original": null,
+            "description_ko": "인도-중화풍 채소 볶음면을 파라타 빵에 듬뿍 말아낸 랩",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN NOODLES ROLL",
+            "name_ko": "치킨 누들 롤 (치킨 볶음면 랩 롤)",
+            "description_original": null,
+            "description_ko": "치킨 볶음면을 파라타 빵에 말아 든든하게 즐기는 랩",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Rice",
+        "section_ko": "밥 & 볶음밥 (Rice)",
+        "items": [
+          {
+            "name_original": "PLAIN STEAMED RICE",
+            "name_ko": "플레인 스팀드 라이스 (바스마티 흰밥)",
+            "description_original": null,
+            "description_ko": "고슬고슬하게 지어 커리와 곁들이기 좋은 바스마티 쌀밥",
+            "price_vnd": 69000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "JEERA RICE",
+            "name_ko": "지라 라이스 (커민 씨 볶음밥)",
+            "description_original": null,
+            "description_ko": "바스마티 쌀을 커민 씨(지라)와 고수로 향긋하게 볶아낸 밥",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "LEMON RICE",
+            "name_ko": "레몬 라이스 (상큼한 남인도식 레몬 밥)",
+            "description_original": null,
+            "description_ko": "향신료와 상큼한 레몬 풍미를 더한 인도식 밥",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CURD RICE",
+            "name_ko": "커드 라이스 (남인도식 요거트 밥)",
+            "description_original": null,
+            "description_ko": "부드러운 요거트와 향신료를 버무려 시원하고 담백하게 즐기는 남인도 밥",
+            "price_vnd": 139000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEG PULAO",
+            "name_ko": "베지 풀라오 (채소 향신료 밥)",
+            "description_original": null,
+            "description_ko": "신선한 채소와 향신료를 함께 지어낸 바스마티 쌀밥",
+            "price_vnd": 160000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PEAS PULAO",
+            "name_ko": "피스 풀라오 (완두콩 향신료 밥)",
+            "description_original": null,
+            "description_ko": "달콤한 완두콩과 바스마티 쌀을 은은한 향신료로 지은 밥",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "DAL KHICHDI",
+            "name_ko": "달 키치디 (인도식 렌틸콩 쌀죽)",
+            "description_original": null,
+            "description_ko": "쌀과 렌틸콩을 부드럽게 푹 끓여 속이 편안한 인도 전통 컴포트 푸드",
+            "price_vnd": 169000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VEG FRIED RICE",
+            "name_ko": "베지 프라이드 라이스 (채소 볶음밥)",
+            "description_original": null,
+            "description_ko": "다진 채소와 향신료 소스로 센 불에 볶아낸 채식 볶음밥",
+            "price_vnd": 179000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "EGG FRIED RICE",
+            "name_ko": "에그 프라이드 라이스 (달걀 볶음밥)",
+            "description_original": null,
+            "description_ko": "고소한 달걀과 채소를 넣고 볶아낸 볶음밥",
+            "price_vnd": 199000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN FRIED RICE",
+            "name_ko": "치킨 프라이드 라이스 (닭고기 볶음밥)",
+            "description_original": null,
+            "description_ko": "부드러운 닭고기와 채소를 함께 볶아낸 볶음밥",
+            "price_vnd": 199000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN SEZWAN FRIED RICE",
+            "name_ko": "치킨 사천 프라이드 라이스 (매콤한 사천식 치킨 볶음밥)",
+            "description_original": null,
+            "description_ko": "매콤한 사천(셰즈완) 소스에 닭고기와 밥을 볶아낸 요리",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PRAWNS FRIED RICE",
+            "name_ko": "프라운 프라이드 라이스 (새우 볶음밥)",
+            "description_original": null,
+            "description_ko": "탱글한 새우와 채소를 넣고 고슬고슬하게 볶아낸 볶음밥",
+            "price_vnd": 239000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Authentic Swad Biryani",
+        "section_ko": "비리야니 (Authentic Swad Biryani)",
+        "items": [
+          {
+            "name_original": "VEG BIRYANI",
+            "name_ko": "베지 비리야니 (채소 향신료 솥밥)",
+            "description_original": null,
+            "description_ko": "바스마티 쌀과 향신료 채소 소스를 겹겹이 쌓아 약불에 쪄낸(덤) 채식 비리야니",
+            "price_vnd": 189000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "EGG BIRYANI",
+            "name_ko": "에그 비리야니 (달걀 향신료 솥밥)",
+            "description_original": null,
+            "description_ko": "강황과 고춧가루로 볶은 삶은 달걀과 바스마티 쌀을 향신료로 지은 비리야니",
+            "price_vnd": 175000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHICKEN BIRYANI",
+            "name_ko": "치킨 비리야니 (닭고기 향신료 솥밥)",
+            "description_original": null,
+            "description_ko": "향신료에 조리한 닭고기와 바스마티 쌀을 전통 덤(Dum) 방식으로 쪄낸 비리야니",
+            "price_vnd": 209000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Assorted Breads",
+        "section_ko": "인도 빵 모둠 (Assorted Breads)",
+        "items": [
+          {
+            "name_original": "TANDOORI ROTI",
+            "name_ko": "탄두리 로티 (화덕 구이 통밀 납작빵)",
+            "description_original": null,
+            "description_ko": "통밀가루(아타)로 반죽해 탄두르 화덕에 담백하게 구운 인도 빵",
+            "price_vnd": 40000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BUTTER TANDOORI ROTI",
+            "name_ko": "버터 탄두리 로티 (버터 바른 통밀 화덕빵)",
+            "description_original": null,
+            "description_ko": "화덕에 구운 통밀 로티 위에 고소한 버터를 발라낸 빵",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PLAIN PHULKA",
+            "name_ko": "플레인 풀카 (얇은 통밀 납작빵)",
+            "description_original": null,
+            "description_ko": "통밀가루로 얇고 가볍게 구워낸 인도 가정식 납작빵",
+            "price_vnd": 60000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BUTTER PHULKA",
+            "name_ko": "버터 풀카 (버터 바른 얇은 통밀빵)",
+            "description_original": null,
+            "description_ko": "얇게 구운 통밀 풀카에 버터를 곁들인 납작빵",
+            "price_vnd": 65000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PLAIN NAAN",
+            "name_ko": "플레인 난 (인도 전통 화덕빵)",
+            "description_original": null,
+            "description_ko": "탄두르 화덕에 구워 쫄깃하고 담백한 인도 대표 빵",
+            "price_vnd": 60000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BUTTER NAAN",
+            "name_ko": "버터 난 (버터 바른 인도 화덕빵)",
+            "description_original": null,
+            "description_ko": "갓 구운 난에 고소한 버터를 발라 커리와 잘 어울리는 인기 빵",
+            "price_vnd": 65000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "GARLIC NAAN",
+            "name_ko": "갈릭 난 (마늘 인도 화덕빵)",
+            "description_original": null,
+            "description_ko": "다진 마늘을 올려 향긋하게 화덕에 구워낸 인기 난",
+            "price_vnd": 65000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHEESE GARLIC NAAN",
+            "name_ko": "치즈 갈릭 난 (치즈·마늘 인도 화덕빵)",
+            "description_original": null,
+            "description_ko": "모짜렐라 치즈를 채우고 마늘과 버터를 올려 구워낸 풍미 가득한 난",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CHEESE NAAN",
+            "name_ko": "치즈 난 (치즈 속을 채운 화덕빵)",
+            "description_original": null,
+            "description_ko": "고소한 치즈를 듬뿍 넣어 화덕에 구워낸 난",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ALOO PARATHA",
+            "name_ko": "알루 파라타 (감자 속을 채운 납작빵)",
+            "description_original": null,
+            "description_ko": "향신료로 버무린 감자 속을 채워 노릇하게 구운 북인도 대표 납작빵",
+            "price_vnd": 105000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ONION PARATHA",
+            "name_ko": "어니언 파라타 (양파 속을 채운 납작빵)",
+            "description_original": null,
+            "description_ko": "다진 양파와 향신료를 채워 구워낸 고소한 파라타",
+            "price_vnd": 105000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "GOBI PARATHA",
+            "name_ko": "고비 파라타 (콜리플라워 속을 채운 납작빵)",
+            "description_original": null,
+            "description_ko": "향신료 콜리플라워 속을 채워 구운 북인도식 납작빵",
+            "price_vnd": 105000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER PARATHA",
+            "name_ko": "파니르 파라타 (인도 치즈 속을 채운 납작빵)",
+            "description_original": null,
+            "description_ko": "향신료로 간한 파니르를 채워 구워낸 든든한 파라타",
+            "price_vnd": 145000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "LACCHA PARATHA",
+            "name_ko": "라차 파라타 (겹겹이 바삭한 납작빵)",
+            "description_original": null,
+            "description_ko": "여러 겹으로 말아 구워 결이 살아있고 바삭한 인도 전통 빵",
+            "price_vnd": 60000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PUDINA PARATHA",
+            "name_ko": "푸디나 파라타 (민트 향 납작빵)",
+            "description_original": null,
+            "description_ko": "반죽 겹겹이 신선한 민트(푸디나)를 넣어 향긋하게 구운 파라타",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BUTTER KULCHA",
+            "name_ko": "버터 쿨차 (버터 바른 발효 화덕빵)",
+            "description_original": null,
+            "description_ko": "흑임자·커민 씨와 고수를 올려 화덕에 굽고 버터를 바른 부드러운 쿨차",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ALOO KULCHA",
+            "name_ko": "알루 쿨차 (감자 속을 채운 쿨차)",
+            "description_original": null,
+            "description_ko": "향신료 감자 속을 채워 화덕에 구운 폭신한 발효 빵",
+            "price_vnd": 105000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ONION KULCHA",
+            "name_ko": "어니언 쿨차 (양파 속을 채운 쿨차)",
+            "description_original": null,
+            "description_ko": "향신료로 버무린 다진 양파를 채워 구운 쿨차",
+            "price_vnd": 110000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PANEER KULCHA",
+            "name_ko": "파니르 쿨차 (인도 치즈 속을 채운 쿨차)",
+            "description_original": null,
+            "description_ko": "향신료로 간한 파니르를 듬뿍 채워 구운 발효 빵",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BHATURA",
+            "name_ko": "바투레 (폭신하게 튀긴 인도 발효빵)",
+            "description_original": null,
+            "description_ko": "발효 반죽을 기름에 폭신하게 부풀려 튀겨낸 북인도 빵",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PURI",
+            "name_ko": "푸리 (바삭하게 부풀린 통밀 튀김빵)",
+            "description_original": null,
+            "description_ko": "통밀 반죽을 동그랗게 부풀려 튀겨낸 인도 전통 빵",
+            "price_vnd": 40000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Salad & Raita",
+        "section_ko": "샐러드 & 라이타 (Salad & Raita)",
+        "items": [
+          {
+            "name_original": "GREEN SALAD",
+            "name_ko": "그린 샐러드 (신선 채소 슬라이스)",
+            "description_original": null,
+            "description_ko": "양파, 오이, 토마토, 당근, 레몬, 청고추를 신선하게 썰어낸 인도식 샐러드",
+            "price_vnd": 70000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "TANDOORI CHICKEN SALAD",
+            "name_ko": "탄두리 치킨 샐러드 (화덕 구이 닭고기 샐러드)",
+            "description_original": null,
+            "description_ko": "화덕에 구운 탄두리 치킨을 신선한 채소와 민트 요거트 드레싱과 곁들인 샐러드",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PINEAPPLE RAITA",
+            "name_ko": "파인애플 라이타 (파인애플 요거트 딥)",
+            "description_original": null,
+            "description_ko": "달콤한 파인애플과 시원한 요거트가 어우러진 라이타",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BOONDI RAITA",
+            "name_ko": "분디 라이타 (바삭한 병아리콩 알갱이 요거트 딥)",
+            "description_original": null,
+            "description_ko": "시원한 요거트에 바삭한 병아리콩 튀김 알갱이(분디)를 넣은 라이타",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ONION RAITA",
+            "name_ko": "어니언 라이타 (양파 요거트 딥)",
+            "description_original": null,
+            "description_ko": "아삭한 다진 양파를 부드럽고 시원한 요거트에 섞은 곁들임",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "CUCUMBER RAITA",
+            "name_ko": "큐컴버 라이타 (오이 요거트 딥)",
+            "description_original": null,
+            "description_ko": "신선한 오이와 차가운 요거트를 섞어 매운맛을 중화해 주는 라이타",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "MIX VEG RAITA",
+            "name_ko": "믹스 베지 라이타 (모둠 채소 요거트 딥)",
+            "description_original": null,
+            "description_ko": "여러 가지 신선한 채소와 향신료를 섞은 부드러운 요거트 라이타",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PLAIN CURD",
+            "name_ko": "플레인 커드 (인도식 플레인 요거트)",
+            "description_original": null,
+            "description_ko": "커리나 비리야니와 함께 곁들이는 담백한 플레인 요거트",
+            "price_vnd": 40000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Dessert",
+        "section_ko": "디저트 (Dessert)",
+        "items": [
+          {
+            "name_original": "GULAB JAMUN (2PCS)",
+            "name_ko": "굴랍 자문 (장미 시럽 밀크볼 디저트 2개)",
+            "description_original": null,
+            "description_ko": "우유 반죽을 튀겨 장미수·카다몸·사프란 향 설탕 시럽에 적신 인도 대표 디저트 2개",
+            "price_vnd": 70000,
+            "unit_original": "2pcs",
+            "unit_ko": "2개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "RICE KHEER (HOT)",
+            "name_ko": "라이스 키르 (따뜻한 인도식 쌀 푸딩)",
+            "description_original": null,
+            "description_ko": "쌀을 우유에 천천히 졸여 부드럽고 달콤하게 즐기는 따뜻한 인도 전통 푸딩",
+            "price_vnd": 80000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "KESAR KHEER (HOT)",
+            "name_ko": "케사르 키르 (따뜻한 사프란 쌀 푸딩)",
+            "description_original": null,
+            "description_ko": "향긋한 사프란(케사르)을 더해 고급스러운 풍미를 낸 따뜻한 쌀 푸딩",
+            "price_vnd": 99000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "GAJJAR HALWA",
+            "name_ko": "가자르 할와 (달콤한 당근 우유 디저트)",
+            "description_original": null,
+            "description_ko": "채 썬 당근을 우유, 연유, 설탕 시럽과 함께 천천히 졸여낸 인도 전통 디저트",
+            "price_vnd": 109000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "ICE CREAM",
+            "name_ko": "아이스크림 (바닐라 / 초콜릿)",
+            "description_original": null,
+            "description_ko": "바닐라 또는 초콜릿 맛으로 즐기는 아이스크림",
+            "price_vnd": 70000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      }
+    ],
+    "known_dishes": [],
+    "price_range": {
+      "min": 39000,
+      "max": 319000,
+      "basis": "공식 메뉴판 167개 품목 실측 기준"
+    },
+    "conflicts": [],
+    "db_corrections": [],
+    "worker_notes": "선셋타운 아말피 55번지 Swad Kitchen 3 공식 웹사이트의 48페이지 메뉴판 이미지에서 16개 섹션 167개 품목 정가 추출 완료."
+  },
+  "ChIJR4_RrzuVpzERTNZI9HaezLk": {
+    "name_google": "Maharaja Lounge Sunset Town",
+    "name_display": "Maharaja Lounge Sunset Town (100% Pure Veg)",
+    "place_id": "ChIJR4_RrzuVpzERTNZI9HaezLk",
+    "master_category": "2. 식당 & 레스토랑",
+    "info_level": "B",
+    "status": "partial",
+    "menu_date": "2026-12",
+    "stale": false,
+    "currency": "VND",
+    "price_note_global": "GrabFood 선셋타운 지점 등록 가격 기준(VND). 100% 채식(Pure Veg) 전문이며 요청 시 자인(Jain)·비건 조리 가능.",
+    "sources": [
+      {
+        "id": "s1",
+        "type": "delivery_app",
+        "url": "https://food.grab.com/vn/vi/restaurant/maharaja-lounge-100-pure-veg-authentic-indian-restaurant-sunset-town-delivery/5-C8BVEP6ZC6DGEA",
+        "accessed": "2026-12-07",
+        "note": "GrabFood 선셋타운 지점(Maharaja Lounge - 100% Pure Veg) 대표 품목 및 정가"
+      }
+    ],
+    "sections": [
+      {
+        "section_original": "Breads & Parathas",
+        "section_ko": "인도 빵 & 파라타 (Breads & Parathas)",
+        "items": [
+          {
+            "name_original": "Whole Wheat Tandoori Roti (with Desi Ghee)",
+            "name_ko": "탄두리 로티 (데시 기 버터 통밀 화덕빵)",
+            "description_original": null,
+            "description_ko": "통밀가루로 구운 탄두리 로티에 인도 전통 정제 버터(데시 기)를 발라낸 빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [
+              "채식"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Desi Ghee Aloo Paratha (with Dahi)",
+            "name_ko": "알루 파라타 (감자 속 납작빵 & 요거트)",
+            "description_original": null,
+            "description_ko": "향신료 감자 속을 채우고 데시 기 버터로 구워낸 파라타와 요거트(다히) 세트",
+            "price_vnd": 175000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [
+              "채식"
+            ],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Curries & Dals",
+        "section_ko": "커리 & 달 (Curries & Dals)",
+        "items": [
+          {
+            "name_original": "Dhaba Style Black Dal (Dal Makhani) Double Tadka",
+            "name_ko": "달 마크니 (다바 스타일 검은 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "검은 렌틸콩을 진하게 끓여 두 번 향신료 기름(타드카)으로 풍미를 더한 대표 채식 달 커리",
+            "price_vnd": 195000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": "195,000 ~ 225,000 VND",
+            "tags": [
+              "채식",
+              "대표"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Dal Tadka (Pure Toor Dal)",
+            "name_ko": "달 타드카 (노란 렌틸콩 커리)",
+            "description_original": null,
+            "description_ko": "투르 달(노란 렌틸콩)을 부드럽게 끓여 향신료 기름으로 마무리한 인도 전통 커리",
+            "price_vnd": 195000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [
+              "채식"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Channa Masala",
+            "name_ko": "차나 마살라 (향신료 병아리콩 커리)",
+            "description_original": null,
+            "description_ko": "병아리콩을 향긋한 인도 향신료와 토마토 소스에 끓여낸 정통 채식 커리",
+            "price_vnd": 185000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [
+              "채식"
+            ],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Rice & Porridge",
+        "section_ko": "밥 & 죽 (Rice & Porridge)",
+        "items": [
+          {
+            "name_original": "Flavorful Spicy Rice Porridge (with Desi Ghee)",
+            "name_ko": "스파이시 라이스 포리지 (데시 기 버터 향신료 쌀죽)",
+            "description_original": null,
+            "description_ko": "데시 기 버터와 은은한 인도 향신료를 더해 부드럽게 끓인 인도식 쌀죽",
+            "price_vnd": 155000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [
+              "채식"
+            ],
+            "source_ref": "s1"
+          }
+        ]
+      }
+    ],
+    "known_dishes": [],
+    "price_range": {
+      "min": 75000,
+      "max": 225000,
+      "basis": "GrabFood 선셋타운 지점 확인 대표 품목 6종 기준"
+    },
+    "conflicts": [],
+    "db_corrections": [],
+    "worker_notes": "GrabFood 선셋타운 지점 리스팅에서 100% 채식 인도 요리 대표 품목 6종과 정가 확인."
+  },
+  "ChIJP7ucaeCVpzERhJvju25r54Y": {
+    "name_google": "Lord of the Bao",
+    "name_display": "Lord of the Bao",
+    "place_id": "ChIJP7ucaeCVpzERhJvju25r54Y",
+    "master_category": "2. 식당 & 레스토랑",
+    "info_level": "A",
+    "status": "complete",
+    "menu_date": "2026-12",
+    "stale": false,
+    "currency": "VND",
+    "price_note_global": "공식 웹사이트(Lotus Home & Cafe) 연결 PDF 메뉴판 기준(VND). 메뉴판 내 별도 세금·봉사료(++) 표기 없음.",
+    "sources": [
+      {
+        "id": "s1",
+        "type": "official_menu_pdf",
+        "url": "https://drive.google.com/file/d/1Z8eCdr9RSIIuXFL_Tv1KQQrl5-6G5teG/view?usp=sharing",
+        "via": "https://www.lotushomephuquoc.com/lordofthebao",
+        "accessed": "2026-12-07",
+        "note": "Lotus Home & Cafe 공식 웹사이트(Lord of the Bao) 연결 5페이지 공식 메뉴판 PDF"
+      }
+    ],
+    "sections": [
+      {
+        "section_original": "Breakfast (7:00 - 11:00)",
+        "section_ko": "조식 메뉴 (07:00~11:00)",
+        "items": [
+          {
+            "name_original": "Xúc xích & Trứng (Scambled eggs with pork sausage & bread)",
+            "name_ko": "소시지 & 스크램블 에그 (돼지고기 소시지·빵 조식)",
+            "description_original": null,
+            "description_ko": "부드러운 스크램블 에그와 돼지고기 소시지, 빵으로 구성된 조식 메뉴",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bánh Mì Việt Nam",
+            "name_ko": "반미 (베트남 바게트 샌드위치)",
+            "description_original": null,
+            "description_ko": "파테 반미 또는 구운 돼지고기 반미 중 선택 가능한 베트남 대표 샌드위치",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bánh Bao Bò phô mai (Steamed beef cheese bun)",
+            "name_ko": "소고기 치즈 찐빵 (바오즈)",
+            "description_original": null,
+            "description_ko": "진한 치즈와 다진 소고기 속을 채워 따끈하게 쪄낸 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bún chả VietNam (Bun Cha VietNamese)",
+            "name_ko": "분짜 (베트남 숯불 돼지고기 쌀국수)",
+            "description_original": null,
+            "description_ko": "구운 돼지고기 완자와 쌀국수를 새콤달콤한 느억맘 소스에 찍어 먹는 베트남 대표 요리",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [
+              "인기"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bún Thịt Nướng (Grilled Pork Vermicelli)",
+            "name_ko": "분팃느엉 (구운 돼지고기 비빔 쌀국수)",
+            "description_original": null,
+            "description_ko": "불향 가득한 구운 돼지고기와 신선한 채소, 쌀국수를 함께 비벼 먹는 면 요리",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mì Sủi cảo khô (Dry noodles)",
+            "name_ko": "비빔 완탕면 (건면)",
+            "description_original": null,
+            "description_ko": "완탕, 차슈(구운 돼지고기), 염장 오리가슴살 중 토핑을 선택해 즐기는 비빔면",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Phở Bò (Beef Noodle Soup)",
+            "name_ko": "퍼 보 (베트남 소고기 쌀국수)",
+            "description_original": null,
+            "description_ko": "생소고기(레어 비프) 또는 양지(브리스킷) 중 선택하는 진한 국물의 베트남 소고기 쌀국수",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mì sủi cảo",
+            "name_ko": "완탕면 (국물 완탕 에그누들)",
+            "description_original": null,
+            "description_ko": "완탕, 차슈, 염장 오리가슴살 중 선택해 따끈한 국물과 즐기는 대표 면 요리",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [
+              "인기"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Gỏi Cuốn Tôm (Shrimp Fresh Spring Rolls)",
+            "name_ko": "고이꾸온 (새우 월남쌈)",
+            "description_original": null,
+            "description_ko": "신선한 새우와 채소를 라이스페이퍼에 말아 특제 소스에 찍어 먹는 월남쌈",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [
+              "할랄"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Nui Phô Mai (Mac & Cheese)",
+            "name_ko": "맥 앤 치즈 (마카로니 치즈)",
+            "description_original": null,
+            "description_ko": "진하고 크리미한 치즈 소스로 버무린 마카로니",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [
+              "채식"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bánh Cuốn VietNam (Steamed Rice Rolls)",
+            "name_ko": "반꾸온 (베트남식 찐 쌀전병)",
+            "description_original": null,
+            "description_ko": "얇게 찐 쌀전병에 다진 속과 튀긴 샬롯을 얹은 베트남 전통 조식",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mì Spaghetti",
+            "name_ko": "스파게티 (조식 파스타)",
+            "description_original": null,
+            "description_ko": "다진 소고기 소스, 크림 버섯 소스, 치킨 버섯 소스 중 선택 가능한 스파게티",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bánh Bao Mix vị (Bao mixed flavors)",
+            "name_ko": "모둠 찐빵 (바오즈 믹스)",
+            "description_original": null,
+            "description_ko": "여러 가지 맛의 수제 찐빵을 한 번에 맛볼 수 있는 모둠 구성",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Màn Thầu (Steamed bun / Mantou)",
+            "name_ko": "만터우 (플레인 찐빵)",
+            "description_original": null,
+            "description_ko": "폭신하고 담백하게 쪄낸 중화풍 플레인 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [
+              "비건"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bánh Bao dừa (Coconut Baozi)",
+            "name_ko": "코코넛 찐빵 (코코넛 바오즈)",
+            "description_original": null,
+            "description_ko": "달콤한 코코넛 속을 채워 부드럽게 쪄낸 비건 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1인분",
+            "price_note": null,
+            "tags": [
+              "비건"
+            ],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Baozi - Small Size",
+        "section_ko": "바오즈 찐빵 - 스몰 사이즈",
+        "items": [
+          {
+            "name_original": "Phô Mai Than tre (Steamed Bamboo charcoal cheese bun)",
+            "name_ko": "대나무 숯 치즈 찐빵 (스몰)",
+            "description_original": null,
+            "description_ko": "대나무 숯 반죽 안에 고소한 치즈 속을 채운 블랙 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1찜통",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Xá Xíu (Steamed BBQ pork bun)",
+            "name_ko": "차슈 바오 (바비큐 돼지고기 찐빵 - 스몰)",
+            "description_original": null,
+            "description_ko": "달콤짭짤한 광둥식 차슈 속을 채워 쪄낸 대표 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1찜통",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Gà Nấm (Steamed mushroom chicken bun)",
+            "name_ko": "버섯 닭고기 찐빵 (스몰)",
+            "description_original": null,
+            "description_ko": "표고버섯 모양의 쫄깃한 피에 닭고기와 버섯 속을 채운 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1찜통",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Kim Sa Trứng Muối (Steamed custard bun)",
+            "name_ko": "류사바오 (계란 커스터드 찐빵 - 스몰)",
+            "description_original": null,
+            "description_ko": "따뜻하고 부드러운 염장 달걀 커스터드 크림이 가득한 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1찜통",
+            "price_note": null,
+            "tags": [
+              "채식"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Trà Xanh (Steamed Matcha bun)",
+            "name_ko": "말차 찐빵 (녹차 바오즈 - 스몰)",
+            "description_original": null,
+            "description_ko": "은은한 녹차 향이 퍼지는 부드러운 비건 찐빵",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": "1찜통",
+            "price_note": null,
+            "tags": [
+              "비건"
+            ],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Baozi - Big Size",
+        "section_ko": "바오즈 찐빵 - 빅 사이즈",
+        "items": [
+          {
+            "name_original": "Đậu xanh cốt dừa (Steamed coconut green bean bun)",
+            "name_ko": "녹두 코코넛 왕찐빵",
+            "description_original": null,
+            "description_ko": "달콤한 녹두 앙금과 코코넛 향이 어우러진 비건 왕찐빵",
+            "price_vnd": 40000,
+            "unit_original": null,
+            "unit_ko": "1개",
+            "price_note": null,
+            "tags": [
+              "비건"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bò phô mai (Steamed beef cheese bun)",
+            "name_ko": "소고기 치즈 왕찐빵",
+            "description_original": null,
+            "description_ko": "쭉 늘어나는 치즈와 풍미 깊은 소고기 속을 듬뿍 채운 왕찐빵",
+            "price_vnd": 50000,
+            "unit_original": null,
+            "unit_ko": "1개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Bánh Bao Xá Xíu (Char Siu Steamed Bun)",
+            "name_ko": "차슈 왕찐빵 (차슈바오)",
+            "description_original": null,
+            "description_ko": "달콤한 바비큐 돼지고기(차슈)를 듬뿍 채운 큰 사이즈 찐빵",
+            "price_vnd": 50000,
+            "unit_original": null,
+            "unit_ko": "1개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Màn Thầu (Steamed bun / Mantou)",
+            "name_ko": "만터우 (플레인 찐빵)",
+            "description_original": null,
+            "description_ko": "폭신하고 담백하게 쪄낸 중화풍 플레인 찐빵",
+            "price_vnd": 35000,
+            "unit_original": null,
+            "unit_ko": "1찜통",
+            "price_note": null,
+            "tags": [
+              "비건"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Thập cẩm 2 trứng cút (Steamed mixed pork bun with 2 eggs)",
+            "name_ko": "모둠 돼지고기 메추리알 왕찐빵",
+            "description_original": null,
+            "description_ko": "다진 돼지고기 속과 메추리알 2개가 들어간 든든한 전통 베트남식 왕찐빵",
+            "price_vnd": 50000,
+            "unit_original": null,
+            "unit_ko": "1개",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Dumpling (Há Cảo)",
+        "section_ko": "딤섬 & 만두 (세트 150,000 VND)",
+        "items": [
+          {
+            "name_original": "Thanh Cua rong biển (Steamed seaweed crab stick)",
+            "name_ko": "미역 게맛살 딤섬 (새우·돼지고기·게맛살)",
+            "description_original": null,
+            "description_ko": "새우, 돼지고기, 게맛살 속을 김으로 감싸 쪄낸 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Tứ Xuyên (Sichuan dumpling)",
+            "name_ko": "쓰촨 만두 (새우 & 사천 칠리 소스)",
+            "description_original": null,
+            "description_ko": "탱글한 새우 만두에 매콤한 사천식 칠리 소스를 곁들인 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Trứng Cua (Crab dumpling)",
+            "name_ko": "게알 딤섬 (새우 & 게알)",
+            "description_original": null,
+            "description_ko": "새우 속 위에 톡톡 터지는 게알을 올린 추천 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [
+              "추천"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tiểu Long Bao (Xiao Long Bao)",
+            "name_ko": "샤오롱바오 (육즙 가득 돼지고기 소롱포)",
+            "description_original": null,
+            "description_ko": "얇은 피 안에 돼지고기와 진한 육즙, 생강·파 향이 어우러진 대표 메뉴",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [
+              "인기"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Kim Tiền (Lucky bag dumpling)",
+            "name_ko": "금전수 딤섬 (새우·양파·당근 복주머니 딤섬)",
+            "description_original": null,
+            "description_ko": "복주머니 모양으로 빚어 새우, 양파, 당근을 채운 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Tuyết (Tuyet dumpling)",
+            "name_ko": "눈 딤섬 (새우 & 시금치)",
+            "description_original": null,
+            "description_ko": "신선한 새우와 시금치 속을 채운 초록빛 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Ngọc Bích (Green Jade dumpling)",
+            "name_ko": "옥빛 딤섬 (새우 & 시금치)",
+            "description_original": null,
+            "description_ko": "시금치 즙으로 반죽한 옥빛 피에 새우와 시금치를 채운 추천 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [
+              "추천"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Tôm Tươi (Shrimp dumpling)",
+            "name_ko": "하가우 (100% 생새우 딤섬)",
+            "description_original": null,
+            "description_ko": "탱글한 100% 새우 속을 쫀득한 피에 담아 쪄낸 베스트셀러 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [
+              "인기"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Triều Châu (Teochew dumpling)",
+            "name_ko": "조주식 딤섬 (새우·부추·튀긴 마늘)",
+            "description_original": null,
+            "description_ko": "새우, 신선한 부추, 튀긴 마늘로 향긋한 맛을 낸 광둥 조주식 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Ngọc Trai Đen (Black Diamond dumpling)",
+            "name_ko": "블랙 다이아몬드 딤섬 (대나무 숯 새우 딤섬)",
+            "description_original": null,
+            "description_ko": "대나무 숯 피에 100% 새우 속을 채운 고급스러운 블랙 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Sò Điệp (Scallop dumpling)",
+            "name_ko": "가리비 딤섬 (새우·가리비·허브)",
+            "description_original": null,
+            "description_ko": "부드러운 가리비와 새우, 향긋한 허브를 채워 쪄낸 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Xíu Mại Tôm Thịt (Shumai)",
+            "name_ko": "슈마이 (새우·돼지고기·버섯 딤섬)",
+            "description_original": null,
+            "description_ko": "새우, 돼지고기, 표고버섯을 듬뿍 채워 쪄낸 추천 슈마이",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [
+              "추천"
+            ],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Há Cảo Hải Sản (Seafood dumpling)",
+            "name_ko": "해산물 딤섬 (새우·돼지고기·양배추)",
+            "description_original": null,
+            "description_ko": "새우, 돼지고기, 양배추가 조화를 이루는 담백한 해산물 딤섬",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chân Gà Tàu Xì (Steamed chicken feet with soy sauce)",
+            "name_ko": "펑좌 (중국식 발효 검은콩 닭발찜)",
+            "description_original": null,
+            "description_ko": "발효 검은콩 간장 소스로 부드럽게 쪄낸 홍콩·광둥식 추천 딤섬 닭발",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": "1세트",
+            "price_note": null,
+            "tags": [
+              "추천"
+            ],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Craft Beer (9 Flavors, 330ml)",
+        "section_ko": "수제 맥주 (9종, 330ml)",
+        "items": [
+          {
+            "name_original": "RED ALE (ABV: 5.7% IBU: 60)",
+            "name_ko": "레드 에일 (330ml)",
+            "description_original": null,
+            "description_ko": "카라멜 몰트의 깊은 쌉쌀함과 호박빛이 어우러진 수제 레드 에일(ABV 5.7%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "BROWN CHOCOLATE (ABV: 5.5% IBU: 60)",
+            "name_ko": "브라운 초콜릿 에일 (330ml)",
+            "description_original": null,
+            "description_ko": "로스팅한 보리 풍미와 진한 초콜릿 아로마가 어우러진 수제 맥주(ABV 5.5%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "DOUBLE IPA (ABV: 6.5% IBU: 60)",
+            "name_ko": "더블 IPA (330ml)",
+            "description_original": null,
+            "description_ko": "홉을 두 배로 사용해 강렬하고 다층적인 풍미를 살린 수제 IPA(ABV 6.5%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "KING IPA (ABV: 8.2% IBU: 65)",
+            "name_ko": "킹 IPA (330ml)",
+            "description_original": null,
+            "description_ko": "높은 도수와 깊은 쌉쌀함, 은은한 단맛이 어우러진 묵직한 IPA(ABV 8.2%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "TRIPLE IPA (ABV: 10.3% IBU: 55)",
+            "name_ko": "트리플 IPA (330ml)",
+            "description_original": null,
+            "description_ko": "3종의 몰트와 5종의 홉을 조합한 강렬한 고도수 에일(ABV 10.3%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "HANOI AUTUMN (ABV: 4.6% IBU: 15)",
+            "name_ko": "하노이 어텀 (330ml)",
+            "description_original": null,
+            "description_ko": "하노이의 가을에서 영감을 받은 은은한 단맛과 상쾌한 뒷맛의 에일(ABV 4.6%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "APPLE CIDER (ABV: 4% IBU: 10)",
+            "name_ko": "애플 사이더 (330ml)",
+            "description_original": null,
+            "description_ko": "부드러운 사과 향과 낮은 도수로 가볍게 즐기기 좋은 사이더(ABV 4%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "PILSNER (ABV: 5.2% IBU: 22)",
+            "name_ko": "필스너 (330ml)",
+            "description_original": null,
+            "description_ko": "깔끔한 맥주 본연의 맛과 부드러운 쌀 풍미가 어우러진 필스너(ABV 5.2%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "VANILLA CREAM ALE (ABV: 5.2% IBU: 11.37)",
+            "name_ko": "바닐라 크림 에일 (330ml)",
+            "description_original": null,
+            "description_ko": "카라멜 허니 색감과 가벼운 꿀 단맛으로 편하게 마시기 좋은 크림 에일(ABV 5.2%)",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": "330ml",
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Starters",
+        "section_ko": "에피타이저 (Starters)",
+        "items": [
+          {
+            "name_original": "Cream of Mushroom Soup",
+            "name_ko": "크림 오브 머쉬룸 수프 (양송이 크림 수프)",
+            "description_original": null,
+            "description_ko": "신선한 버섯과 허브, 향신료를 넣어 진하고 부드럽게 끓인 크림 수프",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Pumpkin Soup",
+            "name_ko": "펌킨 수프 (단호박 크림 수프)",
+            "description_original": null,
+            "description_ko": "달콤한 호박을 부드럽게 갈아 따뜻하게 끓여낸 수프",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "French fries",
+            "name_ko": "프렌치 프라이 (감자튀김)",
+            "description_original": null,
+            "description_ko": "바삭하게 튀겨낸 감자튀김",
+            "price_vnd": 55000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Salad",
+        "section_ko": "샐러드 (Salad)",
+        "items": [
+          {
+            "name_original": "Sea grape salad",
+            "name_ko": "바다포도 샐러드",
+            "description_original": null,
+            "description_ko": "톡톡 터지는 바다포도와 신선한 채소에 새콤한 드레싱을 곁들인 샐러드",
+            "price_vnd": 185000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Vinegar Dressing Salad",
+            "name_ko": "비니거 드레싱 샐러드 (그린 샐러드)",
+            "description_original": null,
+            "description_ko": "신선한 채소에 상큼한 식초 베이스 드레싱을 곁들인 가벼운 샐러드",
+            "price_vnd": 75000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Tuna Salad",
+            "name_ko": "참치 샐러드",
+            "description_original": null,
+            "description_ko": "참치와 신선한 채소에 상큼한 드레싱을 버무린 든든한 샐러드",
+            "price_vnd": 135000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Seafood Celery Salad",
+            "name_ko": "해산물 셀러리 샐러드",
+            "description_original": null,
+            "description_ko": "아삭한 셀러리, 양파, 모둠 해산물을 감칠맛 나는 드레싱에 버무린 샐러드",
+            "price_vnd": 185000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Fried Rice",
+        "section_ko": "볶음밥 (Fried Rice)",
+        "items": [
+          {
+            "name_original": "Chicken fried rice",
+            "name_ko": "치킨 볶음밥",
+            "description_original": null,
+            "description_ko": "부드러운 닭고기와 달걀, 신선한 채소를 함께 볶아낸 볶음밥",
+            "price_vnd": 130000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Seafood fried rice",
+            "name_ko": "해산물 볶음밥",
+            "description_original": null,
+            "description_ko": "모둠 해산물과 채소, 향신료를 넣고 고슬고슬하게 볶아낸 볶음밥",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Shrimp fried rice",
+            "name_ko": "새우 볶음밥",
+            "description_original": null,
+            "description_ko": "탱글한 새우와 달걀, 아삭한 채소를 볶아낸 볶음밥",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Special Chefs",
+        "section_ko": "셰프 특선 (Special Chefs)",
+        "items": [
+          {
+            "name_original": "Beef Steak",
+            "name_ko": "비프 스테이크 (소고기 스테이크)",
+            "description_original": null,
+            "description_ko": "육즙 가득하게 구워낸 소고기 스테이크와 당근·브로콜리·콜리플라워·아스파라거스 가니시",
+            "price_vnd": 450000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Salmon",
+            "name_ko": "연어 스테이크 (그릴드 연어)",
+            "description_original": null,
+            "description_ko": "부드럽게 구운 연어 필렛과 당근·브로콜리·콜리플라워·아스파라거스 가니시",
+            "price_vnd": 320000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Seafood",
+        "section_ko": "해산물 요리 (Seafood)",
+        "items": [
+          {
+            "name_original": "Fried Calamari",
+            "name_ko": "칼라마리 튀김 (오징어링 튀김)",
+            "description_original": null,
+            "description_ko": "노릇하고 바삭하게 튀긴 오징어링과 새콤한 디핑 소스",
+            "price_vnd": 160000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Shrimp Tempura",
+            "name_ko": "새우 텐푸라 (새우튀김)",
+            "description_original": null,
+            "description_ko": "겉은 가볍고 바삭하며 속은 촉촉하게 튀겨낸 새우튀김",
+            "price_vnd": 160000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Fried Seafood Spring Rolls",
+            "name_ko": "해산물 짜조 (튀긴 해산물 스프링롤)",
+            "description_original": null,
+            "description_ko": "모둠 해산물과 채소 속을 채워 바삭하게 튀겨낸 스프링롤",
+            "price_vnd": 160000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Landfood",
+        "section_ko": "육류 & 스낵 (Landfood)",
+        "items": [
+          {
+            "name_original": "Fish and Chips",
+            "name_ko": "피시 앤 칩스",
+            "description_original": null,
+            "description_ko": "바삭하게 튀긴 흰살생선 필렛과 감자튀김, 타르타르 소스",
+            "price_vnd": 160000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chicken Wings",
+            "name_ko": "치킨 윙 (닭날개 튀김)",
+            "description_original": null,
+            "description_ko": "촉촉하고 바삭하게 튀겨낸 닭날개와 선택 디핑 소스",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Chicken Bites",
+            "name_ko": "치킨 바이트 (순살 치킨 팝콘)",
+            "description_original": null,
+            "description_ko": "한입 크기로 바삭하게 튀겨내 안주나 간식으로 좋은 순살 치킨",
+            "price_vnd": 90000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_original": "Spaghetti",
+        "section_ko": "스파게티 (Spaghetti)",
+        "items": [
+          {
+            "name_original": "Spaghetti with chicken",
+            "name_ko": "치킨 스파게티",
+            "description_original": null,
+            "description_ko": "알덴테로 삶은 면에 부드러운 닭고기와 특제 소스를 버무린 스파게티",
+            "price_vnd": 130000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Spaghetti with Bolognese",
+            "name_ko": "볼로네제 스파게티 (미트 소스 파스타)",
+            "description_original": null,
+            "description_ko": "토마토와 다진 고기, 허브로 진하게 끓인 클래식 볼로네제 스파게티",
+            "price_vnd": 130000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Spaghetti with Seafood",
+            "name_ko": "해산물 스파게티",
+            "description_original": null,
+            "description_ko": "신선한 해산물과 은은한 마늘 향이 어우러진 해산물 스파게티",
+            "price_vnd": 150000,
+            "unit_original": null,
+            "unit_ko": null,
+            "price_note": null,
+            "tags": [],
+            "source_ref": "s1"
+          }
+        ]
+      }
+    ],
+    "known_dishes": [],
+    "price_range": {
+      "min": 35000,
+      "max": 450000,
+      "basis": "공식 PDF 메뉴판 69개 품목 실측 기준"
+    },
+    "conflicts": [],
+    "db_corrections": [],
+    "worker_notes": "선셋타운 포지타노 69번지 Lord of the Bao 공식 웹사이트 연결 PDF 메뉴판에서 12개 섹션 69개 품목 정가 추출 완료."
   }
 }
