@@ -1,12 +1,13 @@
 import travelGuidesP1 from '@/data/travel-guides-p1-20261201.json'
 import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
 import travelGuidesP3 from '@/data/travel-guides-p3-20261205.json'
+import travelGuidesDec from '@/data/travel-guides-dec-20261207.json'
 import { KEY_PAGES, KOREAN_KEY_PAGES, SITE_CONTACT, SITE_NAME, SITE_TAGLINE, SUPPORTED_LANGUAGES, siteOrigin } from '@/lib/siteAgent'
 
 export const dynamic = 'force-static'
 
 /** 게시된 실용 가이드(en·ko 원문) */
-const GUIDE_PAGES = [...travelGuidesP1, ...travelGuidesP2, ...travelGuidesP3].filter((g) => g.status === 'published')
+const GUIDE_PAGES = [...travelGuidesP1, ...travelGuidesP2, ...travelGuidesP3, ...travelGuidesDec].filter((g) => g.status === 'published')
 
 export function GET() {
   const o = siteOrigin()

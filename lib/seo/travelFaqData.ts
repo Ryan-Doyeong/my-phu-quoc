@@ -1,11 +1,12 @@
 /**
  * 푸꾸옥 여행 FAQ 허브(/faq)와 llms-full.txt 의 단일 출처.
  * 새 문장을 만들지 않고, 이미 게시된 가이드·필러·공연 페이지의 FAQ를 모아 재사용한다.
- * (가이드 원문: data/travel-guides-p1/p2-20261201.json, p3-20261205.json — 가격·시간은 각 답변에 기준일 포함)
+ * (가이드 원문: data/travel-guides-p1/p2-20261201.json, p3-20261205.json, dec-20261207.json — 가격·시간은 각 답변에 기준일 포함)
  */
 import travelGuidesP1 from '@/data/travel-guides-p1-20261201.json'
 import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
 import travelGuidesP3 from '@/data/travel-guides-p3-20261205.json'
+import travelGuidesDec from '@/data/travel-guides-dec-20261207.json'
 import type { Locale } from '@/lib/i18n/config'
 import { getSunsetTownPillar } from '@/lib/seo/sunsetTownPillarData'
 import { getShowsHubCopy, SHOWS_CHECKED_DATE } from '@/lib/showsHubCopy'
@@ -47,6 +48,7 @@ const GUIDES = [
   ...(travelGuidesP1 as GuideJson[]),
   ...(travelGuidesP2 as GuideJson[]),
   ...(travelGuidesP3 as GuideJson[]),
+  ...(travelGuidesDec as GuideJson[]),
 ].filter(
   (g) => g.status === 'published'
 )
@@ -68,6 +70,7 @@ const GUIDE_ORDER: { slug: string; id: string; en: string; ko: string }[] = [
   { slug: 'an-thoi-town-phu-quoc-guide', id: 'an-thoi', en: 'An Thoi town', ko: '안터이 마을' },
   { slug: 'phu-quoc-souvenirs-what-to-buy', id: 'souvenirs', en: 'Souvenirs & shopping', ko: '기념품 쇼핑' },
   { slug: 'phu-quoc-south-itinerary-3-nights', id: 'itinerary', en: '3-night itinerary', ko: '3박5일 일정' },
+  { slug: 'sunset-town-christmas-new-year-countdown-2026', id: 'christmas-countdown-2026', en: 'Christmas & NYE Countdown 2026', ko: '크리스마스·연말 카운트다운 2026' },
 ]
 
 const COPY = {
