@@ -1,3 +1,4 @@
+import { FOR_BUSINESSES_OPEN } from '@/lib/siteFlags'
 import Link from 'next/link'
 import { SiteHeader } from '@/components/SiteHeader'
 import type { Metadata } from 'next'
@@ -346,9 +347,11 @@ export function renderAboutRoute(locale: Locale = 'en') {
             <a href={`mailto:${content.contactEmail}`} className="contactEmailBadge">
               ✉️ {content.contactEmail}
             </a>
-            <Link href={localePath(locale, '/for-businesses')} className="partnerButton">
-              {content.partnerPageLabel}
-            </Link>
+            {FOR_BUSINESSES_OPEN && (
+              <Link href={localePath(locale, '/for-businesses')} className="partnerButton">
+                {content.partnerPageLabel}
+              </Link>
+            )}
           </div>
         </section>
       </div>

@@ -1,3 +1,4 @@
+import { FOR_BUSINESSES_OPEN } from '@/lib/siteFlags'
 import React from 'react'
 import Link from 'next/link'
 import type { Locale } from '@/lib/i18n/config'
@@ -477,18 +478,20 @@ export function PracticalInfoCard({
       </div>
 
       {/* Claim / Edit Listing Box */}
-      <div className="practicalClaimBox">
-        <p>ℹ️ {claimNotice}</p>
-        <Link
-          href={`${localePath(locale, '/for-businesses')}?public_name=${encodeURIComponent(
-            b.public_name || ''
-          )}&address=${encodeURIComponent(b.address || '')}#claim`}
-        >
-          {((PRACTICAL_LABELS.claimLink as Record<string, string>)[locale] ||
-            dict.business.claimListingLink ||
-            (isVi ? 'Đăng ký quản lý hoặc chỉnh sửa trang' : 'Claim or update this listing'))} →
-        </Link>
-      </div>
+      {FOR_BUSINESSES_OPEN && (
+        <div className="practicalClaimBox">
+          <p>ℹ️ {claimNotice}</p>
+          <Link
+            href={`${localePath(locale, '/for-businesses')}?public_name=${encodeURIComponent(
+              b.public_name || ''
+            )}&address=${encodeURIComponent(b.address || '')}#claim`}
+          >
+            {((PRACTICAL_LABELS.claimLink as Record<string, string>)[locale] ||
+              dict.business.claimListingLink ||
+              (isVi ? 'Đăng ký quản lý hoặc chỉnh sửa trang' : 'Claim or update this listing'))} →
+          </Link>
+        </div>
+      )}
     </aside>
   )
 }

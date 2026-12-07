@@ -778,7 +778,7 @@ export function HomePage({
               </div>
             </div>
             <Link
-              href={localePath(locale, '/impact')}
+              href={localePath(locale, '/news')}
               className="communityImpactBar"
               data-analytics-type="impact"
               data-analytics-id="community-impact"
@@ -1098,7 +1098,7 @@ export function HomePage({
                 </h2>
                 <p>{closingDesc}</p>
               </div>
-              <Link href={localePath(locale, '/impact')} className="outlineButton closingButton">
+              <Link href={localePath(locale, '/news')} className="outlineButton closingButton">
                 {dict.home.closingCta} <span>→</span>
               </Link>
             </div>

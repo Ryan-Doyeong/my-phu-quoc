@@ -1059,7 +1059,7 @@ export function SunsetIllustMap({
                         return (
                           <Link
                             key={v.slug}
-                            href={`/${lang}/business/${v.slug}`}
+                            href={`${lang === 'en' || lang === 'vi' ? '' : `/${lang}`}/business/${v.slug}`}
                             className={styles.verticalVenueCard}
                           >
                             <div className={styles.cardMain}>
@@ -1134,7 +1134,7 @@ export function SunsetIllustMap({
             {outsideVenues.map((ov) => (
               <Link
                 key={ov.slug}
-                href={`/${lang}/business/${ov.slug}`}
+                href={`${lang === 'en' || lang === 'vi' ? '' : `/${lang}`}/business/${ov.slug}`}
                 className={styles.outsideCard}
               >
                 <div>
