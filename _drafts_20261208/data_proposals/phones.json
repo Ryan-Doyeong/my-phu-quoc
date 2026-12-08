@@ -1,0 +1,146 @@
+{
+  "sunset-home-apartment-phu-quoc": {
+    "name_display": "Sunset Home - Apartment Phu Quoc",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://www.agoda.com/ko-kr/sunset-home-with-sea-view-phu-qu-c/hotel/phu-quoc-island-vn.html",
+    "source_type": "ota_listing",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트 및 공식 출처 직통 전화번호 미확인 (OTA 예약 전용)."
+  },
+  "casa-del-mar-boutique-hotel": {
+    "name_display": "CASA DEL MAR BOUTIQUE HOTEL",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://www.agoda.com/ko-kr/casa-del-mar-boutique-hotel/hotel/phu-quoc-island-vn.html",
+    "source_type": "ota_listing",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트 및 직통 대표번호 미확인 (체크인 시 WhatsApp/Zalo 안내 방식; 검색되는 +84 28 3861 4699는 Traveloka OTA 고객센터 번호)."
+  },
+  "merci-hotel-sunset-town-phu-quoc": {
+    "name_display": "MERCI HOTEL SUNSET TOWN PHU QUOC",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://www.agoda.com/ko-kr/chu-i-can-h-merci-hotel-sunset-town-phu-quoc/hotel/phu-quoc-island-vn.html",
+    "source_type": "ota_listing",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트·공식 SNS 직통 전화번호 미확인 (서드파티 디렉토리 번호만 존재하여 미확인 처리)."
+  },
+  "chill-sunset-restaurant": {
+    "name_display": "Chill Sunset Restaurant",
+    "status": "미확인",
+    "phone": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트·SNS 및 공개 전화번호 미확인."
+  },
+  "the-ivy-cafe-lounge-phu-quoc": {
+    "name_display": "The Ivy Café & Lounge Phu Quoc",
+    "status": "미확인",
+    "phone": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "공식 매장 고객용 전화번호 미확인 (사업자등록 DB상 법인 연락처만 존재)."
+  },
+  "maison-kayser-phu-quoc": {
+    "name_display": "Maison Kayser Phu Quoc",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://www.maison-kayser.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "선셋타운 지점 공식 직통 전화번호 미공개."
+  },
+  "apollo-cafe-phu-quoc": {
+    "name_display": "Apollo Cafe Phu Quoc",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://sunworld.vn/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "단독 직통 전화번호 미공개 (Sun World Hon Thom / 선셋타운 통합 대표번호 +84 886 045 888)."
+  },
+  "ph-rooftop-bar-lounge-sea-view-restaurant-an-thoi-phu-quoc": {
+    "name_display": "PH Rooftop Bar & Lounge - Sea View Restaurant, An Thoi, Phu Quoc",
+    "status": "확인",
+    "phone": "+84 899 797 909",
+    "source_url": "https://phunghunghotel.vn/restaurant/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "Phụng Hưng Boutique Hotel 공식 레스토랑/루프탑 바 페이지에 Hotline: 0899.797.909 명시."
+  },
+  "ssmart-24h": {
+    "name_display": "SSMART 24H",
+    "status": "미확인",
+    "phone": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "로컬 24시간 편의점으로 공식 전화번호 미공개."
+  },
+  "b-b-mart": {
+    "name_display": "B&B Mart",
+    "status": "미확인",
+    "phone": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "로컬 미니마트로 공식 전화번호 미공개."
+  },
+  "sun-signature-gallery": {
+    "name_display": "선 시그니처 갤러리 (Sun Signature Gallery)",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://sunsignaturegallery.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 사이트(sunsignaturegallery.com)에 푸꾸옥 지점 직통 전화번호 미기재 (이메일 info@sunsignaturegallery.com 및 Sun World 통합 핫라인 +84 886 045 888만 확인)."
+  },
+  "exmoney-sunset-town-currency-exchange": {
+    "name_display": "익스머니 환전소 (EXMoney Sunset Town | Currency Exchange)",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://www.exmoney.vn/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트(exmoney.vn) 점검 중으로 공식 번호 미확인 (서드파티 디렉토리 wise.com에 +84 964 614 838 기재되어 있으나 공식 출처 미확인)."
+  },
+  "phu-quoc-brew-house": {
+    "name_display": "Phu Quoc Brew House",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://sunsettown.com.vn/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 사이트(sunsettown.com.vn / sunworld.vn)에 단독 직통 번호 미기재 (Sun World 통합 핫라인 +84 886 045 888; 서드파티 디렉토리에 +84 914 144 066 언급)."
+  },
+  "sip-of-joy-cafe-social-hub": {
+    "name_display": "Sip Of Joy Cafe & Social Hub",
+    "status": "미확인",
+    "phone": null,
+    "source_url": "https://www.instagram.com/sipofjoyphuquoc",
+    "source_type": "official_instagram",
+    "checked_at": "2026-12-08",
+    "note": "공식 출처 전화번호 미공개."
+  },
+  "phu-quoc-prison-history-museum": {
+    "name_display": "푸꾸옥 수용소 역사박물관 (Phu Quoc Prison History Museum)",
+    "status": "미확인",
+    "phone": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "공공 역사유적지로 공식 직통 전화번호 미확인 (검색되는 028 2260 0009는 호치민 여행사 번호)."
+  },
+  "hotel-dell-alba-sunset-town": {
+    "name_display": "Hotel Dell'Alba Sunset Town",
+    "status": "확인",
+    "phone": "+84 366 389 477",
+    "source_url": "https://hoteldellalba.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트(hoteldellalba.com)에 WhatsApp/Zalo 직통 연락처 +84 366 389 477 명시."
+  }
+}

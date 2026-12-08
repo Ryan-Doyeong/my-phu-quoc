@@ -1,0 +1,706 @@
+{
+  "starbucks-beach-house-sun-primavera": {
+    "name_display": "스타벅스 비치 하우스 선셋타운 (Starbucks Beach House Sun Primavera)",
+    "status": "확인",
+    "hours": {
+      "mon": "09:00-22:00",
+      "tue": "09:00-22:00",
+      "wed": "09:00-22:00",
+      "thu": "09:00-22:00",
+      "fri": "09:00-22:00",
+      "sat": "09:00-22:00",
+      "sun": "09:00-22:00"
+    },
+    "source_url": "https://hoiandaytrip.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "여행 가이드 기준 매일 09:00-22:00 (공식 starbucks.vn 매장별 페이지 미확인)."
+  },
+  "nambo-kitchen": {
+    "name_display": "남보 키친 (NamBo Kitchen)",
+    "status": "미확인",
+    "hours": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트·SNS 및 확정 요일별 영업시간 미확인 (디렉토리 추정치 07:30/08:00~23:00만 존재)."
+  },
+  "pho-thin-phu-quoc-top-3-pho-hot-pot": {
+    "name_display": "포틴 푸꾸옥 (Phở Thìn Phú Quốc - Top 3 Pho & Hot Pot)",
+    "status": "확인",
+    "hours": {
+      "mon": "09:00-21:00",
+      "tue": "09:00-21:00",
+      "wed": "09:00-21:00",
+      "thu": "09:00-21:00",
+      "fri": "09:00-21:00",
+      "sat": "09:00-21:00",
+      "sun": "09:00-21:00"
+    },
+    "source_url": "https://ministryofpho.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "일부 여행 디렉토리에서 시즌에 따라 07:00 오픈 표기 병존."
+  },
+  "sunset-place-1": {
+    "name_display": "하이산캉 (Hai San Cang)",
+    "status": "확인",
+    "hours": {
+      "mon": "10:00-22:00",
+      "tue": "10:00-22:00",
+      "wed": "10:00-22:00",
+      "thu": "10:00-22:00",
+      "fri": "10:00-22:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-22:00"
+    },
+    "source_url": "https://www.trip.com/",
+    "source_type": "ota_listing",
+    "checked_at": "2026-12-08",
+    "note": "공식 도메인 haisancang.com 접속 시 HTTP 526(SSL 인증서 오류) 발생 — 사이트 방치 또는 영업 변동 여부 현지 확인 권장."
+  },
+  "lagoon-bbq-vietnamese-cuisine": {
+    "name_display": "라군 BBQ & 베트남 퀴진 (LAGOON BBQ & VIETNAMESE CUISINE)",
+    "status": "확인",
+    "hours": {
+      "mon": "08:00-23:00",
+      "tue": "08:00-23:00",
+      "wed": "08:00-23:00",
+      "thu": "08:00-23:00",
+      "fri": "08:00-23:00",
+      "sat": "08:00-23:00",
+      "sun": "08:00-23:00"
+    },
+    "source_url": "https://phuquocmap.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "일부 가이드에 08:30 오픈 표기 병존."
+  },
+  "nha-hang-com-nieu-viet-di-a-trung-hai": {
+    "name_display": "껌니우 비엣 선셋타운 (Nhà hàng Cơm Niêu Việt Địa Trung Hải)",
+    "status": "확인",
+    "hours": {
+      "mon": "07:00-22:00",
+      "tue": "07:00-22:00",
+      "wed": "07:00-22:00",
+      "thu": "07:00-22:00",
+      "fri": "07:00-22:00",
+      "sat": "08:00-21:00",
+      "sun": "08:00-21:00"
+    },
+    "source_url": "https://comnieuviet.com.vn/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트 기준 평일 07:00-22:00, 주말 08:00-21:00 (sunsettown.travel은 10:00-22:00 표기)."
+  },
+  "tran-coffee-shop-no-2-sunset-town": {
+    "name_display": "Trần Coffee Shop No.2 Sunset Town",
+    "status": "미확인",
+    "hours": null,
+    "source_url": "https://trancoffee.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 사이트(trancoffee.com)에 본사 사무실 시간(평일 08:00-17:00)만 기재되어 있으며, 선셋타운 2호점 매장 영업시간 미확인."
+  },
+  "hai-bot-eatery-homestay-phu-quoc": {
+    "name_display": "Hai Bột Eatery & Homestay Phu Quoc",
+    "status": "확인",
+    "hours": {
+      "mon": "08:00-20:00",
+      "tue": "08:00-20:00",
+      "wed": "08:00-20:00",
+      "thu": "08:00-20:00",
+      "fri": "08:00-20:00",
+      "sat": "09:00-19:00",
+      "sun": "09:00-21:00"
+    },
+    "source_url": "https://haibotphuquoc.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트(haibotphuquoc.com) 요일별 영업시간 기준."
+  },
+  "dao-vi-vuifest-bazaar": {
+    "name_display": "Đảo Vị VuiFest Bazaar",
+    "status": "미확인",
+    "hours": null,
+    "source_url": "https://mercuryphuquoc.vn/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "입점 구역인 VuiFest Bazaar 야시장 전체 운영시간은 매일 16:00-24:00이나, 개별 부스 Đảo Vị 단독 영업시간 미확인."
+  },
+  "pho-nuong-seafood-meat-grill": {
+    "name_display": "Phố Nướng / seafood & meat grill",
+    "status": "확인",
+    "hours": {
+      "mon": "11:00-23:00",
+      "tue": "11:00-23:00",
+      "wed": "11:00-23:00",
+      "thu": "11:00-23:00",
+      "fri": "11:00-23:00",
+      "sat": "11:00-23:00",
+      "sun": "11:00-23:00"
+    },
+    "source_url": "https://bestphovietnam.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "시즌 및 현지 사정에 따라 변동 가능."
+  },
+  "restaurant-coffee-halal-sunset-town-phu-quoc": {
+    "name_display": "Restaurant- Coffee Halal Sunset Town Phu Quoc",
+    "status": "확인",
+    "hours": {
+      "mon": "08:00-22:00",
+      "tue": "08:00-22:00",
+      "wed": "08:00-22:00",
+      "thu": "08:00-22:00",
+      "fri": "08:00-22:00",
+      "sat": "08:00-22:00",
+      "sun": "08:00-22:00"
+    },
+    "source_url": "https://wanderlog.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "여행 디렉토리 기준 매일 08:00-22:00."
+  },
+  "yushima-japanese-restaurant": {
+    "name_display": "Yushima Japanese Restaurant",
+    "status": "확인",
+    "hours": {
+      "mon": "14:00-22:00",
+      "tue": "14:00-22:00",
+      "wed": "14:00-22:00",
+      "thu": "14:00-22:00",
+      "fri": "14:00-22:00",
+      "sat": "14:00-22:00",
+      "sun": "14:00-22:00"
+    },
+    "source_url": "https://visitphuquoc.com.vn/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "일부 가이드에서 비정기 화요일 휴무 가능성 언급."
+  },
+  "chill-sunset-restaurant": {
+    "name_display": "Chill Sunset Restaurant",
+    "status": "미확인",
+    "hours": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트·SNS 및 외부 디렉토리에 공개된 영업시간 미확인."
+  },
+  "green-tree-buffet-seafood": {
+    "name_display": "Green Tree Buffet SeaFood",
+    "status": "확인",
+    "hours": {
+      "mon": "18:00-23:00",
+      "tue": "18:00-23:00",
+      "wed": "18:00-23:00",
+      "thu": "18:00-23:00",
+      "fri": "18:00-23:00",
+      "sat": "18:00-23:00",
+      "sun": "18:00-23:00"
+    },
+    "source_url": "https://wanderboat.ai/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "저녁 해산물 뷔페 주 운영시간 18:00-23:00 (같은 주소 FB3-03의 공식 사이트 comnieuviet.com.vn과 운영 연계)."
+  },
+  "casa-limone-phu-quoc-hotel-cafe-specialty-coffee-matcha-bar": {
+    "name_display": "Casa Limone Hotel & Café - Specialty Coffee & Matcha",
+    "status": "확인",
+    "hours": {
+      "mon": "08:00-20:00",
+      "tue": "08:00-20:00",
+      "wed": "08:00-20:00",
+      "thu": "08:00-20:00",
+      "fri": "08:00-20:00",
+      "sat": "08:00-20:00",
+      "sun": "08:00-20:00"
+    },
+    "source_url": "https://www.airbnb.co.nz/",
+    "source_type": "ota_listing",
+    "checked_at": "2026-12-08",
+    "note": "공식 호스트 리스팅 기준 1층 카페 08:00-20:00 (투숙객 조식 07:30-09:30)."
+  },
+  "lotus-home-cafe": {
+    "name_display": "Lotus Home & Cafe",
+    "status": "확인",
+    "hours": {
+      "mon": "07:00-20:00",
+      "tue": "07:00-20:00",
+      "wed": "07:00-20:00",
+      "thu": "07:00-20:00",
+      "fri": "07:00-20:00",
+      "sat": "07:00-20:00",
+      "sun": "07:00-20:00"
+    },
+    "source_url": "https://eatit.vn/",
+    "source_type": "delivery_platform",
+    "checked_at": "2026-12-08",
+    "note": "카페 운영 07:00-20:00 (숙소 프런트 체크인은 저녁까지 별도 운영)."
+  },
+  "la-isla-bistro-coffee": {
+    "name_display": "La isla Bistro & coffee",
+    "status": "미확인",
+    "hours": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "올데이 다이닝으로 소개되나 공식·외부 출처에 확정된 요일별 영업시간 미기재."
+  },
+  "sun-bavaria-gastropub": {
+    "name_display": "선 바바리아 가스트로펍 (Sun Bavaria GastroPub)",
+    "status": "미확인",
+    "hours": null,
+    "source_url": "https://sunsettown.com.vn/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 사이트(sunsettown.com.vn)에 고정 일별 영업시간 미명시 (newworldhotels.com 등에서는 공연 연계 저녁 19:00~24:00 운영 언급)."
+  },
+  "loop-jacuzzi-bar": {
+    "name_display": "Loop Jacuzzi Bar",
+    "status": "확인",
+    "hours": {
+      "mon": "10:00-24:00",
+      "tue": "10:00-24:00",
+      "wed": "10:00-24:00",
+      "thu": "10:00-24:00",
+      "fri": "10:00-24:00",
+      "sat": "10:00-24:00",
+      "sun": "10:00-24:00"
+    },
+    "source_url": "https://skyethgroup.com/loop-jacuzzi-bar-phu-quoc/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "Skyeth Group 공식 페이지 FAQ에 매일 10:00-24:00 명시."
+  },
+  "hien-nha-veranda-sunset-town-phu-quoc": {
+    "name_display": "Hiên Nhà Veranda Sunset Town Phú Quốc",
+    "status": "확인",
+    "hours": {
+      "mon": "07:00-23:30",
+      "tue": "07:00-23:30",
+      "wed": "07:00-23:30",
+      "thu": "07:00-23:30",
+      "fri": "07:00-23:30",
+      "sat": "07:00-23:30",
+      "sun": "07:00-23:30"
+    },
+    "source_url": "https://phuquocmap.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "기상 및 선셋타운 이벤트에 따라 변동 가능."
+  },
+  "muoi-mini-mart-sunset-town": {
+    "name_display": "Muoi Mini Mart - Sunset Town",
+    "status": "미확인",
+    "hours": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "공식 및 외부 디렉토리에 확정 영업시간 미공개."
+  },
+  "vera-spa-nail-phu-quoc-sunset-town": {
+    "name_display": "Véra Spa & Nail (Phú Quốc Sunset Town)",
+    "status": "미확인",
+    "hours": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "공식 및 외부 디렉토리에 확정 영업시간 미공개."
+  },
+  "candle-spa": {
+    "name_display": "Candle Spa",
+    "status": "미확인",
+    "hours": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "자사 사이트(myphuquoc.net) 외 독립 공식·외부 출처의 영업시간 미확인."
+  },
+  "awaken-sea": {
+    "name_display": "어웨이큰 씨 쇼 (Awaken Sea)",
+    "status": "미확인",
+    "hours": null,
+    "source_url": "https://sunworld.vn/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "운영 중단(휴업) 확인: 2026-10-01부로 일시 중단되었으며 재개일 미정(phuquocsanhodo.com). 중단 전 공식 공연 시간은 매일 17:00-17:15(sunworld.vn)."
+  },
+  "sunset-place-10": {
+    "name_display": "키스 오브 더 씨 쇼 (Kiss of the Sea Show - Nụ hôn của Biển Cả)",
+    "status": "확인",
+    "hours": {
+      "mon": "21:00-21:30",
+      "tue": "21:00-21:30",
+      "wed": "21:00-21:30",
+      "thu": "21:00-21:30",
+      "fri": "21:00-21:30",
+      "sat": "21:00-21:30",
+      "sun": "21:00-21:30"
+    },
+    "source_url": "https://kissofthesea.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "매일 21:00 공연 시작(약 30분, 21:30 불꽃놀이 연계). 비수기 정비 시 화요일 휴무 변동 가능."
+  },
+  "symphony-of-the-sea-show": {
+    "name_display": "심포니 오브 더 씨 쇼 (Symphony of the sea show)",
+    "status": "확인",
+    "hours": {
+      "mon": "19:45-20:15",
+      "tue": "19:45-20:15",
+      "wed": "19:45-20:15",
+      "thu": "19:45-20:15",
+      "fri": "19:45-20:15",
+      "sat": "19:45-20:15",
+      "sun": "19:45-20:15"
+    },
+    "source_url": "https://phuquocpulse.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "시즌 및 Sun World 운영 일정에 따라 변동 가능."
+  },
+  "casepia-kitchen-and-lounge": {
+    "name_display": "카세피아 키친 & 라운지 (CASEPiA Kitchen & Lounge)",
+    "status": "확인",
+    "hours": {
+      "mon": "07:00-22:00",
+      "tue": "07:00-22:00",
+      "wed": "07:00-22:00",
+      "thu": "07:00-22:00",
+      "fri": "07:00-22:00",
+      "sat": "07:00-22:00",
+      "sun": "07:00-22:00"
+    },
+    "source_url": "https://sunsettown.travel/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "주방 라스트오더 21:45 (공식 casepia.com에는 시간 미기재)."
+  },
+  "maa-indian-sunset-town": {
+    "name_display": "마 인디안 레스토랑 (Maa Indian Restaurant)",
+    "status": "확인",
+    "hours": {
+      "mon": "11:30-23:00",
+      "tue": "11:30-23:00",
+      "wed": "11:30-23:00",
+      "thu": "11:30-23:00",
+      "fri": "11:30-23:00",
+      "sat": "11:30-23:00",
+      "sun": "11:30-23:00"
+    },
+    "source_url": "https://eatit.vn/",
+    "source_type": "delivery_platform",
+    "checked_at": "2026-12-08",
+    "note": "주문 마감 약 22:30."
+  },
+  "swad-kitchen-sunset-town": {
+    "name_display": "스와드 키친 (Swad Kitchen)",
+    "status": "확인",
+    "hours": {
+      "mon": "11:00-01:00",
+      "tue": "11:00-01:00",
+      "wed": "11:00-01:00",
+      "thu": "11:00-01:00",
+      "fri": "11:00-01:00",
+      "sat": "11:00-01:00",
+      "sun": "11:00-01:00"
+    },
+    "source_url": "https://vietnamtour.in/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "매일 11:00~익일 01:00 운영."
+  },
+  "apnaa-indian-dhaba-sunset-town": {
+    "name_display": "압나 인디안 다바 비스트로 (Apnaa Indian Dhaba Bistro)",
+    "status": "확인",
+    "hours": {
+      "mon": "12:00-23:55",
+      "tue": "12:00-23:55",
+      "wed": "12:00-23:55",
+      "thu": "12:00-23:55",
+      "fri": "12:00-23:55",
+      "sat": "12:00-23:55",
+      "sun": "12:00-23:55"
+    },
+    "source_url": "https://sunparadiseland.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "여행 디렉토리 기준 매일 12:00-23:55."
+  },
+  "maharaja-lounge-sunset-town": {
+    "name_display": "마하라자 라운지 선셋타운 (Maharaja Lounge Sunset Town)",
+    "status": "확인",
+    "hours": {
+      "mon": "11:30-23:30",
+      "tue": "11:30-23:30",
+      "wed": "11:30-23:30",
+      "thu": "11:30-23:30",
+      "fri": "11:30-23:30",
+      "sat": "11:30-23:30",
+      "sun": "11:30-23:30"
+    },
+    "source_url": "https://www.happycow.net/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "매일 11:30-23:30 (일부 출처 23:00 마감)."
+  },
+  "lord-of-the-bao-sunset-town": {
+    "name_display": "로드 오브 더 바오 (Lord of the Bao)",
+    "status": "확인",
+    "hours": {
+      "mon": "16:00-23:00",
+      "tue": "16:00-23:00",
+      "wed": "16:00-23:00",
+      "thu": "16:00-23:00",
+      "fri": "16:00-23:00",
+      "sat": "16:00-23:00",
+      "sun": "16:00-23:00"
+    },
+    "source_url": "https://hdvlocal.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "VuiFest Bazaar 야시장 일정 및 기상에 따라 변동 가능."
+  },
+  "maison-kayser-sunset-town": {
+    "name_display": "메종 카이저 선셋타운 (Maison Kayser Sunset Town)",
+    "status": "확인",
+    "hours": {
+      "mon": "07:30-23:00",
+      "tue": "07:30-23:00",
+      "wed": "07:30-23:00",
+      "thu": "07:30-23:00",
+      "fri": "07:30-23:00",
+      "sat": "07:30-23:00",
+      "sun": "07:30-23:00"
+    },
+    "source_url": "https://www.maison-kayser.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트 기준 매일 07:30-23:00."
+  },
+  "ngoc-hien-pearl-phu-quoc": {
+    "name_display": "응옥 히엔 진주 농장 & 쇼룸 (Ngọc Hiền Pearl Farm & Showroom)",
+    "status": "확인",
+    "hours": {
+      "mon": "08:00-21:00",
+      "tue": "08:00-21:00",
+      "wed": "08:00-21:00",
+      "thu": "08:00-21:00",
+      "fri": "08:00-21:00",
+      "sat": "08:00-21:00",
+      "sun": "08:00-21:00"
+    },
+    "source_url": "https://ngochienpearl.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "메인 쇼룸 08:00-21:00 (일부 양식장 투어 구역은 15:00~17:30 조기 마감)."
+  },
+  "phung-hung-fish-sauce-an-thoi": {
+    "name_display": "풍흥 느억맘 전통 발효장 (Nhà Thùng Nước Mắm Phụng Hưng)",
+    "status": "확인",
+    "hours": {
+      "mon": "07:30-19:00",
+      "tue": "07:30-19:00",
+      "wed": "07:30-19:00",
+      "thu": "07:30-19:00",
+      "fri": "07:30-19:00",
+      "sat": "07:30-19:00",
+      "sun": "07:30-19:00"
+    },
+    "source_url": "https://cassiacottage.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "공식 사이트(nuocmamphunghung.vn)에는 시간 미기재; 여행 가이드 기준 07:30-19:00 (발효장 견학은 17:00~18:00 전 방문 권장)."
+  },
+  "phu-quoc-craft-link-vuifest": {
+    "name_display": "푸꾸옥 크래프트 링크 (Phu Quoc Craft Link)",
+    "status": "미확인",
+    "hours": null,
+    "source_url": "https://mercuryphuquoc.vn/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "공식 URL(craftlink.com.vn/en/) 404 반환. VuiFest Bazaar 야시장 전체 운영시간(16:00-24:00)만 확인되며 단독 부스 영업시간 미확인."
+  },
+  "cho-an-thoi-fresh-market": {
+    "name_display": "안터이 재래시장 (Chợ An Thới)",
+    "status": "확인",
+    "hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "source_url": "https://visitphuquoc.com.vn/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "새벽 어시장 피크는 06:00-09:00, 오후 15:00 이후 점포 순차 철수."
+  },
+  "pharmacy-amalfi-67-sunset-town": {
+    "name_display": "아말피 67 약국 (Pharmacy Amalfi 67)",
+    "status": "미확인",
+    "hours": null,
+    "source_url": null,
+    "source_type": "none",
+    "checked_at": "2026-12-08",
+    "note": "자사 사이트(myphuquoc.net) 외 독립 공식·외부 출처의 영업시간 미확인."
+  },
+  "fpt-long-chau-an-thoi": {
+    "name_display": "FPT 롱쩌우 약국 안터이점 (Nhà Thuốc FPT Long Châu An Thới)",
+    "status": "확인",
+    "hours": {
+      "mon": "06:00-23:00",
+      "tue": "06:00-23:00",
+      "wed": "06:00-23:00",
+      "thu": "06:00-23:00",
+      "fri": "06:00-23:00",
+      "sat": "06:00-23:00",
+      "sun": "06:00-23:00"
+    },
+    "source_url": "https://nhathuoclongchau.com.vn/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "FPT Long Châu 공식 체인 표준 운영시간 06:00-23:00 (지점에 따라 22:00 마감 가능)."
+  },
+  "nha-thuoc-an-khang-an-thoi": {
+    "name_display": "안캉 약국 안터이점 (Nhà Thuốc An Khang An Thới)",
+    "status": "확인",
+    "hours": {
+      "mon": "06:30-21:30",
+      "tue": "06:30-21:30",
+      "wed": "06:30-21:30",
+      "thu": "06:30-21:30",
+      "fri": "06:30-21:30",
+      "sat": "06:30-21:30",
+      "sun": "06:30-21:30"
+    },
+    "source_url": "https://www.nhathuocankhang.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "An Khang 공식 체인 기준 매일 06:30-21:30 (지점·시기에 따라 06:00-22:00 변동 가능)."
+  },
+  "times-corner-sky-bar-sunset-town": {
+    "name_display": "Times Corner Sky Bar",
+    "status": "미확인",
+    "hours": null,
+    "source_url": "https://timescornerphuquoc.com/dining/skybar",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트에 스카이바 확정 요일별 시간 미기재 (일부 디렉토리에 15:00 오픈, 23:00~24:00 마감 언급)."
+  },
+  "oc-bung-binh-2-an-thoi": {
+    "name_display": "ỐC BÙNG BINH 2",
+    "status": "미확인",
+    "hours": null,
+    "source_url": "https://www.facebook.com/share/1EUave6SLS/",
+    "source_type": "official_facebook",
+    "checked_at": "2026-12-08",
+    "note": "심야 01:00 마감만 확인되며 정확한 오픈 시각 및 요일별 운영표 미확인."
+  },
+  "eggyolk-coffee-phu-quoc-sunset-town": {
+    "name_display": "Eggyolk Coffee Phu Quoc",
+    "status": "확인",
+    "hours": {
+      "mon": "08:30-21:00",
+      "tue": "08:30-21:00",
+      "wed": "08:30-21:00",
+      "thu": "08:30-21:00",
+      "fri": "08:30-21:00",
+      "sat": "08:30-21:00",
+      "sun": "08:30-21:00"
+    },
+    "source_url": "https://hoiandaytrip.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "공식 eggyolk.vn 지점 페이지에는 시간 미기재; 여행 가이드 기준 매일 08:30-21:00."
+  },
+  "sura-korean-bbq-sunset-town": {
+    "name_display": "SURA (Korean BBQ, 66 Venice, Sunset Town)",
+    "status": "확인",
+    "hours": {
+      "mon": "11:00-22:00",
+      "tue": "11:00-22:00",
+      "wed": "11:00-22:00",
+      "thu": "11:00-22:00",
+      "fri": "11:00-22:00",
+      "sat": "11:00-22:00",
+      "sun": "11:00-22:00"
+    },
+    "source_url": "https://wanderboat.ai/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "여행 디렉토리 기준 매일 11:00-22:00."
+  },
+  "hanz-sunset-spa-3-positano": {
+    "name_display": "HANZ Sunset Spa 3 (Positano)",
+    "status": "확인",
+    "hours": {
+      "mon": "09:00-23:30",
+      "tue": "09:00-23:30",
+      "wed": "09:00-23:30",
+      "thu": "09:00-23:30",
+      "fri": "09:00-23:30",
+      "sat": "09:00-23:30",
+      "sun": "09:00-23:30"
+    },
+    "source_url": "https://hanzsunsetspa.com/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "공식 웹사이트(hanzsunsetspa.com) 기준 매일 09:00-23:30."
+  },
+  "sip-of-joy-cafe-social-hub": {
+    "name_display": "Sip Of Joy Cafe & Social Hub",
+    "status": "확인",
+    "hours": {
+      "mon": "08:00-22:00",
+      "tue": "08:00-22:00",
+      "wed": "08:00-22:00",
+      "thu": "08:00-22:00",
+      "fri": "08:00-22:00",
+      "sat": "08:00-22:00",
+      "sun": "08:00-22:00"
+    },
+    "source_url": "https://coool.cafe/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "카페 디렉토리 기준 매일 08:00-22:00."
+  },
+  "sa-pa-cafe-souvenir-sunset-town": {
+    "name_display": "사파 카페 & 수베니어 (Sa Pa Cafe & Souvenir)",
+    "status": "확인",
+    "hours": {
+      "mon": "09:00-20:00",
+      "tue": "09:00-20:00",
+      "wed": "09:00-20:00",
+      "thu": "09:00-20:00",
+      "fri": "09:00-20:00",
+      "sat": "09:00-20:00",
+      "sun": "09:00-20:00"
+    },
+    "source_url": "https://skyethgroup.com/sa-pa-cafe/",
+    "source_type": "official_website",
+    "checked_at": "2026-12-08",
+    "note": "Skyeth Group 공식 페이지에 매일 09:00-20:00 명시."
+  },
+  "phu-quoc-prison-history-museum": {
+    "name_display": "푸꾸옥 수용소 역사박물관 (Phu Quoc Prison History Museum)",
+    "status": "확인",
+    "hours": {
+      "mon": "07:00-11:30, 13:30-17:00",
+      "tue": "07:00-11:30, 13:30-17:00",
+      "wed": "07:00-11:30, 13:30-17:00",
+      "thu": "07:00-11:30, 13:30-17:00",
+      "fri": "07:00-11:30, 13:30-17:00",
+      "sat": "07:00-11:30, 13:30-17:00",
+      "sun": "07:00-11:30, 13:30-17:00"
+    },
+    "source_url": "https://pullmanphuquoc.com/",
+    "source_type": "travel_directory",
+    "checked_at": "2026-12-08",
+    "note": "점심 휴관 11:30-13:30. 시즌에 따라 오전 오픈 07:30 또는 08:00으로 변동 가능."
+  }
+}
