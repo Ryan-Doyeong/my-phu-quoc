@@ -825,7 +825,17 @@
       "wheelchair_accessible_restroom": "yes"
     },
     "price_level": "$$",
-    "description_vi": "Tọa lạc ngay sát bãi biển cạnh lối vào Cầu Hôn (căn FB2-03), Starbucks Beach House Sun Primavera là điểm hẹn cà phê hướng biển biểu tượng của Thị trấn Hoàng Hôn. Không gian hiên vòm Địa Trung Hải thoáng đãng rất lý tưởng để thưởng thức espresso, thức uống giải nhiệt và sưu tầm ly giữ nhiệt phiên bản Phú Quốc."
+    "description_vi": "Tọa lạc ngay sát bãi biển cạnh lối vào Cầu Hôn (căn FB2-03), Starbucks Beach House Sun Primavera là điểm hẹn cà phê hướng biển biểu tượng của Thị trấn Hoàng Hôn. Không gian hiên vòm Địa Trung Hải thoáng đãng rất lý tưởng để thưởng thức espresso, thức uống giải nhiệt và sưu tầm ly giữ nhiệt phiên bản Phú Quốc.",
+    "opening_hours": {
+      "Mo": "09:00-22:00",
+      "Tu": "09:00-22:00",
+      "We": "09:00-22:00",
+      "Th": "09:00-22:00",
+      "Fr": "09:00-22:00",
+      "Sa": "09:00-22:00",
+      "Su": "09:00-22:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-17",
@@ -6388,7 +6398,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJzUpxDmWXpzER9_x5dGSKcdM"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:00-22:00",
+      "Tu": "07:00-22:00",
+      "We": "07:00-22:00",
+      "Th": "07:00-22:00",
+      "Fr": "07:00-22:00",
+      "Sa": "08:00-21:00",
+      "Su": "08:00-21:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-115",
@@ -8778,7 +8798,17 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJNcEJoqmXpzERV_7N3lFq9sM"
       }
     ],
-    "description_vi": "Nằm tại phân khu ẩm thực ven biển FB3-03 của Thị trấn Hoàng Hôn, Green Tree Buffet SeaFood phục vụ tiệc buffet hải sản và quầy nướng tại chỗ thoáng mát. Thực khách thoải mái thưởng thức tôm, nghêu sò, mực nướng tươi ngon cùng các món nóng địa phương, trái cây nhiệt đới và bia lạnh."
+    "description_vi": "Nằm tại phân khu ẩm thực ven biển FB3-03 của Thị trấn Hoàng Hôn, Green Tree Buffet SeaFood phục vụ tiệc buffet hải sản và quầy nướng tại chỗ thoáng mát. Thực khách thoải mái thưởng thức tôm, nghêu sò, mực nướng tươi ngon cùng các món nóng địa phương, trái cây nhiệt đới và bia lạnh.",
+    "opening_hours": {
+      "Mo": "07:00-22:00",
+      "Tu": "07:00-22:00",
+      "We": "07:00-22:00",
+      "Th": "07:00-22:00",
+      "Fr": "07:00-22:00",
+      "Sa": "08:00-21:00",
+      "Su": "08:00-21:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-141",
@@ -11984,7 +12014,17 @@
       "wheelchair_accessible_restroom": "yes"
     },
     "price_level": "$$$$",
-    "description_vi": "Tọa lạc dưới mái vòm gỗ khổng lồ ngay bãi biển trung tâm, Sun Bavaria GastroPub là nhà hàng bia thủ công sở hữu tầm nhìn trực diện ra show pháo hoa Symphony of the Sea. Thực khách được thưởng thức 6 dòng bia tươi Đức Sun KraftBeer ủ tại chỗ ăn kèm chân giò heo muối chiên giòn, xúc xích Đức và nhạc sống sôi động."
+    "description_vi": "Tọa lạc dưới mái vòm gỗ khổng lồ ngay bãi biển trung tâm, Sun Bavaria GastroPub là nhà hàng bia thủ công sở hữu tầm nhìn trực diện ra show pháo hoa Symphony of the Sea. Thực khách được thưởng thức 6 dòng bia tươi Đức Sun KraftBeer ủ tại chỗ ăn kèm chân giò heo muối chiên giòn, xúc xích Đức và nhạc sống sôi động.",
+    "opening_hours": {
+      "Mo": "12:00-00:00",
+      "Tu": "12:00-00:00",
+      "We": "12:00-00:00",
+      "Th": "12:00-00:00",
+      "Fr": "12:00-00:00",
+      "Sa": "12:00-00:00",
+      "Su": "12:00-00:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-174",
@@ -12729,7 +12769,7 @@
     "address": "60-62 Đ. Nguyễn Văn Cừ, St Ward 3, Phú Quốc, An Giang 920000, Vietnam",
     "google_maps_name": "PH Rooftop Bar & Lounge - Sea View Restaurant, An Thoi, Phu Quoc",
     "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ_UidppuWpzERKabcboVlovw",
-    "phone": null,
+    "phone": "+84 899 797 909",
     "website_url": "http://www.phunghunghotel.vn/restaurant/",
     "instagram_url": null,
     "status": "published",
@@ -12830,7 +12870,7 @@
       "Sa": "06:30-23:00",
       "Su": "06:30-23:00"
     },
-    "listing_checked_at": "2026-12-06",
+    "listing_checked_at": "2026-12-08",
     "description_zh": "PH Rooftop Bar & Lounge 位于富国岛安泰 Nguyen Van Cu 街 60-62 号 Phung Hung Boutique Hotel 5楼，是一家可俯瞰安泰港和海湾的海景餐厅兼酒吧。每日 06:30 至 23:00 营业，供应早餐、披萨、意面、牛排、越南菜、咖啡、葡萄酒和鸡尾酒。",
     "description_ru": "PH Rooftop Bar & Lounge — ресторан и бар с видом на море на 5-м этаже отеля Phung Hung Boutique Hotel (60-62 Nguyen Van Cu, Ан Тхой, Фукуок) с панорамой порта Ан Тхой и залива. Открыт ежедневно с 06:30 до 23:00; в меню — завтраки, пицца, паста, стейки, вьетнамские блюда, кофе, вино и коктейли.",
     "description_ja": "PH Rooftop Bar & Loungeは、フーコック島アントイのPhung Hung Boutique Hotel（60-62 Nguyen Van Cu）5階にある、アントイ港と湾を見渡すシービューレストラン＆バーです。毎日06:30〜23:00に営業し、朝食、ピザ、パスタ、ステーキ、ベトナム料理、コーヒー、ワイン、カクテルを提供しています。",
@@ -20847,7 +20887,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJ51OpPgCVpzER-TzMZtCOk0o"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:30-23:00",
+      "Tu": "07:30-23:00",
+      "We": "07:30-23:00",
+      "Th": "07:30-23:00",
+      "Fr": "07:30-23:00",
+      "Sa": "07:30-23:00",
+      "Su": "07:30-23:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-308",
@@ -20917,7 +20967,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Ngoc+Hien+Pearl+Farm/@10.1701745,103.9700624,17z/data=!3m1!4b1!4m6!3m5!1s0x31a78dcf53a04c1b:0xb9bf005d7011d75e!8m2!3d10.1701745!4d103.9700624!16s%2Fg%2F11f6625l3g?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "07:30-19:00",
+      "Tu": "07:30-19:00",
+      "We": "07:30-19:00",
+      "Th": "07:30-19:00",
+      "Fr": "07:30-19:00",
+      "Sa": "07:30-19:00",
+      "Su": "07:30-19:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-309",
@@ -21334,7 +21394,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJuYW74Y2XpzERIbXTGTiotEU"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "06:00-22:00",
+      "Tu": "06:00-22:00",
+      "We": "06:00-22:00",
+      "Th": "06:00-22:00",
+      "Fr": "06:00-22:00",
+      "Sa": "06:00-22:00",
+      "Su": "06:00-22:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-315",
@@ -21397,7 +21467,17 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Times+Corner+Sky+Bar+-+Rooftop+Sunset+%26+Fireworks+View/data=!4m2!3m1!1s0x31a7970012027603:0x9732fc4485098f0f"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "15:00-23:00",
+      "Tu": "15:00-23:00",
+      "We": "15:00-23:00",
+      "Th": "15:00-23:00",
+      "Fr": "15:00-23:00",
+      "Sa": "15:00-23:00",
+      "Su": "15:00-23:00"
+    },
+    "listing_checked_at": "2026-12-08"
   },
   {
     "id": "local-sunset-316",

@@ -22120,5 +22120,387 @@
     "conflicts": [],
     "db_corrections": [],
     "worker_notes": "선셋타운 포지타노 69번지 Lord of the Bao 공식 웹사이트 연결 PDF 메뉴판에서 12개 섹션 69개 품목 정가 추출 완료."
+  },
+  "sa-pa-cafe-souvenir-sunset-town": {
+    "name_google": "Sa Pa Cafe & Souvenir",
+    "name_display": "사파 카페 & 수베니어 (Sa Pa Cafe & Souvenir)",
+    "place_id": null,
+    "master_category": "3. 카페 & 베이커리",
+    "info_level": "A",
+    "status": "complete",
+    "menu_date": "2026-12",
+    "stale": false,
+    "currency": "VND",
+    "tax_service_plus_plus": false,
+    "price_note_global": "공식 웹사이트(Skyeth Group) 정가 기준 VND 표기. M/L 사이즈가 나뉜 품목은 기본(M) 가격을 price_vnd에 기재하고 L 사이즈를 price_note에 병기. 세금/봉사료 별도(++) 표기 없음.",
+    "sources": [
+      {
+        "id": "s1",
+        "type": "official_website",
+        "url": "https://skyethgroup.com/sa-pa-cafe-menu/",
+        "accessed": "2026-12-08",
+        "note": "Skyeth Group 공식 Sa Pa Cafe Phu Quoc 전체 메뉴 가격표"
+      }
+    ],
+    "sections": [
+      {
+        "section_ko": "커피",
+        "section_original": "Coffee",
+        "items": [
+          {
+            "name_original": "Vietnamese black coffee",
+            "name_ko": "까페 덴 (베트남 블랙 커피)",
+            "price_vnd": 45000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Vietnamese coffee with milk",
+            "name_ko": "까페 쓰어 (베트남 연유 커피)",
+            "price_vnd": 50000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Salted coffee, iced",
+            "name_ko": "까페 무오이 (아이스 소금 커피)",
+            "price_vnd": 70000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Cappuccino hot or iced",
+            "name_ko": "카푸치노 (핫/아이스)",
+            "price_vnd": 75000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Espresso hot or iced",
+            "name_ko": "에스프레소 (핫/아이스)",
+            "price_vnd": 60000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Coconut coffee, iced",
+            "name_ko": "코코넛 커피 (아이스)",
+            "price_vnd": 75000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Americano hot or iced",
+            "name_ko": "아메리카노 (핫/아이스)",
+            "price_vnd": 75000,
+            "price_note": null,
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_ko": "차 (티)",
+        "section_original": "Tea",
+        "items": [
+          {
+            "name_original": "White Garden Symphony",
+            "name_ko": "화이트 가든 심포니 (시그니처 플라워 티)",
+            "price_vnd": 55000,
+            "price_note": "M 55,000 VND / L 65,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Lychee rose tea",
+            "name_ko": "리치 로즈 티 (리치 장미차)",
+            "price_vnd": 69000,
+            "price_note": "M 69,000 VND / L 79,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Pear Charm",
+            "name_ko": "페어 참 (배 과일차)",
+            "price_vnd": 55000,
+            "price_note": "M 55,000 VND / L 65,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Northern lotus teapot",
+            "name_ko": "짜 센 박 (북부 연꽃차 티포트)",
+            "price_vnd": 99000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Longan osmanthus tea",
+            "name_ko": "용안 목서차 (롱안 오스만투스 티)",
+            "price_vnd": 65000,
+            "price_note": "M 65,000 VND / L 75,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Golden lotus tea with pandan leaves",
+            "name_ko": "짜 센 방 라즈어 (판단 잎 골든 연꽃차)",
+            "price_vnd": 55000,
+            "price_note": "M 55,000 VND / L 65,000 VND",
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_ko": "차 & 케이크 세트",
+        "section_original": "Tea with cake",
+        "items": [
+          {
+            "name_original": "Shan pomelo blossom tea with cake",
+            "name_ko": "산 투엣 자몽꽃차 & 케이크 세트",
+            "price_vnd": 149000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Lychee flower tea with cake",
+            "name_ko": "리치 꽃차 & 케이크 세트",
+            "price_vnd": 149000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Green tea with cake",
+            "name_ko": "녹차 & 케이크 세트",
+            "price_vnd": 149000,
+            "price_note": null,
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_ko": "고산지대 음료 (산 투엣 티 & 밀크티)",
+        "section_original": "Highland drinks",
+        "items": [
+          {
+            "name_original": "Shan Tuyet green tea",
+            "name_ko": "짜 산 투엣 (고산지대 산 투엣 녹차)",
+            "price_vnd": 55000,
+            "price_note": "M 55,000 VND / L 65,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Shan Tuyet milk tea",
+            "name_ko": "짜 쓰어 산 투엣 (산 투엣 밀크티)",
+            "price_vnd": 69000,
+            "price_note": "M 69,000 VND / L 79,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Oolong milk tea with Cao Bang jelly",
+            "name_ko": "우롱 밀크티 & 까오방 블랙 젤리",
+            "price_vnd": 65000,
+            "price_note": "M 65,000 VND / L 75,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Oolong milk tea with Vietnamese green rice and Cao Bang jelly",
+            "name_ko": "우롱 밀크티 & 꼼(풋쌀) & 까오방 젤리",
+            "price_vnd": 75000,
+            "price_note": "M 75,000 VND / L 85,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Shan Tuyet black milk tea with egg cream",
+            "name_ko": "산 투엣 홍차 밀크티 & 에그 크림",
+            "price_vnd": 75000,
+            "price_note": "M 75,000 VND / L 85,000 VND",
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_ko": "기타 음료 & 디저트",
+        "section_original": "Other drinks",
+        "items": [
+          {
+            "name_original": "Coco matcha, iced",
+            "name_ko": "코코 말차 (아이스 코코넛 말차)",
+            "price_vnd": 69000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Matcha latte, iced",
+            "name_ko": "말차 라떼 (아이스)",
+            "price_vnd": 65000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Fresh milk green tea with matcha",
+            "name_ko": "생우유 녹차 말차 라떼",
+            "price_vnd": 65000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Avocado, mango or strawberry smoothie",
+            "name_ko": "신또 (아보카도/망고/딸기 스무디)",
+            "price_vnd": 79000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Fresh juice: orange, watermelon or pineapple",
+            "name_ko": "생과일 주스 (오렌지/수박/파인애플)",
+            "price_vnd": 65000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Phu Quoc fresh coconut",
+            "name_ko": "즈어 뜨어이 (푸꾸옥 생코코넛 주스)",
+            "price_vnd": 75000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Pandan tofu pudding with pearls",
+            "name_ko": "따오 퍼 라즈어 (판단 두부 푸딩 & 펄)",
+            "price_vnd": 89000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Aloe vera yogurt with pandan leaf aroma",
+            "name_ko": "쓰어 쭈어 냐담 (판단향 알로에 요거트)",
+            "price_vnd": 79000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "\"Sunset\" coconut ice cream",
+            "name_ko": "선셋 코코넛 아이스크림",
+            "price_vnd": 89000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Sunflower seeds",
+            "name_ko": "핫 흐엉 즈엉 (해바라기씨 스낵)",
+            "price_vnd": 15000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Roasted rice milk tea with cheese foam",
+            "name_ko": "현미 밀크티 & 치즈폼",
+            "price_vnd": 65000,
+            "price_note": "M 65,000 VND / L 75,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Watermelon mint juice",
+            "name_ko": "수박 민트 주스",
+            "price_vnd": 79000,
+            "price_note": "M 79,000 VND / L 89,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Apple pear juice",
+            "name_ko": "사과 배 주스",
+            "price_vnd": 79000,
+            "price_note": "M 79,000 VND / L 89,000 VND",
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Hibiscus peach orange tea",
+            "name_ko": "히비스커스 복숭아 오렌지 티",
+            "price_vnd": 69000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Frozen lemonade",
+            "name_ko": "프로즌 레모네이드",
+            "price_vnd": 69000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Mango and dragon fruit",
+            "name_ko": "망고 용과 음료",
+            "price_vnd": 69000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Banana with peanut butter",
+            "name_ko": "바나나 피넛버터 음료",
+            "price_vnd": 69000,
+            "price_note": null,
+            "source_ref": "s1"
+          }
+        ]
+      },
+      {
+        "section_ko": "추가 토핑",
+        "section_original": "Extra toppings",
+        "items": [
+          {
+            "name_original": "Black pearl",
+            "name_ko": "블랙 펄 (타피오카 펄)",
+            "price_vnd": 10000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "White pearl",
+            "name_ko": "화이트 펄 (크리스탈 펄)",
+            "price_vnd": 10000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Pink pearl",
+            "name_ko": "핑크 펄",
+            "price_vnd": 10000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Salted cream",
+            "name_ko": "솔티드 크림 (소금 크림 토핑)",
+            "price_vnd": 10000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Egg cream",
+            "name_ko": "에그 크림 (계란 크림 토핑)",
+            "price_vnd": 15000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Cheese foam",
+            "name_ko": "치즈폼 토핑",
+            "price_vnd": 10000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Vietnamese green rice",
+            "name_ko": "꼼 (베트남 풋쌀 토핑)",
+            "price_vnd": 15000,
+            "price_note": null,
+            "source_ref": "s1"
+          },
+          {
+            "name_original": "Cao Bang black jelly",
+            "name_ko": "타익 덴 까오방 (까오방 흑젤리 토핑)",
+            "price_vnd": 10000,
+            "price_note": null,
+            "source_ref": "s1"
+          }
+        ]
+      }
+    ]
   }
 }
