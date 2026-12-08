@@ -1,0 +1,96 @@
+{
+  "id": "guide-phu-quoc-esim-sim-card",
+  "slug": "phu-quoc-esim-sim-card",
+  "content_type": "guide",
+  "status": "published",
+  "is_sample": false,
+  "category": "Travel Guide",
+  "category_ko": "여행 가이드",
+  "published_at": "2026-12-08",
+  "updated_at": "2026-12-08",
+  "author_name": "My Phu Quoc",
+  "cover_image_url": "/categories/essentials.webp",
+  "hero_caption": "Essential travel setup for staying connected across Phu Quoc",
+  "hero_caption_ko": "푸꾸옥 여행 필수 준비물인 유심·eSIM 통신 안내",
+  "title": "Phu Quoc SIM Card & eSIM Guide: Airport vs. Town, Carriers (Viettel, MobiFone) & Data Plans",
+  "title_en": "Phu Quoc SIM Card & eSIM Guide: Airport vs. Town, Carriers (Viettel, MobiFone) & Data Plans",
+  "title_ko": "푸꾸옥 유심·eSIM 가이드: 공항·시내 구입처, 통신사 비교와 공식 데이터 요금",
+  "seo_title": "Phu Quoc SIM Card & eSIM Guide: Viettel & MobiFone Plans",
+  "seo_title_ko": "푸꾸옥 유심·eSIM 총정리: 공항·시내 개통, 비엣텔·모비폰 요금 비교",
+  "excerpt": "How to buy a physical SIM or eSIM for Phu Quoc, official Viettel and MobiFone tourist data plans, passport registration rules (Decree 49), and practical setup tips.",
+  "excerpt_ko": "푸꾸옥에서 유심·eSIM을 준비하는 방법, 비엣텔·모비폰 공식 여행자 요금제, 여권 원본 등록 규정(Decree 49)과 데이터 선택 기준을 정리했습니다.",
+  "seo_description": "Phu Quoc SIM & eSIM guide: official Viettel (5G150T 150,000 VND/30d, 5G180H 180,000 VND) and MobiFone (FR10 150,000 VND/10d, FR30 250,000 VND/30d) plans, plus passport registration rules.",
+  "seo_description_ko": "푸꾸옥 유심·eSIM 가이드. 비엣텔 공식 5G150T(30일 15만 동)·5G180H(30일 18만 동), 모비폰 FR10(10일 15만 동)·FR30(30일 25만 동) 요금제와 여권 원본 등록 안내.",
+  "tags": [
+    "esim",
+    "sim-card",
+    "viettel",
+    "mobifone",
+    "airport",
+    "planning"
+  ],
+  "body_ko": "푸꾸옥 여행에서는 지도 검색, 그랩·Xanh SM 호출, 번역 앱 사용 때문에 도착 직후 안정적인 모바일 데이터가 필수입니다. **eSIM 지원 스마트폰**이라면 출국 전 온라인으로 미리 설치해 두는 것이 가장 빠르며, **물리 유심(SIM)**이 필요하다면 공항이나 시내 통신사 매장에서 여권 원본을 제시하고 개통할 수 있습니다. 공식 페이지 확인 기준 비엣텔(Viettel)은 30일 일 5GB **5G150T(150,000 VND)**와 통화가 포함된 **5G180H(180,000 VND)**를 제공하며, 모비폰(MobiFone)은 10일 50GB **FR10(150,000 VND)**과 30일 150GB **FR30(250,000 VND)** 여행자 요금제를 운영합니다(2026-12 공식 사이트 확인 기준, SIM 비용 별도 부과 가능).\n\n## 한눈에 보기: 베트남 주요 통신사 여행자 요금제 비교\n\n| 통신사 | 공식 여행자 요금제 예시 (2026-12 확인) | 데이터·통화 구성 | 비고 |\n| --- | --- | --- | --- |\n| Viettel (비엣텔) | 5G150T (30일) 150,000 VND / 5G180H (30일) 180,000 VND | 5G150T: 일 5GB / 5G180H: 일 5GB + 망내 30분·망외 15분 | 전국 커버리지 강점 · SIM 비용 별도 |\n| MobiFone (모비폰) | FR10 (10일) 150,000 VND / FR30 (30일) 250,000 VND | 50GB+국내 70분 / 150GB+국내 200분 | 공식 여행자 포털(mobifone.vn/travel) 지원 |\n\n## 1. 물리 유심 vs eSIM, 무엇을 고르는 게 좋을까요?\n\n- **eSIM이 유리한 경우**: 한국 번호를 유지하면서 문자(카드 승인·본인 인증)를 받아야 하거나, 도착 후 별도 줄을 서지 않고 바로 [선셋타운 이동](/ko/news/phu-quoc-airport-to-sunset-town)을 시작하고 싶을 때 편합니다.\n- **물리 유심이 유리한 경우**: eSIM을 지원하지 않는 구형 단말기이거나, 현지 베트남 전화번호로 식당 예약·현지 택시 기사 연락을 자주 해야 할 때 적합합니다.\n- **단말기 확인 필수**: eSIM은 기기가 eSIM을 지원하고 통신사 잠금(컨트리락)이 해제되어 있어야 합니다.\n\n## 2. 공항·시내 현장 개통 vs 출국 전 온라인 준비\n\n물리 유심이 필요하거나 현지에서 바로 개통해야 한다면 공항이나 시내 통신사 매장에서 여권 원본으로 개통할 수 있습니다. 다만 현지 구매 전 아래 두 가지를 함께 고려하면 좋습니다.\n\n- **현장 판매가 및 eSIM 준비**: 현장 매장은 기본 요금제에 SIM 발급·개통 수수료가 더해질 수 있고 판매 상품 구성이 달라질 수 있습니다. eSIM 지원 기기라면 출국 전 공식 포털이나 검증된 온라인 채널에서 미리 구매·설치해 두는 편이 수월합니다.\n- **시내·남부 구입처**: 즈엉동 시내나 안터이 권역의 통신사 매장에서 여권 원본을 지참해 물리 유심을 구매하거나 충전할 수 있습니다. 도착 직후부터 데이터가 필요하다면 출국 전 eSIM을 준비하거나 공항에서 개통을 마치고 이동하세요.\n\n## 3. 베트남 유심·eSIM 개통 시 필수 규정과 데이터 팁\n\n베트남 통신 규정(Decree 49)상 외국인 여행자가 현지 SIM이나 eSIM을 개통할 때는 **유효한 여권 원본 등록**이 필수이며, 디지털 사본은 인정되지 않습니다. 온라인 공식 eSIM은 QR 스캔 후 여권 촬영과 본인 인증(eKYC) 절차를 거치며, 오프라인 매장에서는 직원이 여권 원본을 스캔해 등록합니다.\n\n1. **데이터 용량 선택**: 지도·그랩·메신저 위주의 3박 5일~일주일 일정이라면 **일 2~5GB** 또는 **총 15~50GB** 요금제로 충분합니다. 혼똔섬이나 남부 해변 이동 중 사진·영상을 자주 올린다면 일 5GB 이상을 권합니다.\n2. **전화번호 필요 여부**: 그랩·Xanh SM 앱은 한국 번호로 출국 전 미리 가입·인증해 두면 베트남 데이터 전용 eSIM에서도 정상 작동합니다. 현지 식당·투어 연락은 대부분 WhatsApp이나 카카오톡을 사용합니다.\n3. **연결 점검**: 현장에서 물리 유심을 개통했다면 매장을 떠나기 전에 데이터 연결과 4G/5G 신호가 정상 표시되는지 바로 확인하세요. 환전·ATM 이용 동선은 [푸꾸옥 환전·ATM 가이드](/ko/news/sunset-town-money-exchange-atm)와 함께 챙기면 편합니다.\n\n## 확인 출처\n\n- Viettel 공식 가이드(5G150T·5G180H 요금제 및 Decree 49 여권 원본 등록 규정): https://shop.viettel.vn/tin-tuc/chi-tiet/viettel-esim-for-vietnam-daily-5gb-for-30-days-guide/16287392/\n- MobiFone FR10 공식 요금제 안내(10일 50GB+국내 70분): https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr10-FR10\n- MobiFone FR30 공식 요금제 안내(30일 150GB+국내 200분): https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr30-FR30\n- 마이푸꾸옥 [푸꾸옥 공항에서 선셋타운 가는 법](/ko/news/phu-quoc-airport-to-sunset-town)\n\n최종 확인일: 2026-12-08",
+  "body_en": "Reliable mobile data is essential from the moment you land in Phu Quoc for maps, Grab and Xanh SM bookings, and translation apps. If your phone supports **eSIM**, buying and installing one before departure is the fastest option. If you need a **physical SIM**, you can activate one with your original passport at airport counters or carrier shops in town. Verified official tourist plans include Viettel's **5G150T** (30 days, 5 GB/day, **150,000 VND**) and **5G180H** (30 days, 5 GB/day + local calls, **180,000 VND**), alongside MobiFone's **FR10** (10 days, 50 GB + 70 min domestic calls, **150,000 VND**) and **FR30** (30 days, 150 GB + 200 min, **250,000 VND**) as of December 2026 (SIM card fee may be separate).\n\n## At a glance: Major Vietnam carrier tourist plans\n\n| Carrier | Official tourist plan examples (Dec 2026) | Data & calls | Notes |\n| --- | --- | --- | --- |\n| Viettel | 5G150T (30d) 150,000 VND / 5G180H (30d) 180,000 VND | 5G150T: 5 GB/day / 5G180H: 5 GB/day + 30 min on-net & 15 min off-net calls | Broad national coverage; SIM price separate |\n| MobiFone | FR10 (10d) 150,000 VND / FR30 (30d) 250,000 VND | 50 GB + 70 min / 150 GB + 200 min domestic | Official online tourist portal (mobifone.vn/travel) |\n\n## 1. Physical SIM vs. eSIM: which should you pick?\n\n- **Choose an eSIM** if you want to keep your home SIM active for SMS bank/OTP alerts and head straight to [Sunset Town from the airport](/en/news/phu-quoc-airport-to-sunset-town) without waiting in line.\n- **Choose a physical SIM** if your phone does not support eSIM or you want a local Vietnamese number for frequent voice calls.\n- **Device check**: Make sure your phone is carrier-unlocked and eSIM-compatible before purchasing an eSIM.\n\n## 2. Airport and town shops vs. buying online before departure\n\nIf you prefer a physical SIM or in-person setup, you can activate a local SIM at airport counters or carrier shops in town using your original passport. Keep two practical points in mind:\n\n- **Counter markups & eSIM convenience**: In-person counters may add a SIM/activation fee over base package tariffs, and available packages vary on-site. If your device supports eSIM, buying and installing online before you fly is simpler.\n- **Buying in town**: Carrier shops in Duong Dong and An Thoi also sell and top up physical SIMs with original passport registration. If you need data right after landing, set up an eSIM beforehand or handle activation before heading south.\n\n## 3. Passport registration rules and practical data tips\n\nUnder Vietnamese telecom regulations (**Decree 49**), foreign visitors must register every local SIM or eSIM with a **valid physical original passport** (digital copies are not accepted). Official online eSIMs use digital eKYC (passport scan + selfie), while physical counters scan your original passport in person.\n\n1. **How much data to pick**: For a 3–7 day trip using maps, Grab, and messaging, **2–5 GB/day** or **15–50 GB total** is plenty. Choose 5 GB/day or more if you upload photos and videos frequently on island days.\n2. **Do you need a local voice number?**: Register and verify Grab and Xanh SM with your home number before departure; both apps work normally on a data-only eSIM. Most local tours and restaurants communicate via WhatsApp.\n3. **Test before leaving the counter**: If you buy a physical SIM in person, verify that 4G/5G data loads before walking away. Pair your arrival setup with our [money exchange and ATM guide](/en/news/sunset-town-money-exchange-atm).\n\n## Sources\n\n- Viettel official guide (5G150T, 5G180H plans & Decree 49 physical passport requirement): https://shop.viettel.vn/tin-tuc/chi-tiet/viettel-esim-for-vietnam-daily-5gb-for-30-days-guide/16287392/\n- MobiFone FR10 official plan details (10 days, 50 GB + 70 min domestic): https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr10-FR10\n- MobiFone FR30 official plan details (30 days, 150 GB + 200 min domestic): https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr30-FR30\n- My Phu Quoc [Phu Quoc Airport to Sunset Town Guide](/en/news/phu-quoc-airport-to-sunset-town)\n\nLast verified: 2026-12-08",
+  "body": "Reliable mobile data is essential from the moment you land in Phu Quoc for maps, Grab and Xanh SM bookings, and translation apps. If your phone supports **eSIM**, buying and installing one before departure is the fastest option. If you need a **physical SIM**, you can activate one with your original passport at airport counters or carrier shops in town. Verified official tourist plans include Viettel's **5G150T** (30 days, 5 GB/day, **150,000 VND**) and **5G180H** (30 days, 5 GB/day + local calls, **180,000 VND**), alongside MobiFone's **FR10** (10 days, 50 GB + 70 min domestic calls, **150,000 VND**) and **FR30** (30 days, 150 GB + 200 min, **250,000 VND**) as of December 2026 (SIM card fee may be separate).\n\n## At a glance: Major Vietnam carrier tourist plans\n\n| Carrier | Official tourist plan examples (Dec 2026) | Data & calls | Notes |\n| --- | --- | --- | --- |\n| Viettel | 5G150T (30d) 150,000 VND / 5G180H (30d) 180,000 VND | 5G150T: 5 GB/day / 5G180H: 5 GB/day + 30 min on-net & 15 min off-net calls | Broad national coverage; SIM price separate |\n| MobiFone | FR10 (10d) 150,000 VND / FR30 (30d) 250,000 VND | 50 GB + 70 min / 150 GB + 200 min domestic | Official online tourist portal (mobifone.vn/travel) |\n\n## 1. Physical SIM vs. eSIM: which should you pick?\n\n- **Choose an eSIM** if you want to keep your home SIM active for SMS bank/OTP alerts and head straight to [Sunset Town from the airport](/en/news/phu-quoc-airport-to-sunset-town) without waiting in line.\n- **Choose a physical SIM** if your phone does not support eSIM or you want a local Vietnamese number for frequent voice calls.\n- **Device check**: Make sure your phone is carrier-unlocked and eSIM-compatible before purchasing an eSIM.\n\n## 2. Airport and town shops vs. buying online before departure\n\nIf you prefer a physical SIM or in-person setup, you can activate a local SIM at airport counters or carrier shops in town using your original passport. Keep two practical points in mind:\n\n- **Counter markups & eSIM convenience**: In-person counters may add a SIM/activation fee over base package tariffs, and available packages vary on-site. If your device supports eSIM, buying and installing online before you fly is simpler.\n- **Buying in town**: Carrier shops in Duong Dong and An Thoi also sell and top up physical SIMs with original passport registration. If you need data right after landing, set up an eSIM beforehand or handle activation before heading south.\n\n## 3. Passport registration rules and practical data tips\n\nUnder Vietnamese telecom regulations (**Decree 49**), foreign visitors must register every local SIM or eSIM with a **valid physical original passport** (digital copies are not accepted). Official online eSIMs use digital eKYC (passport scan + selfie), while physical counters scan your original passport in person.\n\n1. **How much data to pick**: For a 3–7 day trip using maps, Grab, and messaging, **2–5 GB/day** or **15–50 GB total** is plenty. Choose 5 GB/day or more if you upload photos and videos frequently on island days.\n2. **Do you need a local voice number?**: Register and verify Grab and Xanh SM with your home number before departure; both apps work normally on a data-only eSIM. Most local tours and restaurants communicate via WhatsApp.\n3. **Test before leaving the counter**: If you buy a physical SIM in person, verify that 4G/5G data loads before walking away. Pair your arrival setup with our [money exchange and ATM guide](/en/news/sunset-town-money-exchange-atm).\n\n## Sources\n\n- Viettel official guide (5G150T, 5G180H plans & Decree 49 physical passport requirement): https://shop.viettel.vn/tin-tuc/chi-tiet/viettel-esim-for-vietnam-daily-5gb-for-30-days-guide/16287392/\n- MobiFone FR10 official plan details (10 days, 50 GB + 70 min domestic): https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr10-FR10\n- MobiFone FR30 official plan details (30 days, 150 GB + 200 min domestic): https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr30-FR30\n- My Phu Quoc [Phu Quoc Airport to Sunset Town Guide](/en/news/phu-quoc-airport-to-sunset-town)\n\nLast verified: 2026-12-08",
+  "faqs_ko": [
+    {
+      "question": "푸꾸옥에서 eSIM과 물리 유심은 어디서 개통할 수 있나요?",
+      "answer": "eSIM은 출국 전 공식 포털이나 온라인 채널에서 미리 구매·설치하는 편이 가장 간편합니다. 물리 유심이 필요하다면 공항이나 시내 통신사 매장에서 여권 원본을 제시하고 개통할 수 있습니다."
+    },
+    {
+      "question": "푸꾸옥에서 많이 쓰는 통신사와 공식 여행자 요금제는 무엇인가요?",
+      "answer": "비엣텔(Viettel)은 30일 일 5GB 5G150T(150,000 VND)와 통화가 포함된 5G180H(180,000 VND, SIM 비용 별도)를 운영하며, 모비폰(MobiFone)은 FR10(10일 50GB+국내 70분, 150,000 VND)과 FR30(30일 150GB+국내 200분, 250,000 VND) 여행자 요금제를 제공합니다."
+    },
+    {
+      "question": "데이터 전용 eSIM으로도 그랩이나 Xanh SM을 쓸 수 있나요?",
+      "answer": "네. 출국 전 한국 전화번호로 그랩과 Xanh SM 앱 회원가입 및 SMS 인증을 마쳐 두면, 현지에서는 데이터 전용 eSIM으로도 정상적으로 차량을 호출할 수 있습니다."
+    },
+    {
+      "question": "베트남 유심·eSIM 개통 시 여권 원본이 꼭 필요한가요?",
+      "answer": "네. 베트남 통신 규정(Decree 49)상 외국인이 현지 통신사 SIM 또는 eSIM을 개통할 때는 유효한 여권 원본 등록(온라인 eKYC 또는 현장 스캔)이 필수이며, 디지털 사본은 인정되지 않습니다."
+    },
+    {
+      "question": "3박 5일 푸꾸옥 여행에 데이터는 얼마나 필요할까요?",
+      "answer": "지도, 그랩 호출, 메신저 중심이라면 일 2~5GB 또는 총 15~50GB 요금제로 충분합니다. 영상 통화나 대용량 업로드를 자주 한다면 일 5GB 이상 상품을 선택하세요."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where can I get an eSIM or physical SIM for Phu Quoc?",
+      "answer": "Buying and installing an eSIM online before departure is the fastest option. If you need a physical SIM, you can activate one with your original passport at airport counters or carrier shops in town."
+    },
+    {
+      "question": "Which carriers and official tourist plans are available in Phu Quoc?",
+      "answer": "Viettel offers 5G150T (30 days, 5 GB/day, 150,000 VND) and 5G180H (30 days, 5 GB/day plus local calls, 180,000 VND; SIM price separate). MobiFone offers FR10 (10 days, 50 GB + 70 min domestic calls, 150,000 VND) and FR30 (30 days, 150 GB + 200 min, 250,000 VND)."
+    },
+    {
+      "question": "Can I use Grab and Xanh SM with a data-only eSIM?",
+      "answer": "Yes. Create and SMS-verify your Grab and Xanh SM accounts with your home number before flying; once in Phu Quoc, both apps run normally over a data-only eSIM."
+    },
+    {
+      "question": "Is a physical passport required to activate a Vietnam SIM or eSIM?",
+      "answer": "Yes. Under Vietnamese law (Decree 49), foreign travelers must register local SIMs and eSIMs with a valid physical original passport—digital copies are not accepted."
+    },
+    {
+      "question": "How much data do I need for a 4- to 5-day Phu Quoc trip?",
+      "answer": "For maps, ride-hailing, and messaging, 2–5 GB per day (or 15–50 GB total) is more than enough. Pick a 5 GB/day plan if you upload heavy video or tether another device."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Viettel Official Guide (5G150T, 5G180H Plans & Decree 49 Passport Rule)",
+      "url": "https://shop.viettel.vn/tin-tuc/chi-tiet/viettel-esim-for-vietnam-daily-5gb-for-30-days-guide/16287392/",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "title": "MobiFone FR10 Official Plan Details",
+      "url": "https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr10-FR10",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "title": "MobiFone FR30 Official Plan Details",
+      "url": "https://5g.mobifone.vn/dich-vu-di-dong/chi-tiet-goi-cuoc/fr30-FR30",
+      "checked_at": "2026-12-08"
+    }
+  ]
+}
