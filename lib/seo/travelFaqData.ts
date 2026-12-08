@@ -1,12 +1,13 @@
 /**
  * 푸꾸옥 여행 FAQ 허브(/faq)와 llms-full.txt 의 단일 출처.
  * 새 문장을 만들지 않고, 이미 게시된 가이드·필러·공연 페이지의 FAQ를 모아 재사용한다.
- * (가이드 원문: data/travel-guides-p1/p2-20261201.json, p3-20261205.json, dec-20261207.json — 가격·시간은 각 답변에 기준일 포함)
+ * (가이드 원문: data/travel-guides-p1/p2-20261201.json, p3-20261205.json, dec-20261207.json, p4-20261208.json — 가격·시간은 각 답변에 기준일 포함)
  */
 import travelGuidesP1 from '@/data/travel-guides-p1-20261201.json'
 import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
 import travelGuidesP3 from '@/data/travel-guides-p3-20261205.json'
 import travelGuidesDec from '@/data/travel-guides-dec-20261207.json'
+import travelGuidesP4 from '@/data/travel-guides-p4-20261208.json'
 import type { Locale } from '@/lib/i18n/config'
 import { getSunsetTownPillar } from '@/lib/seo/sunsetTownPillarData'
 import { getShowsHubCopy, SHOWS_CHECKED_DATE } from '@/lib/showsHubCopy'
@@ -49,6 +50,7 @@ const GUIDES = [
   ...(travelGuidesP2 as GuideJson[]),
   ...(travelGuidesP3 as GuideJson[]),
   ...(travelGuidesDec as GuideJson[]),
+  ...(travelGuidesP4 as GuideJson[]),
 ].filter(
   (g) => g.status === 'published'
 )
@@ -57,11 +59,15 @@ const GUIDES = [
 const GUIDE_ORDER: { slug: string; id: string; en: string; ko: string }[] = [
   { slug: 'phu-quoc-weather-best-time-to-visit', id: 'weather', en: 'Weather & best time to visit', ko: '날씨·여행 시기' },
   { slug: 'phu-quoc-visa-free-entry-rules', id: 'visa', en: 'Visa-free entry', ko: '무비자 입국' },
+  { slug: 'phu-quoc-esim-sim-card', id: 'esim', en: 'eSIM & SIM cards', ko: 'eSIM·유심' },
   { slug: 'phu-quoc-airport-to-sunset-town', id: 'airport', en: 'Airport to Sunset Town', ko: '공항에서 선셋타운 가기' },
+  { slug: 'phu-quoc-grab-taxi-fares-south', id: 'grab-taxi', en: 'Grab & taxi fares', ko: '그랩·택시 요금' },
+  { slug: 'sunset-town-buggy-shuttle', id: 'buggy', en: 'Buggy shuttle', ko: '선셋타운 버기' },
   { slug: 'sunset-town-money-exchange-atm', id: 'money', en: 'Money exchange & ATMs', ko: '환전·ATM' },
   { slug: 'sunset-town-hotels-where-to-stay', id: 'hotels', en: 'Where to stay', ko: '숙소·호텔' },
   { slug: 'kiss-bridge-tickets-opening-hours', id: 'kiss-bridge', en: 'Kiss Bridge', ko: '키스브릿지' },
   { slug: 'hon-thom-cable-car-tickets-hours-2026', id: 'cable-car', en: 'Hon Thom cable car', ko: '혼똔 케이블카' },
+  { slug: 'hon-thom-aquatopia-water-park', id: 'aquatopia', en: 'Aquatopia water park', ko: '아쿠아토피아 워터파크' },
   { slug: 'hon-thom-island-hopping-tour-guide', id: 'island-hopping', en: 'Island hopping tours', ko: '호핑투어' },
   { slug: 'sunset-town-best-restaurants', id: 'restaurants', en: 'Restaurants', ko: '선셋타운 맛집' },
   { slug: 'sunset-town-night-market-vui-fest', id: 'night-market', en: 'Night market', ko: '야시장' },
@@ -69,6 +75,7 @@ const GUIDE_ORDER: { slug: string; id: string; en: string; ko: string }[] = [
   { slug: 'khem-beach-phu-quoc-guide', id: 'khem-beach', en: 'Khem Beach', ko: '켐비치' },
   { slug: 'an-thoi-town-phu-quoc-guide', id: 'an-thoi', en: 'An Thoi town', ko: '안터이 마을' },
   { slug: 'phu-quoc-souvenirs-what-to-buy', id: 'souvenirs', en: 'Souvenirs & shopping', ko: '기념품 쇼핑' },
+  { slug: 'phu-quoc-with-kids', id: 'kids', en: 'Phu Quoc with kids', ko: '아이와 함께' },
   { slug: 'phu-quoc-south-itinerary-3-nights', id: 'itinerary', en: '3-night itinerary', ko: '3박5일 일정' },
   { slug: 'sunset-town-christmas-new-year-countdown-2026', id: 'christmas-countdown-2026', en: 'Christmas & NYE Countdown 2026', ko: '크리스마스·연말 카운트다운 2026' },
 ]
