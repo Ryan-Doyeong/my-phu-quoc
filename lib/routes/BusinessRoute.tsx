@@ -438,7 +438,8 @@ export async function renderBusinessRoute(slug: string, locale: Locale = 'en') {
       b.google_maps_url.match(/place_id=([A-Za-z0-9_-]+)/)
     : null
   const googlePlaceId = b.google_place_id || (placeIdMatch ? placeIdMatch[1] : null)
-  const menuData = loadMenuForPlace(googlePlaceId, locale);
+  // 구글 place_id가 없는 업체는 업체 주소(slug) 키로 등록된 메뉴를 쓴다
+  const menuData = loadMenuForPlace(googlePlaceId, locale) ?? loadMenuForPlace(b.slug, locale);
   const businessDisplayName = displayBusinessName(b, locale)
 
   const isDiningOrFood =
