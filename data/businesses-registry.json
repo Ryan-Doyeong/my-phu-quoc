@@ -11041,7 +11041,9 @@
       "Sa": "07:30-22:45",
       "Su": "07:30-22:45"
     },
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "lat": 10.0297404,
+    "lng": 104.0072693
   },
   {
     "id": "local-sunset-166",
@@ -20819,11 +20821,11 @@
     "id": "local-sunset-307",
     "public_name": "메종 카이저 선셋타운 (Maison Kayser Sunset Town)",
     "name_en": "Maison Kayser Sunset Town",
-    "name_local": "Maison Kayser Phu Quoc",
+    "name_local": "Eric Kayser Vietnam",
     "slug": "maison-kayser-sunset-town",
     "category": "bars",
     "subcategory": "cafe",
-    "google_place_id": "ChIJ51OpPgCVpzER-TzMZtCOk0o",
+    "google_place_id": "ChIJjVDpHgiHCjERTaQVRRrVJ9Y",
     "description_en": "French artisan bakery and breakfast cafe located near Hon Thom Cable Car Station in Sunset Town, serving sourdough breads, butter croissants, tarts, sandwiches, and espresso drinks from early morning.",
     "description_ko": "선셋타운 혼똔 케이블카 탑승장 인근 중앙 광장에 자리한 프랑스 아티장 베이커리 카페입니다. 이른 아침부터 사워도우 바게트와 버터 크루아상, 타르트, 샌드위치 및 커피로 가벼운 조식을 해결하기 좋습니다.",
     "description_zh": "位于日落小镇跨海缆车站旁中央广场的法国手工烘焙咖啡馆，清晨起供应天然酵母法棍、黄油牛角包、法式挞点、三明治与意式咖啡，适合早餐小憩。",
@@ -20832,8 +20834,8 @@
     "description_hi": "सनसेट टाउन में केबल कार स्टेशन के पास स्थित फ़्रेंच आर्टिज़न बेकरी और ब्रेकफ़ास्ट कैफ़े, जहाँ सुबह से ही ताज़ा क्रोसां, ब्रेड, सैंडविच और कॉफ़ी उपलब्ध रहती है।",
     "description_vi": "Tiệm bánh nghệ nhân Pháp và cà phê ăn sáng nằm gần Ga cáp treo Hòn Thơm tại Thị trấn Hoàng Hôn, phục vụ bánh sừng bò bơ Pháp, bánh mì sourdough, bánh ngọt và cà phê từ sáng sớm.",
     "address": "Central Square (Near Cable Car Station), Sunset Town, An Thới, Phú Quốc, Kiên Giang, Vietnam",
-    "google_maps_name": "Maison Kayser Phu Quoc",
-    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJ51OpPgCVpzER-TzMZtCOk0o",
+    "google_maps_name": "Eric Kayser Vietnam",
+    "google_maps_url": "https://www.google.com/maps/place/?q=place_id:ChIJjVDpHgiHCjERTaQVRRrVJ9Y",
     "phone": null,
     "hours": "07:30 - 22:30",
     "website_url": null,
@@ -20841,8 +20843,8 @@
     "status": "published",
     "verification_status": "verified",
     "verification_note": "Validated missing-business audit seed 2026-11-15",
-    "google_rating": 4.6,
-    "google_review_count": 276,
+    "google_rating": 4.3,
+    "google_review_count": 825,
     "gallery_urls": [
       "/covers-photo/maison-kayser-phu-quoc-1.webp",
       "/covers-photo/maison-kayser-phu-quoc-2.webp",
@@ -20856,9 +20858,9 @@
       "Sunset Town"
     ],
     "badges": [],
-    "lat": 10.0300125,
-    "lng": 104.0068281,
-    "rating_check_date": "2026-11-15",
+    "lat": 10.0300448,
+    "lng": 104.0068274,
+    "rating_check_date": "2026-12-09",
     "media_note": "Google Maps",
     "photo_permission": "google_maps_verified",
     "image_credits": [
@@ -20897,7 +20899,8 @@
       "Sa": "07:30-23:00",
       "Su": "07:30-23:00"
     },
-    "listing_checked_at": "2026-12-08"
+    "listing_checked_at": "2026-12-08",
+    "google_review_analysis": null
   },
   {
     "id": "local-sunset-308",
