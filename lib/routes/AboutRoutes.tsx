@@ -14,6 +14,83 @@ import {
 } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 import { SITE_URL } from '@/lib/supabase/config'
+import { SITE_DESK, SITE_DESK_ADDRESS_LINE } from '@/lib/siteAgent'
+import { TRAVEL_TRADE_PATH, travelTradeNavLabel } from '@/lib/travelTradeNav'
+import { getGroupItinerariesCopy, GROUP_ITINERARIES_PATH } from '@/lib/groupItinerariesCopy'
+
+/**
+ * 2026-12-09 B2B 신뢰 요소: 현장 여행 데스크 팀 소개. Ryan 확인 사실만 사용
+ * (The Room Hotel 로비 데스크 매일 08:00~21:00, 현장 직원 영어 응대, 80명 규모 단체 진행 경험, 인원 상한 없이 협의).
+ * DMC·랜드사 표현 금지(국제여행업 허가 없음). 보트·케이블카는 허가 운영사 운행.
+ */
+const ABOUT_DESK: Partial<Record<Locale, { title: string; text: string; points: string[]; hoursLabel: string }>> = {
+  en: {
+    title: 'Our on-site travel desk team',
+    text: 'My Phu Quoc is run together with a travel desk inside Sunset Town. There our team coordinates schedules, confirms bookings and looks after guests on the ground.',
+    points: [
+      'Desk in the lobby of The Room Hotel, Sunset Town, open daily 08:00–21:00',
+      'On-site staff assist guests in English',
+      'Experience coordinating groups of 80 guests; group size is discussed case by case',
+      'Boats, the cable car and shows are run by their licensed operators; we plan around their schedules and confirm them for you',
+    ],
+    hoursLabel: 'Address',
+  },
+  ko: {
+    title: '현장 여행 데스크 팀',
+    text: '마이푸꾸옥은 선셋타운 안의 여행 데스크와 함께 운영합니다. 데스크 팀이 현장에서 일정 조율, 예약 확인, 손님 케어를 직접 맡습니다.',
+    points: [
+      '선셋타운 The Room Hotel 로비 데스크, 매일 08:00~21:00',
+      '현장 직원 영어 응대',
+      '80명 규모 단체 진행 경험, 인원은 단체별로 협의',
+      '보트·케이블카·공연은 각 허가 운영사가 운행하며, 저희는 그 일정에 맞춰 계획하고 확인해 드립니다',
+    ],
+    hoursLabel: '주소',
+  },
+  zh: {
+    title: '我们的现场旅行服务台团队',
+    text: 'My Phu Quoc 与日落小镇内的旅行服务台共同运营。服务台团队在现场负责行程协调、预订确认和游客照顾。',
+    points: [
+      '服务台位于日落小镇 The Room Hotel 大堂，每日 08:00–21:00',
+      '现场工作人员提供英语服务',
+      '有接待80人规模团体的经验，人数按团协商',
+      '船只、缆车和演出由各持证运营方运营，我们按其时间安排行程并为您确认',
+    ],
+    hoursLabel: '地址',
+  },
+  ja: {
+    title: '現地トラベルデスクチーム',
+    text: 'My Phu Quoc はサンセットタウン内のトラベルデスクと共に運営しています。デスクチームが現地で日程調整・予約確認・お客様のケアを担当します。',
+    points: [
+      'サンセットタウン The Room Hotel ロビーのデスク、毎日 08:00〜21:00',
+      '現地スタッフは英語で対応',
+      '80名規模の団体対応経験あり、人数は団体ごとにご相談',
+      'ボート・ロープウェイ・ショーは各認可運営会社が運行し、私たちはその時間に合わせて計画・確認します',
+    ],
+    hoursLabel: '住所',
+  },
+  ru: {
+    title: 'Наша туристическая стойка на месте',
+    text: 'My Phu Quoc работает вместе с туристической стойкой в Сансет-Тауне. Команда стойки на месте согласует программы, подтверждает бронирования и заботится о гостях.',
+    points: [
+      'Стойка в лобби The Room Hotel, Сансет-Таун, ежедневно 08:00–21:00',
+      'Персонал на месте общается с гостями на английском',
+      'Опыт работы с группами численностью 80 гостей; размер группы обсуждается индивидуально',
+      'Лодки, канатную дорогу и шоу обслуживают лицензированные операторы; мы планируем по их расписанию и подтверждаем его для вас',
+    ],
+    hoursLabel: 'Адрес',
+  },
+  hi: {
+    title: 'हमारी ऑन-साइट ट्रैवल डेस्क टीम',
+    text: 'My Phu Quoc सनसेट टाउन के अंदर एक ट्रैवल डेस्क के साथ मिलकर चलता है। डेस्क टीम मौके पर शेड्यूल तालमेल, बुकिंग पुष्टि और मेहमानों की देखभाल करती है।',
+    points: [
+      'सनसेट टाउन में The Room Hotel लॉबी डेस्क, रोज़ 08:00–21:00',
+      'ऑन-साइट स्टाफ अंग्रेज़ी में सहायता करता है',
+      '80 मेहमानों के ग्रुप का अनुभव; ग्रुप का आकार हर मामले में तय होता है',
+      'नाव, केबल कार और शो लाइसेंसधारी ऑपरेटर चलाते हैं; हम उनके समय के अनुसार योजना बनाकर पुष्टि करते हैं',
+    ],
+    hoursLabel: 'पता',
+  },
+}
 
 const ABOUT_CONTENT: Record<
   Locale,
@@ -328,6 +405,35 @@ export function renderAboutRoute(locale: Locale = 'en') {
           </div>
         </section>
 
+        {(() => {
+          const desk = ABOUT_DESK[locale] || ABOUT_DESK.en!
+          return (
+            <section className="aboutSection" id="travel-desk">
+              <h2>{desk.title}</h2>
+              <p className="aboutNoticeText">{desk.text}</p>
+              <ul className="aboutDeskList">
+                {desk.points.map((pt) => (
+                  <li key={pt}>{pt}</li>
+                ))}
+              </ul>
+              <p className="aboutNoticeText">
+                <strong>{desk.hoursLabel}:</strong> {SITE_DESK_ADDRESS_LINE}{' '}
+                <a href={SITE_DESK.mapsUrl} target="_blank" rel="noopener noreferrer">
+                  Google Maps
+                </a>
+              </p>
+              <div className="contactActionRow">
+                <Link href={localePath(locale, TRAVEL_TRADE_PATH)} className="partnerButton">
+                  {travelTradeNavLabel(locale)}
+                </Link>
+                <Link href={localePath(locale, GROUP_ITINERARIES_PATH)} className="partnerButton">
+                  {getGroupItinerariesCopy(locale).breadcrumb}
+                </Link>
+              </div>
+            </section>
+          )
+        })()}
+
         <section className="aboutSection calloutSection">
           <h2>{content.principlesTitle}</h2>
           <div className="calloutBox">
@@ -363,6 +469,11 @@ export function renderAboutRoute(locale: Locale = 'en') {
           min-height: 100vh;
           background: var(--site-bg, #f3f8f7);
           color: var(--ink, #12333b);
+        }
+        .aboutDeskList {
+          margin: 12px 0 16px;
+          padding-left: 20px;
+          line-height: 1.7;
         }
         .aboutContainer {
           max-width: 860px;

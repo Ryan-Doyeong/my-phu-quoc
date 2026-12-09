@@ -31,6 +31,7 @@ const STATIC_PATH_LASTMOD: Record<string, Date> = {
   '/map': new Date('2026-11-15T00:00:00Z'),
   '/emergency': new Date('2026-12-01T00:00:00Z'),
   '/travel-agency-partners': new Date('2026-12-09T00:00:00Z'),
+  '/travel-agency-partners/group-itineraries': new Date('2026-12-09T00:00:00Z'),
   '/activities': new Date('2026-11-19T00:00:00Z'),
   '/news': new Date('2026-11-16T00:00:00Z'),
   '/events': new Date('2026-11-19T00:00:00Z'),
@@ -50,6 +51,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/map',
     '/emergency',
     '/travel-agency-partners',
+    '/travel-agency-partners/group-itineraries',
     ...DIRECTORY_CATEGORY_KEYS.filter((key) => key !== 'hotels' && getCategoryPublishedCount(key) > 0).map((key) =>
       key === 'activities' ? '/activities' : `/directory/${key}`
     ),

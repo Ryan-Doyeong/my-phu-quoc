@@ -5,11 +5,13 @@ import { getDictionary } from '@/lib/i18n/dictionaries'
 import { SITE_CONTACT, SITE_DESK, SITE_DESK_ADDRESS_LINE } from '@/lib/siteAgent'
 import { CONTACT_CONFIG } from '@/lib/contactConfig'
 import { getTravelTradeCopy } from '@/lib/travelTradeCopy'
+import { getGroupItinerariesCopy, GROUP_ITINERARIES_PATH } from '@/lib/groupItinerariesCopy'
 import styles from './TravelTradePartnersPage.module.css'
 
 /** 해외 여행사·랜드사 파트너 모집 (B2B) 랜딩 — /travel-agency-partners */
 export function TravelTradePartnersPage({ locale = 'en' }: { locale?: Locale }) {
   const c = getTravelTradeCopy(locale)
+  const g = getGroupItinerariesCopy(locale)
   const dict = getDictionary(locale)
   const mailHref = `mailto:${SITE_CONTACT.email}?subject=${encodeURIComponent(c.emailSubject)}&body=${encodeURIComponent(c.emailBody)}`
   const waHref = `${CONTACT_CONFIG.whatsappUrl}?text=${encodeURIComponent(c.whatsappPrefill)}`
@@ -97,6 +99,16 @@ export function TravelTradePartnersPage({ locale = 'en' }: { locale?: Locale }) 
                 </li>
               ))}
             </ol>
+          </section>
+
+          <section className={`${styles.section} ${styles.card}`}>
+            <h2 className={styles.h2}>{g.breadcrumb}</h2>
+            <p className={styles.p}>{g.metaDesc}</p>
+            <div className={styles.ctaRow}>
+              <Link className={styles.ctaSecondaryDark} href={localePath(locale, GROUP_ITINERARIES_PATH)}>
+                {g.tocTitle} →
+              </Link>
+            </div>
           </section>
 
           <section className={`${styles.section} ${styles.deskCard}`}>

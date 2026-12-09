@@ -65,6 +65,7 @@ export const KEY_PAGES: { path: string; title: string; description: string }[] =
   { path: '/news', title: 'News', description: 'Phu Quoc news' },
   { path: '/events', title: 'Events', description: 'Sunset Town events and shows' },
   { path: '/travel-agency-partners', title: 'Travel agency partners (B2B)', description: 'For travel agencies and tour operators: group schedules in Phu Quoc, itemised VND quotes, on-site care from our Sunset Town travel desk' },
+  { path: '/travel-agency-partners/group-itineraries', title: 'Group itineraries for travel agencies', description: 'Sample Phu Quoc group programs (3N4D South, 4N5D South + North, Sunset Town incentive evening) timed around cable car breaks, show closures and transfer times' },
   { path: '/about', title: 'About', description: 'About My Phu Quoc, editorial principles' },
   { path: '/contact', title: 'Contact', description: 'Email, phone and WhatsApp' },
   { path: '/terms', title: 'Terms & disclaimer', description: 'Terms of use and booking disclaimer' },
@@ -82,6 +83,7 @@ export const KOREAN_KEY_PAGES: { path: string; title: string; description: strin
   { path: '/ko/map', title: '선셋타운 지도', description: '키스브릿지·시계탑·케이블카역 등 선셋타운 12대 명소 인터랙티브 지도' },
   { path: '/ko/emergency', title: '병원·약국·응급 안내', description: '선셋타운·안터이 병원·의원·약국 위치와 베트남 응급 연락처 안내' },
   { path: '/ko/travel-agency-partners', title: '해외 여행사 파트너 모집', description: '해외 여행사·랜드사 대상 푸꾸옥 단체 일정 조율, 항목별 VND 견적, 선셋타운 여행 데스크의 현지 케어' },
+  { path: '/ko/travel-agency-partners/group-itineraries', title: '여행사용 단체 일정 예시', description: '푸꾸옥 남부 3박4일·남부+북부 4박5일·선셋타운 인센티브 저녁 프로그램, 케이블카·공연 휴무·이동 시간 반영' },
   { path: '/ko/news', title: '푸꾸옥 뉴스·가이드', description: '푸꾸옥 현지 뉴스·생활 가이드·최신 소식' },
 ]
 
