@@ -9,6 +9,8 @@ import type { Locale } from '@/lib/i18n/config'
  * - 마이푸꾸옥이 The Room Hotel 로비 여행 데스크에서 직접 일정 조율·예약 확인·현장 케어를 한다는 점을 쓴다
  *   (구글 비즈니스 프로필: 고객 대면 서비스 업체). 단순 '업체 연결/중개'로 읽히는 표현은 쓰지 않는다.
  * - 보트·케이블카처럼 다른 운영사가 운행하는 상품은 그 사실을 밝힌다(이용약관 3항과 일치).
+ * - 2026-12-09 Ryan 확인: 인원 제한 없이 협의(80명 단체 진행 경험), 직원 소통 영어, 파트너 조건 단체별 협의,
+ *   국제여행업 허가 없음 → 'DMC·랜드사·ground handling' 등 자기 소개 표현 금지(대상 표현으로만 사용), 문의 경로 확정.
  * - ko/en 원문 작성, zh/ja/ru/hi 는 Claude 번역(원어민 미검수).
  */
 export { TRAVEL_TRADE_PATH } from '@/lib/travelTradeNav'
@@ -53,7 +55,7 @@ export interface TravelTradeCopy {
 }
 
 const en: TravelTradeCopy = {
-  metaTitle: 'Phu Quoc Group Tour Partner for Travel Agencies – Sunset Town Ground Support | My Phu Quoc',
+  metaTitle: 'Phu Quoc Group Tour Partner for Travel Agencies – Sunset Town On-site Care | My Phu Quoc',
   metaDesc:
     'Travel agencies and tour operators: we plan group schedules in Phu Quoc, quote itemised VND prices with no hidden fees, and look after your guests from our Sunset Town desk.',
   navLabel: 'Travel agency partners',
@@ -75,17 +77,17 @@ const en: TravelTradeCopy = {
     {
       title: 'A schedule built for groups',
       body:
-        'We plan each day around what really decides a Phu Quoc itinerary: flight times, the evening shows and fireworks in Sunset Town, Hon Thom cable car hours and sea conditions for boat trips. Large groups move between stops without long waits, and we rework the plan on the spot if the weather changes.',
+        'We plan each day around what really decides a Phu Quoc itinerary: flight times, the evening shows and fireworks in Sunset Town, Hon Thom cable car hours and sea conditions for boat trips. Large groups move between stops without long waits, and we rework the plan on the spot if the weather changes. Groups of any size are welcome: we have looked after groups of 80 guests, and arrangements are agreed according to group size.',
     },
     {
       title: 'Fair, itemised prices',
       body:
-        'You receive a written group quote in Vietnamese dong (VND), item by item, before anything is confirmed. Our public rates for buggies, cars and yachts are already listed on this site, and there are no extra charges on the ground beyond the agreed quote.',
+        'You receive a written group quote in Vietnamese dong (VND), item by item, before anything is confirmed. Our public rates for buggies, cars and yachts are already listed on this site, and there are no extra charges on the ground beyond the agreed quote. Partner terms for your agency are agreed with you per group.',
     },
     {
       title: 'Local staff who look after your guests',
       body:
-        'Our own team at the My Phu Quoc Travel Desk handles the group in Phu Quoc: meeting arrivals, checking pick-up times, keeping the day on schedule and solving problems in person. The desk is open every day from 08:00 to 21:00.',
+        'Our own team at the My Phu Quoc Travel Desk handles the group in Phu Quoc: meeting arrivals, checking pick-up times, keeping the day on schedule and solving problems in person. Our team speaks English with agencies and tour leaders. The desk is open every day from 08:00 to 21:00.',
     },
     {
       title: 'One contact from quote to departure',
@@ -130,11 +132,15 @@ const en: TravelTradeCopy = {
     },
     {
       q: 'How are group prices quoted?',
-      a: 'Each group gets a written quote in Vietnamese dong (VND), itemised service by service, before confirmation. Nothing is charged on the ground beyond the agreed quote.',
+      a: 'Each group gets a written quote in Vietnamese dong (VND), itemised service by service, before confirmation. Nothing is charged on the ground beyond the agreed quote. Partner terms for your agency are agreed with you per group.',
+    },
+    {
+      q: 'How large a group can you look after?',
+      a: 'Groups of any size are welcome. We have looked after groups of 80 guests. Vehicles, rooms, meals and terms are arranged and agreed according to the size of each group.',
     },
     {
       q: 'Who looks after the group during the stay?',
-      a: 'The My Phu Quoc team at our travel desk in the lobby of The Room Hotel, 65 Đường Venice, Sunset Town. The desk is open every day from 08:00 to 21:00.',
+      a: 'The My Phu Quoc team at our travel desk in the lobby of The Room Hotel, 65 Đường Venice, Sunset Town. Our team speaks English, and the desk is open every day from 08:00 to 21:00.',
     },
     {
       q: 'How do we start?',
@@ -150,7 +156,7 @@ const en: TravelTradeCopy = {
     'Agency name:\nCountry:\nTravel dates:\nGroup size:\nGuests’ nationality / language:\nHotel needs:\nBudget range:\nOther requests:\n',
   whatsappPrefill: 'Hello My Phu Quoc! We are a travel agency and would like a group tour quote for Phu Quoc. Dates / group size: ',
   serviceName: 'Phu Quoc group tour planning and on-site care for travel agencies',
-  serviceType: 'Group tour planning and ground handling',
+  serviceType: 'Group tour planning and on-site guest care',
 }
 
 const ko: TravelTradeCopy = {
@@ -176,17 +182,17 @@ const ko: TravelTradeCopy = {
     {
       title: '단체에 맞춘 최적의 일정',
       body:
-        '항공 시간, 선셋타운 저녁 공연과 불꽃쇼 시간, 혼똠섬 케이블카 운영 시간, 보트 투어를 좌우하는 바다 상황까지 푸꾸옥 일정을 실제로 결정하는 요소에 맞춰 하루하루를 짭니다. 인원이 많아도 대기 시간을 줄여 움직이고, 날씨가 바뀌면 현장에서 바로 일정을 다시 조정합니다.',
+        '항공 시간, 선셋타운 저녁 공연과 불꽃쇼 시간, 혼똠섬 케이블카 운영 시간, 보트 투어를 좌우하는 바다 상황까지 푸꾸옥 일정을 실제로 결정하는 요소에 맞춰 하루하루를 짭니다. 인원이 많아도 대기 시간을 줄여 움직이고, 날씨가 바뀌면 현장에서 바로 일정을 다시 조정합니다. 인원 제한 없이 상담 가능하며 80명 단체도 진행한 경험이 있습니다. 진행 조건은 인원에 따라 협의합니다.',
     },
     {
       title: '합리적이고 투명한 가격',
       body:
-        '확정 전에 베트남 동(VND) 기준 항목별 단체 견적서를 서면으로 드립니다. 버기·차량·요트 일반 요금은 이미 사이트에 공개되어 있고, 합의한 견적 외에 현장에서 추가로 받는 비용은 없습니다.',
+        '확정 전에 베트남 동(VND) 기준 항목별 단체 견적서를 서면으로 드립니다. 버기·차량·요트 일반 요금은 이미 사이트에 공개되어 있고, 합의한 견적 외에 현장에서 추가로 받는 비용은 없습니다. 여행사 파트너 조건은 단체별로 협의해 정합니다.',
     },
     {
       title: '현지 전문 인력의 직접 케어',
       body:
-        '마이푸꾸옥 여행 데스크의 저희 팀이 푸꾸옥 현지에서 단체를 직접 챙깁니다. 도착 마중, 픽업 시간 확인, 일정 진행, 현장 문제 해결까지 직접 맡습니다. 데스크는 매일 08:00~21:00 운영합니다.',
+        '마이푸꾸옥 여행 데스크의 저희 팀이 푸꾸옥 현지에서 단체를 직접 챙깁니다. 도착 마중, 픽업 시간 확인, 일정 진행, 현장 문제 해결까지 직접 맡습니다. 여행사·인솔자와는 영어로 소통합니다. 데스크는 매일 08:00~21:00 운영합니다.',
     },
     {
       title: '견적부터 출국까지 한 창구',
@@ -231,11 +237,15 @@ const ko: TravelTradeCopy = {
     },
     {
       q: '단체 가격은 어떻게 안내하나요?',
-      a: '단체마다 확정 전에 베트남 동(VND) 기준 항목별 견적서를 서면으로 드립니다. 합의한 견적 외에 현장에서 추가로 받는 비용은 없습니다.',
+      a: '단체마다 확정 전에 베트남 동(VND) 기준 항목별 견적서를 서면으로 드립니다. 합의한 견적 외에 현장에서 추가로 받는 비용은 없습니다. 여행사 파트너 조건은 단체별로 협의해 정합니다.',
+    },
+    {
+      q: '몇 명까지 진행할 수 있나요?',
+      a: '인원이 많아도 진행할 수 있으며, 80명 단체를 진행한 경험이 있습니다. 차량·객실·식사와 조건은 단체 인원에 맞춰 협의해 준비합니다.',
     },
     {
       q: '체류 중에는 누가 단체를 챙기나요?',
-      a: '선셋타운 65 Đường Venice, The Room Hotel 로비에 있는 마이푸꾸옥 여행 데스크 팀이 직접 챙깁니다. 데스크는 매일 08:00~21:00 운영합니다.',
+      a: '선셋타운 65 Đường Venice, The Room Hotel 로비에 있는 마이푸꾸옥 여행 데스크 팀이 직접 챙깁니다. 소통은 영어로 하며, 데스크는 매일 08:00~21:00 운영합니다.',
     },
     {
       q: '어떻게 시작하면 되나요?',
@@ -254,7 +264,7 @@ const ko: TravelTradeCopy = {
 }
 
 const zh: TravelTradeCopy = {
-  metaTitle: '富国岛团队游合作伙伴招募 – 日落小镇当地接待与行程安排 | My Phu Quoc',
+  metaTitle: '富国岛团队游合作伙伴招募 – 日落小镇行程安排与现场照顾 | My Phu Quoc',
   metaDesc:
     '诚邀海外旅行社与地接社合作：为团队定制富国岛行程，按项目列明越南盾报价、无隐藏费用，由日落小镇服务台的本地团队全程照顾客人。',
   navLabel: '旅行社合作伙伴',
@@ -276,17 +286,17 @@ const zh: TravelTradeCopy = {
     {
       title: '为团队优化的行程',
       body:
-        '我们根据真正决定富国岛行程的因素来安排每一天：航班时间、日落小镇晚间演出与烟花时间、香岛缆车运营时间，以及影响出海的海况。人数再多也能减少等待，天气变化时现场即时调整。',
+        '我们根据真正决定富国岛行程的因素来安排每一天：航班时间、日落小镇晚间演出与烟花时间、香岛缆车运营时间，以及影响出海的海况。人数再多也能减少等待，天气变化时现场即时调整。不限团队规模，我们曾接待过 80 人的团队，具体安排根据人数协商。',
     },
     {
       title: '合理透明的价格',
       body:
-        '确认之前，我们会提供以越南盾（VND）计价、逐项列明的书面团队报价。观光车、包车和游艇的公开价格已在本网站列出，除约定报价外现场不收取任何额外费用。',
+        '确认之前，我们会提供以越南盾（VND）计价、逐项列明的书面团队报价。观光车、包车和游艇的公开价格已在本网站列出，除约定报价外现场不收取任何额外费用。旅行社合作条件按团队逐一协商确定。',
     },
     {
       title: '本地专业团队亲自照顾',
       body:
-        'My Phu Quoc 旅游服务台的团队在富国岛亲自照顾团队：接机、核对接送时间、掌控当天进度并现场解决问题。服务台每天 08:00–21:00 开放。',
+        'My Phu Quoc 旅游服务台的团队在富国岛亲自照顾团队：接机、核对接送时间、掌控当天进度并现场解决问题。我们的团队使用英语与旅行社和领队沟通。服务台每天 08:00–21:00 开放。',
     },
     {
       title: '从报价到离岛一个窗口',
@@ -330,11 +340,15 @@ const zh: TravelTradeCopy = {
     },
     {
       q: '团队价格如何报价？',
-      a: '每个团队在确认前都会收到以越南盾（VND）计价、逐项列明的书面报价。除约定报价外，现场不收取任何额外费用。',
+      a: '每个团队在确认前都会收到以越南盾（VND）计价、逐项列明的书面报价。除约定报价外，现场不收取任何额外费用。旅行社合作条件按团队逐一协商确定。',
+    },
+    {
+      q: '最多可以接待多少人的团队？',
+      a: '人数多也可以接待，我们曾接待过 80 人的团队。车辆、客房、餐食及合作条件根据团队人数协商安排。',
     },
     {
       q: '停留期间由谁照顾团队？',
-      a: '由位于日落小镇 65 Đường Venice、The Room Hotel 大堂的 My Phu Quoc 旅游服务台团队亲自照顾。服务台每天 08:00–21:00 开放。',
+      a: '由位于日落小镇 65 Đường Venice、The Room Hotel 大堂的 My Phu Quoc 旅游服务台团队亲自照顾。团队使用英语沟通，服务台每天 08:00–21:00 开放。',
     },
     {
       q: '如何开始合作？',
@@ -349,7 +363,7 @@ const zh: TravelTradeCopy = {
   emailBody: '旅行社名称：\n国家：\n出行日期：\n人数：\n客人国籍/语言：\n酒店要求：\n预算范围：\n其他需求：\n',
   whatsappPrefill: '您好 My Phu Quoc！我们是旅行社，想咨询富国岛团队行程报价。日期 / 人数：',
   serviceName: '面向旅行社的富国岛团队行程安排与当地照顾',
-  serviceType: '团队游行程安排与地接服务',
+  serviceType: '团队游行程安排与现场照顾',
 }
 
 const ja: TravelTradeCopy = {
@@ -375,17 +389,17 @@ const ja: TravelTradeCopy = {
     {
       title: '団体向けに最適化した日程',
       body:
-        'フライト時刻、サンセットタウンの夜のショーと花火の時間、ホントム島ロープウェイの運行時間、ボートツアーを左右する海況など、フーコックの日程を実際に決める要素に合わせて一日ずつ組み立てます。大人数でも待ち時間を減らし、天候が変われば現地ですぐに組み直します。',
+        'フライト時刻、サンセットタウンの夜のショーと花火の時間、ホントム島ロープウェイの運行時間、ボートツアーを左右する海況など、フーコックの日程を実際に決める要素に合わせて一日ずつ組み立てます。大人数でも待ち時間を減らし、天候が変われば現地ですぐに組み直します。人数の多い団体も対応可能で、80名の団体を担当した実績があります。条件は人数に応じてご相談します。',
     },
     {
       title: '適正で明確な料金',
       body:
-        '確定前に、ベトナムドン（VND）建てで項目ごとに記載した書面の団体見積りをお送りします。バギー・車両・ヨットの一般料金は本サイトで公開しており、合意した見積り以外に現地で追加料金をいただくことはありません。',
+        '確定前に、ベトナムドン（VND）建てで項目ごとに記載した書面の団体見積りをお送りします。バギー・車両・ヨットの一般料金は本サイトで公開しており、合意した見積り以外に現地で追加料金をいただくことはありません。旅行会社様とのパートナー条件は団体ごとにご相談のうえ決めます。',
     },
     {
       title: '現地スタッフによる直接ケア',
       body:
-        'My Phu Quoc 旅行デスクのチームがフーコックで団体を直接お世話します。到着時のお出迎え、送迎時間の確認、当日の進行、現地でのトラブル対応まで担当します。デスクは毎日 08:00～21:00 に営業しています。',
+        'My Phu Quoc 旅行デスクのチームがフーコックで団体を直接お世話します。到着時のお出迎え、送迎時間の確認、当日の進行、現地でのトラブル対応まで担当します。旅行会社様・添乗員様とは英語でやり取りします。デスクは毎日 08:00～21:00 に営業しています。',
     },
     {
       title: '見積りから出発まで一つの窓口',
@@ -430,11 +444,15 @@ const ja: TravelTradeCopy = {
     },
     {
       q: '団体料金はどのように案内されますか？',
-      a: '団体ごとに、確定前にベトナムドン（VND）建てで項目別に記載した書面の見積りをお送りします。合意した見積り以外に現地で追加料金をいただくことはありません。',
+      a: '団体ごとに、確定前にベトナムドン（VND）建てで項目別に記載した書面の見積りをお送りします。合意した見積り以外に現地で追加料金をいただくことはありません。旅行会社様とのパートナー条件は団体ごとにご相談のうえ決めます。',
+    },
+    {
+      q: '何名まで対応できますか？',
+      a: '人数が多くても対応可能で、80名の団体を担当した実績があります。車両・客室・食事と条件は団体の人数に合わせてご相談のうえ手配します。',
     },
     {
       q: '滞在中は誰が団体をお世話しますか？',
-      a: 'サンセットタウン 65 Đường Venice、The Room Hotel ロビーにある My Phu Quoc 旅行デスクのチームが直接お世話します。デスクは毎日 08:00～21:00 に営業しています。',
+      a: 'サンセットタウン 65 Đường Venice、The Room Hotel ロビーにある My Phu Quoc 旅行デスクのチームが直接お世話します。やり取りは英語で行い、デスクは毎日 08:00～21:00 に営業しています。',
     },
     {
       q: 'どのように始めればよいですか？',
@@ -453,7 +471,7 @@ const ja: TravelTradeCopy = {
 }
 
 const ru: TravelTradeCopy = {
-  metaTitle: 'Партнёрство для турагентств: групповые туры на Фукуок – приём в Сансет Тауне | My Phu Quoc',
+  metaTitle: 'Партнёрство для турагентств: групповые туры на Фукуок – забота о группе в Сансет Тауне | My Phu Quoc',
   metaDesc:
     'Турагентствам и туроператорам: составим программу для группы на Фукуоке, дадим смету в VND по пунктам без скрытых платежей и сами позаботимся о гостях на месте.',
   navLabel: 'Партнёрам-турагентствам',
@@ -475,17 +493,17 @@ const ru: TravelTradeCopy = {
     {
       title: 'Расписание, удобное для группы',
       body:
-        'Мы строим каждый день вокруг того, что действительно определяет программу на Фукуоке: время рейсов, вечерние шоу и салют в Сансет Тауне, часы работы канатной дороги на Хон Тхом и состояние моря для морских прогулок. Даже большая группа перемещается без долгих ожиданий, а при смене погоды мы сразу перестраиваем план на месте.',
+        'Мы строим каждый день вокруг того, что действительно определяет программу на Фукуоке: время рейсов, вечерние шоу и салют в Сансет Тауне, часы работы канатной дороги на Хон Тхом и состояние моря для морских прогулок. Даже большая группа перемещается без долгих ожиданий, а при смене погоды мы сразу перестраиваем план на месте. Мы принимаем группы любого размера и уже работали с группой из 80 человек; условия согласуются в зависимости от численности.',
     },
     {
       title: 'Честные цены по пунктам',
       body:
-        'До подтверждения вы получаете письменную смету для группы во вьетнамских донгах (VND) с разбивкой по услугам. Наши обычные тарифы на багги, автомобили и яхты уже опубликованы на сайте, а сверх согласованной сметы на месте ничего не взимается.',
+        'До подтверждения вы получаете письменную смету для группы во вьетнамских донгах (VND) с разбивкой по услугам. Наши обычные тарифы на багги, автомобили и яхты уже опубликованы на сайте, а сверх согласованной сметы на месте ничего не взимается. Условия партнёрства для агентства согласуются отдельно для каждой группы.',
     },
     {
       title: 'Местная команда заботится о гостях',
       body:
-        'Наша команда со стойки My Phu Quoc Travel Desk сама работает с группой на Фукуоке: встречает гостей, сверяет время трансферов, следит за программой дня и решает вопросы на месте. Стойка открыта ежедневно с 08:00 до 21:00.',
+        'Наша команда со стойки My Phu Quoc Travel Desk сама работает с группой на Фукуоке: встречает гостей, сверяет время трансферов, следит за программой дня и решает вопросы на месте. С агентствами и руководителями групп мы общаемся на английском. Стойка открыта ежедневно с 08:00 до 21:00.',
     },
     {
       title: 'Один контакт от сметы до вылета',
@@ -530,11 +548,15 @@ const ru: TravelTradeCopy = {
     },
     {
       q: 'Как рассчитывается цена для группы?',
-      a: 'Каждая группа до подтверждения получает письменную смету во вьетнамских донгах (VND) с разбивкой по услугам. Сверх согласованной сметы на месте ничего не взимается.',
+      a: 'Каждая группа до подтверждения получает письменную смету во вьетнамских донгах (VND) с разбивкой по услугам. Сверх согласованной сметы на месте ничего не взимается. Условия партнёрства для агентства согласуются отдельно для каждой группы.',
+    },
+    {
+      q: 'Группу какого размера вы можете принять?',
+      a: 'Мы работаем и с большими группами и уже принимали группу из 80 человек. Транспорт, номера, питание и условия согласуются в зависимости от численности группы.',
     },
     {
       q: 'Кто заботится о группе во время пребывания?',
-      a: 'Команда туристической стойки My Phu Quoc в лобби отеля The Room Hotel, 65 Đường Venice, Сансет Таун. Стойка открыта ежедневно с 08:00 до 21:00.',
+      a: 'Команда туристической стойки My Phu Quoc в лобби отеля The Room Hotel, 65 Đường Venice, Сансет Таун. Команда общается на английском, стойка открыта ежедневно с 08:00 до 21:00.',
     },
     {
       q: 'С чего начать?',
@@ -550,11 +572,11 @@ const ru: TravelTradeCopy = {
     'Название агентства:\nСтрана:\nДаты поездки:\nРазмер группы:\nГражданство / язык гостей:\nТребования к отелю:\nБюджет:\nДругие пожелания:\n',
   whatsappPrefill: 'Здравствуйте, My Phu Quoc! Мы турагентство и хотим получить смету на групповой тур на Фукуок. Даты / размер группы: ',
   serviceName: 'Организация групповых программ на Фукуоке и сопровождение на месте для турагентств',
-  serviceType: 'Организация групповых туров и приём на месте',
+  serviceType: 'Организация групповых программ и забота о гостях на месте',
 }
 
 const hi: TravelTradeCopy = {
-  metaTitle: 'ट्रैवल एजेंसियों के लिए फू क्वोक ग्रुप टूर पार्टनर – सनसेट टाउन ग्राउंड सपोर्ट | My Phu Quoc',
+  metaTitle: 'ट्रैवल एजेंसियों के लिए फू क्वोक ग्रुप टूर पार्टनर – सनसेट टाउन ऑन-साइट देखभाल | My Phu Quoc',
   metaDesc:
     'ट्रैवल एजेंसियों और टूर ऑपरेटरों के लिए: फू क्वोक में ग्रुप का कार्यक्रम, VND में मदवार कोटेशन बिना छिपे शुल्क, और सनसेट टाउन डेस्क से हमारी टीम द्वारा मेहमानों की सीधी देखभाल।',
   navLabel: 'ट्रैवल एजेंसी पार्टनर',
@@ -576,17 +598,17 @@ const hi: TravelTradeCopy = {
     {
       title: 'ग्रुप के लिए सबसे अच्छा शेड्यूल',
       body:
-        'हम हर दिन की योजना उन बातों के आधार पर बनाते हैं जो फू क्वोक का कार्यक्रम सच में तय करती हैं: फ़्लाइट का समय, सनसेट टाउन के शाम के शो और आतिशबाज़ी का समय, होन थॉम केबल कार के घंटे और बोट ट्रिप के लिए समुद्र की स्थिति। बड़ा ग्रुप भी बिना लंबे इंतज़ार के आगे बढ़ता है, और मौसम बदलने पर हम मौके पर ही योजना बदल देते हैं।',
+        'हम हर दिन की योजना उन बातों के आधार पर बनाते हैं जो फू क्वोक का कार्यक्रम सच में तय करती हैं: फ़्लाइट का समय, सनसेट टाउन के शाम के शो और आतिशबाज़ी का समय, होन थॉम केबल कार के घंटे और बोट ट्रिप के लिए समुद्र की स्थिति। बड़ा ग्रुप भी बिना लंबे इंतज़ार के आगे बढ़ता है, और मौसम बदलने पर हम मौके पर ही योजना बदल देते हैं। किसी भी आकार के ग्रुप का स्वागत है: हम 80 मेहमानों के ग्रुप की देखभाल कर चुके हैं, और व्यवस्था ग्रुप के आकार के अनुसार तय होती है।',
     },
     {
       title: 'उचित और मदवार कीमतें',
       body:
-        'पुष्टि से पहले आपको वियतनामी डोंग (VND) में हर सेवा का अलग-अलग लिखित ग्रुप कोटेशन मिलता है। बग्गी, कार और यॉट के हमारे सामान्य रेट इस साइट पर पहले से दिए हैं, और तय कोटेशन के अलावा मौके पर कोई अतिरिक्त शुल्क नहीं लिया जाता।',
+        'पुष्टि से पहले आपको वियतनामी डोंग (VND) में हर सेवा का अलग-अलग लिखित ग्रुप कोटेशन मिलता है। बग्गी, कार और यॉट के हमारे सामान्य रेट इस साइट पर पहले से दिए हैं, और तय कोटेशन के अलावा मौके पर कोई अतिरिक्त शुल्क नहीं लिया जाता। एजेंसी के साथ साझेदारी की शर्तें हर ग्रुप के लिए आपसी सहमति से तय होती हैं।',
     },
     {
       title: 'स्थानीय टीम खुद देखभाल करती है',
       body:
-        'My Phu Quoc Travel Desk की हमारी अपनी टीम फू क्वोक में ग्रुप को संभालती है: आगमन पर स्वागत, पिक-अप समय की जाँच, दिन का कार्यक्रम समय पर चलाना और मौके पर समस्याएँ सुलझाना। डेस्क रोज़ 08:00 से 21:00 तक खुला रहता है।',
+        'My Phu Quoc Travel Desk की हमारी अपनी टीम फू क्वोक में ग्रुप को संभालती है: आगमन पर स्वागत, पिक-अप समय की जाँच, दिन का कार्यक्रम समय पर चलाना और मौके पर समस्याएँ सुलझाना। एजेंसियों और टूर लीडरों से हमारी टीम अंग्रेज़ी में बात करती है। डेस्क रोज़ 08:00 से 21:00 तक खुला रहता है।',
     },
     {
       title: 'कोटेशन से विदाई तक एक ही संपर्क',
@@ -631,11 +653,15 @@ const hi: TravelTradeCopy = {
     },
     {
       q: 'ग्रुप की कीमत कैसे बताई जाती है?',
-      a: 'हर ग्रुप को पुष्टि से पहले वियतनामी डोंग (VND) में सेवा-वार लिखित कोटेशन मिलता है। तय कोटेशन के अलावा मौके पर कोई शुल्क नहीं लिया जाता।',
+      a: 'हर ग्रुप को पुष्टि से पहले वियतनामी डोंग (VND) में सेवा-वार लिखित कोटेशन मिलता है। तय कोटेशन के अलावा मौके पर कोई शुल्क नहीं लिया जाता। एजेंसी के साथ साझेदारी की शर्तें हर ग्रुप के लिए आपसी सहमति से तय होती हैं।',
+    },
+    {
+      q: 'आप कितने बड़े ग्रुप की देखभाल कर सकते हैं?',
+      a: 'बड़े ग्रुप भी संभव हैं; हम 80 मेहमानों के ग्रुप की देखभाल कर चुके हैं। वाहन, कमरे, भोजन और शर्तें ग्रुप के आकार के अनुसार तय की जाती हैं।',
     },
     {
       q: 'ठहरने के दौरान ग्रुप की देखभाल कौन करता है?',
-      a: 'सनसेट टाउन में 65 Đường Venice, The Room Hotel की लॉबी में स्थित My Phu Quoc ट्रैवल डेस्क की टीम। डेस्क रोज़ 08:00 से 21:00 तक खुला रहता है।',
+      a: 'सनसेट टाउन में 65 Đường Venice, The Room Hotel की लॉबी में स्थित My Phu Quoc ट्रैवल डेस्क की टीम। टीम अंग्रेज़ी में बात करती है, और डेस्क रोज़ 08:00 से 21:00 तक खुला रहता है।',
     },
     {
       q: 'शुरुआत कैसे करें?',
@@ -651,7 +677,7 @@ const hi: TravelTradeCopy = {
     'एजेंसी का नाम:\nदेश:\nयात्रा की तारीख़ें:\nग्रुप का आकार:\nमेहमानों की राष्ट्रीयता / भाषा:\nहोटल की ज़रूरतें:\nबजट:\nअन्य अनुरोध:\n',
   whatsappPrefill: 'नमस्ते My Phu Quoc! हम एक ट्रैवल एजेंसी हैं और फू क्वोक ग्रुप टूर का कोटेशन चाहते हैं। तारीख़ / ग्रुप का आकार: ',
   serviceName: 'ट्रैवल एजेंसियों के लिए फू क्वोक ग्रुप टूर योजना और मौके पर देखभाल',
-  serviceType: 'ग्रुप टूर योजना और ग्राउंड हैंडलिंग',
+  serviceType: 'ग्रुप टूर योजना और मौके पर मेहमानों की देखभाल',
 }
 
 const COPY: Partial<Record<Locale, TravelTradeCopy>> = { en, ko, zh, ja, ru, hi }
