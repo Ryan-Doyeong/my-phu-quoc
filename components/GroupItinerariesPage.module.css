@@ -1,0 +1,135 @@
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent);
+  color: var(--accent-deep);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.program {
+  scroll-margin-top: 90px;
+}
+
+.summary {
+  font-size: 15.5px;
+  line-height: 1.7;
+  margin: 0 0 8px;
+}
+
+.bestFor {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 18px;
+  color: var(--ink-soft, #4a5a60);
+}
+
+.day {
+  border: 1px solid var(--line, #e3e8ea);
+  border-radius: 14px;
+  padding: 18px 18px 6px;
+  margin-bottom: 14px;
+  background: #fff;
+}
+
+.dayTitle {
+  font-size: 17px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.dayBadge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  color: #fff;
+  background: var(--accent, #0a6f7f);
+  border-radius: 6px;
+  padding: 2px 8px;
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+
+.blocks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.block {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 12px;
+  padding: 10px 0 12px;
+  border-top: 1px dashed var(--line, #e3e8ea);
+}
+
+.block:first-child {
+  border-top: 0;
+}
+
+.time {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-deep, #0a4f5c);
+  font-size: 15px;
+}
+
+.blockText {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.tip {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-soft, #4a5a60);
+}
+
+.tip strong {
+  color: var(--amber, #c96a1b);
+  margin-right: 6px;
+}
+
+.checklist {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.checklist li {
+  font-size: 15px;
+  line-height: 1.65;
+  margin-bottom: 8px;
+}
+
+.sources {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+@media (max-width: 560px) {
+  .block {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .day {
+    padding: 14px 14px 4px;
+  }
+}
