@@ -8,6 +8,7 @@ import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
 import travelGuidesP3 from '@/data/travel-guides-p3-20261205.json'
 import travelGuidesDec from '@/data/travel-guides-dec-20261207.json'
 import travelGuidesP4 from '@/data/travel-guides-p4-20261208.json'
+import travelGuidesP5 from '@/data/travel-guides-p5-20261209.json'
 import type { Locale } from '@/lib/i18n/config'
 import { getSunsetTownPillar } from '@/lib/seo/sunsetTownPillarData'
 import { getShowsHubCopy, SHOWS_CHECKED_DATE } from '@/lib/showsHubCopy'
@@ -51,6 +52,7 @@ const GUIDES = [
   ...(travelGuidesP3 as GuideJson[]),
   ...(travelGuidesDec as GuideJson[]),
   ...(travelGuidesP4 as GuideJson[]),
+  ...(travelGuidesP5 as GuideJson[]),
 ].filter(
   (g) => g.status === 'published'
 )
@@ -64,6 +66,7 @@ const GUIDE_ORDER: { slug: string; id: string; en: string; ko: string }[] = [
   { slug: 'phu-quoc-grab-taxi-fares-south', id: 'grab-taxi', en: 'Grab & taxi fares', ko: '그랩·택시 요금' },
   { slug: 'sunset-town-buggy-shuttle', id: 'buggy', en: 'Buggy shuttle', ko: '선셋타운 버기' },
   { slug: 'sunset-town-money-exchange-atm', id: 'money', en: 'Money exchange & ATMs', ko: '환전·ATM' },
+  { slug: 'phu-quoc-avoid-overcharging', id: 'overcharging', en: 'Avoiding overcharging', ko: '바가지 피하기' },
   { slug: 'sunset-town-hotels-where-to-stay', id: 'hotels', en: 'Where to stay', ko: '숙소·호텔' },
   { slug: 'kiss-bridge-tickets-opening-hours', id: 'kiss-bridge', en: 'Kiss Bridge', ko: '키스브릿지' },
   { slug: 'hon-thom-cable-car-tickets-hours-2026', id: 'cable-car', en: 'Hon Thom cable car', ko: '혼똔 케이블카' },
@@ -71,6 +74,7 @@ const GUIDE_ORDER: { slug: string; id: string; en: string; ko: string }[] = [
   { slug: 'hon-thom-island-hopping-tour-guide', id: 'island-hopping', en: 'Island hopping tours', ko: '호핑투어' },
   { slug: 'sunset-town-best-restaurants', id: 'restaurants', en: 'Restaurants', ko: '선셋타운 맛집' },
   { slug: 'sunset-town-night-market-vui-fest', id: 'night-market', en: 'Night market', ko: '야시장' },
+  { slug: 'sunset-town-evening-timeline', id: 'evening-timeline', en: 'Sunset Town evening timeline', ko: '선셋타운 시간대별 동선' },
   { slug: 'phu-quoc-south-massage-spa-prices', id: 'massage', en: 'Massage & spa', ko: '마사지·스파' },
   { slug: 'khem-beach-phu-quoc-guide', id: 'khem-beach', en: 'Khem Beach', ko: '켐비치' },
   { slug: 'an-thoi-town-phu-quoc-guide', id: 'an-thoi', en: 'An Thoi town', ko: '안터이 마을' },
