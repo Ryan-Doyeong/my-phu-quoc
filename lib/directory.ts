@@ -518,7 +518,6 @@ export const HIDDEN_BUSINESS_SLUGS = new Set<string>([
   'madam-khanh-restaurant-phu-quoc-2',
   'maharaja-lounge-100-pure-veg-authentic-indian-restaurant-sunset-town',
   'mai-huong-restaurant-sunset-town',
-  'maison-kayser-phu-quoc',
   'mimi-fruits-mart',
   'mixue-ice-cream-and-tea',
   'nha-hang-com-nieu-viet-xua-an-thoi',
