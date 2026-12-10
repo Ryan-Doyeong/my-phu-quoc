@@ -13,6 +13,7 @@ import travelGuidesP2 from '@/data/travel-guides-p2-20261201.json'
 import travelGuidesP3 from '@/data/travel-guides-p3-20261205.json'
 import travelGuidesDec from '@/data/travel-guides-dec-20261207.json'
 import travelGuidesP4 from '@/data/travel-guides-p4-20261208.json'
+import travelGuidesP5 from '@/data/travel-guides-p5-20261209.json'
 
 export type EventSampleStory = {
   id: string
@@ -30,6 +31,7 @@ export type EventSampleStory = {
  */
 export const PUBLISHED_EVENTS: EventSampleStory[] = [
   ...(travelGuidesP4 as EventSampleStory[]),
+  ...(travelGuidesP5 as EventSampleStory[]),
   ...(travelGuidesDec as EventSampleStory[]),
   ...(travelGuidesP3 as EventSampleStory[]),
   ...(travelGuidesP2 as EventSampleStory[]),
