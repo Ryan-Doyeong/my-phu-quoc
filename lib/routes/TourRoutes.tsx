@@ -20,7 +20,7 @@ function getAirportToSouthFareFormatted(seats: 4 | 7 | 16): string {
 
 const TAXI_TOUR_SEO: Partial<Record<Locale, { title: string; description: string }>> = {
   ko: {
-    title: '푸꾸옥 공항↔선셋타운(남부) 택시 요금·차량 투어 | 마이 푸꾸옥',
+    title: '푸꾸옥 공항↔선셋타운(남부) 택시 요금·차량 투어 | 마이푸꾸옥',
     description: `푸꾸옥 공항↔남부(선셋타운 방면) 택시 요금: 4인승 ${getAirportToSouthFareFormatted(4)}동, 7인승 ${getAirportToSouthFareFormatted(7)}동, 16인승 ${getAirportToSouthFareFormatted(16)}동(차량 1대 기준). 차량 투어 코스와 요금, WhatsApp 문의 방법을 확인하세요.`,
   },
   en: {
@@ -31,7 +31,7 @@ const TAXI_TOUR_SEO: Partial<Record<Locale, { title: string; description: string
 
 const BUGGY_TOUR_SEO: Partial<Record<Locale, { title: string }>> = {
   ko: {
-    title: '푸꾸옥 선셋타운 버기 투어 예약 | 마이 푸꾸옥',
+    title: '푸꾸옥 선셋타운 버기 투어 예약 | 마이푸꾸옥',
   },
   en: {
     title: 'Sunset Town Buggy Tour, Phu Quoc | My Phu Quoc',

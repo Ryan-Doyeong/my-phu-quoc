@@ -49,7 +49,7 @@ export async function generatePartnersMetadata(locale: Locale = 'en'): Promise<M
     locale === 'vi'
       ? 'Đối tác Cộng đồng — My Phu Quoc'
       : locale === 'ko'
-      ? '커뮤니티 파트너 — 마이 푸꾸옥 (My Phu Quoc)'
+      ? '커뮤니티 파트너 — 마이푸꾸옥 (My Phu Quoc)'
       : tUi(rawTitle, locale)
   const description =
     locale === 'vi'

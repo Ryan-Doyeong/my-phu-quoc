@@ -14,6 +14,7 @@ import {
 } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 import { SITE_URL } from '@/lib/supabase/config'
+import { inLanguage, organizationJsonLd, websiteJsonLd, ORG_ID, WEBSITE_ID } from '@/lib/seo/jsonld'
 
 const ABOUT_CONTENT: Record<
   Locale,
@@ -37,14 +38,14 @@ const ABOUT_CONTENT: Record<
   }
 > = {
   ko: {
-    title: '마이 푸꾸옥 소개 — 선셋타운 여행·상권 종합 가이드',
-    seoTitle: '마이 푸꾸옥 소개 — 선셋타운 여행·상권 종합 가이드 | My Phu Quoc',
+    title: '마이푸꾸옥 소개 — 선셋타운 여행·상권 종합 가이드',
+    seoTitle: '마이푸꾸옥 소개: 운영 원칙·문의 안내 | 마이푸꾸옥(My Phu Quoc)',
     seoDesc:
-      '마이 푸꾸옥은 선셋타운을 중심으로 맛집, 카페, 호텔, 쇼핑, 액티비티, 생활 편의시설 정보를 공식 채널 확인 기반으로 6개 언어로 제공하는 여행 가이드입니다.',
+      '마이푸꾸옥은 선셋타운을 중심으로 맛집, 카페, 호텔, 쇼핑, 액티비티, 생활 편의시설 정보를 공식 채널 확인 기반으로 6개 언어로 제공하는 여행 가이드입니다.',
     breadcrumb: '소개',
     tagline: '선셋타운 여행·상권 종합 가이드',
     intro:
-      '마이 푸꾸옥은 푸꾸옥 선셋타운을 중심으로 맛집, 카페와 바, 호텔, 쇼핑, 액티비티, 스파, 생활 편의시설, 환전·ATM·은행 정보를 한곳에 모아 제공하는 여행 가이드입니다.',
+      '마이푸꾸옥은 푸꾸옥 선셋타운을 중심으로 맛집, 카페와 바, 호텔, 쇼핑, 액티비티, 스파, 생활 편의시설, 환전·ATM·은행 정보를 한곳에 모아 제공하는 여행 가이드입니다.',
     whatYouCanDoTitle: '이 사이트에서 할 수 있는 일',
     whatYouCanDoItems: [
       '업체 디렉토리에서 카테고리별로 장소 찾기',
@@ -262,24 +263,21 @@ export function renderAboutRoute(locale: Locale = 'en') {
   const content = ABOUT_CONTENT[locale] || ABOUT_CONTENT.en
   const barePath = '/about'
   const canonicalUrl = localeUrl(locale, barePath)
-  const baseUrl = SITE_URL.replace(/\/+$/, '')
 
   const structuredData = [
+    // 홈과 같은 Organization(@id)·WebSite 엔티티를 공유 — 소개 페이지가 별도 조직처럼 보이지 않게 (2026-12-10)
+    { '@context': 'https://schema.org', ...organizationJsonLd() },
+    { '@context': 'https://schema.org', ...websiteJsonLd(locale) },
     {
       '@context': 'https://schema.org',
-      '@type': 'Organization',
-      name: 'My Phu Quoc',
-      url: baseUrl,
-      logo: `${baseUrl}/logo.png`,
+      '@type': 'AboutPage',
+      '@id': `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: content.seoTitle,
       description: content.seoDesc,
-      email: content.contactEmail,
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      name: 'My Phu Quoc',
-      url: baseUrl,
-      inLanguage: locale,
+      inLanguage: inLanguage(locale),
+      isPartOf: { '@id': WEBSITE_ID },
+      about: { '@id': ORG_ID },
     },
     {
       '@context': 'https://schema.org',

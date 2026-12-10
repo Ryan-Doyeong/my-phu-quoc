@@ -12,7 +12,7 @@ import { itinerariesJsonLd } from '@/lib/seo/itinerariesJsonld'
 export function generateItinerariesMetadata(locale: Locale = 'en'): Metadata {
   const path = '/itineraries'
   const TITLE_MAP: Record<string, string> = {
-    ko: '푸꾸옥 남부 여행 일정 추천: 선셋타운·켐비치 코스 | 마이 푸꾸옥',
+    ko: '푸꾸옥 남부 여행 일정 추천: 선셋타운·켐비치 코스 | 마이푸꾸옥',
     en: 'South Phu Quoc Itinerary Planner: Sunset Town & Khem Beach | My Phu Quoc',
     zh: '推荐主题行程 | My Phu Quoc',
     ja: 'おすすめテーマ別モデルコース | My Phu Quoc',

@@ -80,7 +80,7 @@ export function pickLocale(map: LocaleMap, locale: string): string {
 /** Placeholders: {title} and {url}. */
 export const WHATSAPP_PREFILL: LocaleMap = {
   en: 'Hi My Phu Quoc! I\'m looking at "{title}" ({url}). I\'d like to ask about: ',
-  ko: '안녕하세요 마이 푸꾸옥! "{title}" ({url}) 페이지를 보고 있어요. 문의드리고 싶은 내용: ',
+  ko: '안녕하세요 마이푸꾸옥! "{title}" ({url}) 페이지를 보고 있어요. 문의드리고 싶은 내용: ',
   zh: '你好 My Phu Quoc！我正在浏览“{title}”（{url}）。我想咨询：',
   ru: 'Здравствуйте, My Phu Quoc! Я смотрю страницу «{title}» ({url}). Хотел(а) бы узнать: ',
   ja: 'こんにちは、My Phu Quoc！「{title}」（{url}）を見ています。お問い合わせ内容：',
@@ -180,7 +180,7 @@ export const CONTEXT_CTA_STRINGS: Record<ContextCtaKey, ContextCtaCopy> = {
     secondary: { ko: 'WhatsApp으로 문의', en: 'Ask on WhatsApp', zh: '通过 WhatsApp 咨询', ja: 'WhatsAppで問い合わせる', ru: 'Написать в WhatsApp', hi: 'WhatsApp पर पूछें', vi: 'Liên hệ qua WhatsApp' },
     prefill: {
       en: 'Hi My Phu Quoc! I\'m planning to visit "{name}". Can you help with transport / buggy tour?',
-      ko: '안녕하세요 마이 푸꾸옥! "{name}"에 가 보려고 해요. 이동 수단이나 버기 투어를 도와주실 수 있나요?',
+      ko: '안녕하세요 마이푸꾸옥! "{name}"에 가 보려고 해요. 이동 수단이나 버기 투어를 도와주실 수 있나요?',
       zh: '你好 My Phu Quoc！我打算去“{name}”。可以帮我安排交通或观光车游览吗？',
       ru: 'Здравствуйте, My Phu Quoc! Я планирую посетить «{name}». Поможете с транспортом или туром на багги?',
       ja: 'こんにちは My Phu Quoc！「{name}」に行く予定です。移動手段やバギーツアーについて相談できますか？',
@@ -204,7 +204,7 @@ export const CONTEXT_CTA_STRINGS: Record<ContextCtaKey, ContextCtaCopy> = {
     secondary: { ko: 'WhatsApp으로 문의', en: 'Ask on WhatsApp', zh: '通过 WhatsApp 咨询', ja: 'WhatsAppで問い合わせる', ru: 'Написать в WhatsApp', hi: 'WhatsApp पर पूछें', vi: 'Liên hệ qua WhatsApp' },
     prefill: {
       en: 'Hi My Phu Quoc! I\'m staying at/near Sunset Town. I\'d like an airport pickup quote.',
-      ko: '안녕하세요 마이 푸꾸옥! 선셋타운(또는 근처)에 묵을 예정이에요. 공항 픽업 견적을 받고 싶어요.',
+      ko: '안녕하세요 마이푸꾸옥! 선셋타운(또는 근처)에 묵을 예정이에요. 공항 픽업 견적을 받고 싶어요.',
       zh: '你好 My Phu Quoc！我将住在日落小镇或附近，想了解机场接送报价。',
       ru: 'Здравствуйте, My Phu Quoc! Я остановлюсь в Сансет-Тауне или рядом. Хочу узнать стоимость трансфера из аэропорта.',
       ja: 'こんにちは My Phu Quoc！サンセットタウンまたはその近くに滞在予定です。空港送迎の見積もりをお願いしたいです。',
@@ -243,7 +243,7 @@ export const CONTEXT_CTA_STRINGS: Record<ContextCtaKey, ContextCtaCopy> = {
     secondary: { en: 'Ask on WhatsApp', ko: 'WhatsApp으로 문의', zh: '通过 WhatsApp 咨询', ja: 'WhatsAppで問い合わせる', ru: 'Написать в WhatsApp', hi: 'WhatsApp पर पूछें', vi: 'Liên hệ qua WhatsApp' },
     prefill: {
       en: 'Hi My Phu Quoc! I\'m planning a visit to Sunset Town. Can you help with a buggy tour?',
-      ko: '안녕하세요 마이 푸꾸옥! 선셋타운 방문을 계획 중이에요. 버기 투어를 도와주실 수 있나요?',
+      ko: '안녕하세요 마이푸꾸옥! 선셋타운 방문을 계획 중이에요. 버기 투어를 도와주실 수 있나요?',
       zh: '你好 My Phu Quoc！我打算去日落小镇，可以帮我安排观光车游览吗？',
       ru: 'Здравствуйте, My Phu Quoc! Планирую поездку в Сансет-Таун. Поможете с туром на багги?',
       ja: 'こんにちは My Phu Quoc！サンセットタウンへ行く予定です。バギーツアーについて相談できますか？',
@@ -267,7 +267,7 @@ export const CONTEXT_CTA_STRINGS: Record<ContextCtaKey, ContextCtaCopy> = {
     secondary: { en: 'Ask on WhatsApp', ko: 'WhatsApp으로 문의', zh: '通过 WhatsApp 咨询', ja: 'WhatsAppで問い合わせる', ru: 'Написать в WhatsApp', hi: 'WhatsApp पर पूछें', vi: 'Liên hệ qua WhatsApp' },
     prefill: {
       en: 'Hi My Phu Quoc! I\'m planning a visit to Khem Beach. Can you help with a vehicle tour?',
-      ko: '안녕하세요 마이 푸꾸옥! 켐비치 방문을 계획 중이에요. 차량 투어를 도와주실 수 있나요?',
+      ko: '안녕하세요 마이푸꾸옥! 켐비치 방문을 계획 중이에요. 차량 투어를 도와주실 수 있나요?',
       zh: '你好 My Phu Quoc！我打算去凯姆海滩，可以帮我安排包车游览吗？',
       ru: 'Здравствуйте, My Phu Quoc! Планирую поездку на пляж Кхем. Поможете с авто-туром?',
       ja: 'こんにちは My Phu Quoc！ケムビーチへ行く予定です。車両ツアーについて相談できますか？',

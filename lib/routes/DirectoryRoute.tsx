@@ -37,7 +37,7 @@ const BANKING_SEO: Partial<Record<Locale, { title: string; description: string }
       'Find currency exchange locations and ATMs in Sunset Town, Phu Quoc. Learn how to prepare VND cash for Vui-Fest night market and contact us via WhatsApp.',
   },
   ko: {
-    title: '푸꾸옥 선셋타운 환전소·ATM 위치 및 환전 안내 | 마이 푸꾸옥',
+    title: '푸꾸옥 선셋타운 환전소·ATM 위치 및 환전 안내 | 마이푸꾸옥',
     description:
       '푸꾸옥 선셋타운 내 환전소와 ATM 위치를 정리했습니다. 부이페스트 야시장·투어 전 현금 준비 방법과 WhatsApp 환전 문의를 확인하세요.',
   },
@@ -65,7 +65,7 @@ const BANKING_SEO: Partial<Record<Locale, { title: string; description: string }
 
 const DINING_SEO: Partial<Record<Locale, { title: string; description: string }>> = {
   ko: {
-    title: '푸꾸옥 선셋타운 맛집·식당: 해산물·베트남 요리·한식 | 마이 푸꾸옥',
+    title: '푸꾸옥 선셋타운 맛집·식당: 해산물·베트남 요리·한식 | 마이푸꾸옥',
     description: '푸꾸옥 선셋타운과 주변의 해산물 식당, 베트남 요리, 한식, 카페를 업종별로 모아 소개합니다.',
   },
   en: {
@@ -91,7 +91,7 @@ export async function generateDirectoryMetadata(
     locale === 'vi'
       ? `${label} tại Sunset Town & Bãi Khem | My Phu Quoc`
       : locale === 'ko'
-      ? `선셋타운 & 켐비치 ${label} | 마이 푸꾸옥 (My Phu Quoc)`
+      ? `선셋타운 & 켐비치 ${label} | 마이푸꾸옥 (My Phu Quoc)`
       : tUi('{category} in Sunset Town & Khem Beach | My Phu Quoc', locale).replace('{category}', label)
   const barePath = `/directory/${category}`
   const canonicalUrl = localeUrl(locale, barePath)

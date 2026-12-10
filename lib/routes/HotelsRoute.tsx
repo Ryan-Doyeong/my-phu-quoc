@@ -9,7 +9,7 @@ import { hotelsJsonLd } from '@/lib/seo/hotelsJsonld'
 
 const HOTELS_SEO: Partial<Record<Locale, { title: string; description: string }>> = {
   ko: {
-    title: '푸꾸옥 선셋타운·켐비치 호텔 한눈에 비교 | 마이 푸꾸옥',
+    title: '푸꾸옥 선셋타운·켐비치 호텔 한눈에 비교 | 마이푸꾸옥',
     description: '푸꾸옥 남부 선셋타운의 호텔과 켐비치 리조트를 한눈에 비교해 보세요.',
   },
   en: {

@@ -1,7 +1,7 @@
 import { SITE_URL } from '@/lib/supabase/config'
 import { CONTACT_CONFIG } from '@/lib/contactConfig'
 import { HREFLANG, localeUrl, type Locale } from '@/lib/i18n/config'
-import { SAME_AS_PROFILES, SITE_CONTACT, SITE_DESK, SUPPORTED_LANGUAGES } from '@/lib/siteAgent'
+import { BRAND_ALTERNATE_NAMES, SAME_AS_PROFILES, SITE_CONTACT, SITE_DESK, SUPPORTED_LANGUAGES } from '@/lib/siteAgent'
 
 type Json = Record<string, unknown>
 
@@ -78,7 +78,9 @@ export function organizationJsonLd(): Json {
     '@type': 'Organization',
     '@id': ORG_ID,
     name: 'My Phu Quoc',
+    alternateName: BRAND_ALTERNATE_NAMES,
     url: SITE_URL,
+    logo: `${SITE_URL}/apple-icon.png`,
     description:
       'Independent travel guide to Sunset Town and southern Phu Quoc, Vietnam: hotels, dining, activities, events and a town map in 6 languages.',
     email: SITE_CONTACT.email,
@@ -102,6 +104,7 @@ export function websiteJsonLd(locale: Locale): Json {
     '@type': 'WebSite',
     '@id': WEBSITE_ID,
     name: 'My Phu Quoc',
+    alternateName: BRAND_ALTERNATE_NAMES,
     url: SITE_URL,
     inLanguage: inLanguage(locale),
     publisher: { '@id': ORG_ID },

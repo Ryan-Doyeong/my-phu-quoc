@@ -31,7 +31,7 @@ const BADGE_MAP: Record<string, LocalizedText> = {
     hi: 'My Phu Quoc सदस्य',
     zh: 'My Phu Quoc 会员',
     ru: 'Участник My Phu Quoc',
-    ko: '마이 푸꾸옥 멤버',
+    ko: '마이푸꾸옥 멤버',
     ja: 'My Phu Quoc メンバー',
   },
   'my phu quoc member': {
@@ -39,7 +39,7 @@ const BADGE_MAP: Record<string, LocalizedText> = {
     hi: 'My Phu Quoc सदस्य',
     zh: 'My Phu Quoc 会员',
     ru: 'Участник My Phu Quoc',
-    ko: '마이 푸꾸옥 멤버',
+    ko: '마이푸꾸옥 멤버',
     ja: 'My Phu Quoc メンバー',
   },
   'nearby (an thoi)': {

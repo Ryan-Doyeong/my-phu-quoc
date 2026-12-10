@@ -4,7 +4,7 @@ import styles from './ActivityOperatorNotice.module.css';
 const COPY: Record<string, { title: string; body: string }> = {
   ko: {
     title: '예약 안내',
-    body: '마이 푸꾸옥은 액티비티 예약을 도와드리는 역할만 합니다. 투어의 실제 운영(진행·안전·일정 변경·취소와 환불 등)은 각 투어 업체가 담당합니다.',
+    body: '마이푸꾸옥은 액티비티 예약을 도와드리는 역할만 합니다. 투어의 실제 운영(진행·안전·일정 변경·취소와 환불 등)은 각 투어 업체가 담당합니다.',
   },
   en: {
     title: 'Booking notice',
