@@ -22,7 +22,7 @@ const AUTH_PREFIXES = [
 ]
 
 const BOT_UA_REGEX =
-  /bot|crawler|spider|slurp|googlebot|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|twitterbot|linkedinbot|whatsapp|telegrambot|discordbot|applebot|semrushbot|ahrefsbot|mj12bot|petalbot|gptbot|claudebot|perplexitybot/i
+  /bot|crawler|spider|slurp|googlebot|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|twitterbot|linkedinbot|whatsapp|telegrambot|discordbot|applebot|semrushbot|ahrefsbot|mj12bot|petalbot|gptbot|claudebot|perplexitybot|yeti|daumoa|naver/i
 
 // Ryan 지시 (2026-10-26 2단계): 타오디엔 확정 외지 이벤트 3건 영구 삭제 -> HTTP 410 (홈 리다이렉트 금지)
 const PERMANENTLY_DELETED_EVENT_SLUGS = [
@@ -104,7 +104,7 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 301)
   }
 
-  // 1-b) (2026-11-18) /vi 및 /vi/* 임시 숨김 -> 동일 경로의 기본 영어 페이지(/ 또는 /<경로>)로 307 임시 리다이렉트
+  // 1-b) (2026-11-18) /vi 및 /vi/* 임시 숨김 -> 동일 경로의 기본 영어 페이지(/ 또는 /<경로>)로 301 리다이렉트 (12-10 307→301)
   if (pathname === '/vi' || pathname.startsWith('/vi/')) {
     const barePath = pathname === '/vi' ? '/' : pathname.slice(3) || '/'
     const url = request.nextUrl.clone()
@@ -112,7 +112,8 @@ export async function proxy(request: NextRequest) {
     if (url.searchParams.get('lang')?.toLowerCase() === 'vi') {
       url.searchParams.delete('lang')
     }
-    return NextResponse.redirect(url, 307)
+    // 2026-12-10: 307(임시) → 301(영구). 307이면 구글이 /vi URL을 색인에 계속 남겨 site: 결과에 노출됨.
+    return NextResponse.redirect(url, 301)
   }
 
   // 1-c) Ryan 15차 지시: /partners, /for-businesses 6개 언어 홈으로 임시 리다이렉트 (307)
@@ -141,14 +142,14 @@ export async function proxy(request: NextRequest) {
     }
   }
 
-  // 3) ?lang=<locale> query parameter -> 301 redirect to path-based locale URL (/vi 는 307 영어 임시 리다이렉트)
+  // 3) ?lang=<locale> query parameter -> 301 redirect to path-based locale URL (/vi 는 영어로 301)
   const langParam = searchParams.get('lang')?.toLowerCase()
   if (langParam === 'vi') {
     const { barePath } = stripLocalePrefix(pathname)
     const url = request.nextUrl.clone()
     url.pathname = localePath('en', barePath)
     url.searchParams.delete('lang')
-    return NextResponse.redirect(url, 307)
+    return NextResponse.redirect(url, 301)
   }
   if (isValidLocale(langParam)) {
     const { barePath } = stripLocalePrefix(pathname)

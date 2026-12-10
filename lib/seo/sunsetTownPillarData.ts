@@ -31,7 +31,7 @@ export interface SunsetTownPillarContent {
 
 export const SUNSET_TOWN_SEO: Partial<Record<Locale, { title: string; description: string }>> = {
   ko: {
-    title: '푸꾸옥 선셋타운 완벽 가이드: 불꽃놀이 시간·키스브릿지·케이블카·맛집·숙소 | 마이 푸꾸옥',
+    title: '푸꾸옥 선셋타운 완벽 가이드: 불꽃놀이 시간·키스브릿지·케이블카·맛집·숙소 | 마이푸꾸옥',
     description:
       '푸꾸옥 선셋타운 완벽 가이드: 불꽃놀이·공연 시간(19:45·21:00), 키스브릿지, 혼똔 케이블카 요금·운행시간, 맛집 12곳, 숙소, 환전·ATM, 부이페스트 야시장과 반나절·하루 동선 총정리.',
   },

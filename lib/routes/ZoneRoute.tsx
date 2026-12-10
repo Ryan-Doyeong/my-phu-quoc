@@ -166,7 +166,7 @@ function getLandmarksGuideBtnText(locale: string) {
 
 const KHEM_BEACH_SEO: Partial<Record<Locale, { title: string; description: string }>> = {
   ko: {
-    title: '푸꾸옥 켐비치(Khem Beach) 여행 가이드: 리조트·비치 | 마이 푸꾸옥',
+    title: '푸꾸옥 켐비치(Khem Beach) 여행 가이드: 리조트·비치 | 마이푸꾸옥',
     description: '푸꾸옥 남부 켐비치(Khem Beach)의 백사장 해변과 리조트, 비치클럽을 정리한 여행 가이드입니다.',
   },
   en: {
@@ -187,7 +187,7 @@ export async function generateZoneMetadata(
   const rawEnTitle = `${zone.name.en} Travel Guide | My Phu Quoc`
   const defaultTitle =
     locale === 'ko'
-      ? `${name} 여행 가이드 | 마이 푸꾸옥 (My Phu Quoc)`
+      ? `${name} 여행 가이드 | 마이푸꾸옥 (My Phu Quoc)`
       : locale === 'en'
       ? rawEnTitle
       : tUi(rawEnTitle, locale)

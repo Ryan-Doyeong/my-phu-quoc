@@ -13,14 +13,14 @@ export interface DriverShowcaseCopy {
 const COPY: Record<Locale, DriverShowcaseCopy> = {
   ko: {
     title: '여러분의 재미있고 추억에 남을 여행을 책임지는 멋쟁이 기사님들',
-    subtitle: '마이 푸꾸옥과 함께하는 기사님들을 소개합니다.',
+    subtitle: '마이푸꾸옥과 함께하는 기사님들을 소개합니다.',
     points: [
       '전문적인 서비스를 제공합니다',
       '숨겨진 비용이 없습니다',
       '추가 비용이 발생하는 경우 미리 안내해 드립니다',
     ],
     report: '안내된 요금과 다른 바가지 요금을 요구받으면 바로 저희에게 신고해 주세요.',
-    alt: '마이 푸꾸옥 차량 투어 기사님',
+    alt: '마이푸꾸옥 차량 투어 기사님',
   },
   en: {
     title: 'Our stylish drivers, in charge of making your trip fun and memorable',

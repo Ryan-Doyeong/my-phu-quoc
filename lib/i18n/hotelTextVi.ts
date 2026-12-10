@@ -8,7 +8,7 @@ export const HOTEL_TEXT_VI: Record<string, string> = {
   "D107 - D115 Sun Grand City New An Thoi, Bai Khem, An Thới, Phú Quốc, Vietnam (바이켐 숍하우스)": "D107 - D115 Sun Grand City New An Thoi, Bãi Khem, An Thới, Phú Quốc, Việt Nam (dãy shophouse Bãi Khem)",
   "D2-7 Sun Grand City New An Thoi, Bai Khem, An Thới, Phú Quốc, Vietnam (바이켐 숍하우스)": "D2-7 Sun Grand City New An Thoi, Bãi Khem, An Thới, Phú Quốc, Việt Nam (dãy shophouse Bãi Khem)",
   "D141 - D143 Sun Grand City New An Thoi, Bai Khem, An Thới, Phú Quốc, Vietnam (바이켐 숍하우스)": "D141 - D143 Sun Grand City New An Thoi, Bãi Khem, An Thới, Phú Quốc, Việt Nam (dãy shophouse Bãi Khem)",
-  "마이 푸꾸옥 추천 호텔": "Khách sạn được My Phu Quoc đề xuất",
+  "마이푸꾸옥 추천 호텔": "Khách sạn được My Phu Quoc đề xuất",
   "혼똔섬 케이블카": "Cáp treo Hòn Thơm",
   "선셋타운 야시장": "Chợ đêm Thị trấn Hoàng Hôn",
   "스타벅스 선셋타운": "Starbucks Thị trấn Hoàng Hôn",

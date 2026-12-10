@@ -15,12 +15,12 @@ export const SUNSET_KEYWORD: L = {
 }
 export const sunsetKeyword = (locale: Locale) => pick(SUNSET_KEYWORD, locale)
 
-export const BRAND: L = { en: 'My Phu Quoc', ko: '마이 푸꾸옥', zh: 'My Phu Quoc', ru: 'My Phu Quoc', ja: 'My Phu Quoc', hi: 'My Phu Quoc', vi: 'My Phu Quoc' }
+export const BRAND: L = { en: 'My Phu Quoc', ko: '마이푸꾸옥', zh: 'My Phu Quoc', ru: 'My Phu Quoc', ja: 'My Phu Quoc', hi: 'My Phu Quoc', vi: 'My Phu Quoc' }
 export const brandName = (locale: Locale) => pick(BRAND, locale)
 
 export const HOME_TITLE: L = {
   en: 'Sunset Town Phu Quoc Guide 2026 – Map, Fireworks, Hotels, Buggy Tour | My Phu Quoc',
-  ko: '푸꾸옥 선셋타운 가이드 2026 – 지도·불꽃쇼·호텔·버기 투어 | 마이 푸꾸옥',
+  ko: '마이푸꾸옥 – 푸꾸옥 선셋타운 가이드 2026: 지도·불꽃놀이·호텔·맛집·버기 투어',
   zh: '富国岛日落小镇指南2026 – 地图·烟花·酒店·观光车 | My Phu Quoc',
   ru: 'Сансет Таун Фукуок 2026 – карта, салют, отели, багги | My Phu Quoc',
   ja: 'フーコック サンセットタウン案内2026 – 地図・花火・ホテル・バギー | My Phu Quoc',
@@ -29,18 +29,18 @@ export const HOME_TITLE: L = {
 }
 
 export const HOME_DESCRIPTION: L = {
-  en: 'Sunset Town Phu Quoc guide: map, Kiss Bridge, fireworks show (check official schedule), hotels, dining and buggy tours.',
-  ko: '푸꾸옥 선셋타운 가이드: 지도, 키스브릿지, 불꽃쇼(공식 일정 확인), 호텔, 맛집, 버기 투어를 한곳에서.',
-  zh: '富国岛日落小镇指南：地图、亲吻桥、烟花表演（以官方公告为准）、酒店、美食与观光车游览。',
-  ru: 'Сансет Таун Фукуок: карта, Мост поцелуев, салют (расписание уточняйте), отели, рестораны и багги-туры.',
-  ja: 'フーコック サンセットタウン案内：地図、キスブリッジ、花火ショー（日程は公式案内）、ホテル、グルメ、バギーツアー。',
-  hi: 'सनसेट टाउन फू क्वोक गाइड: नक्शा, किस ब्रिज, आतिशबाजी शो (आधिकारिक समय देखें), होटल, रेस्तरां और बग्गी टूर।',
-  vi: 'Khám phá Sunset Town Phú Quốc: bản đồ, Cầu Hôn (Kiss Bridge), màn trình diễn pháo hoa (kiểm tra lịch chính thức), khách sạn, ăn uống và tour buggy.',
+  en: 'My Phu Quoc is a local guide to Sunset Town Phu Quoc: map, Kiss Bridge, fireworks and show times, hotels, dining and buggy tours in one place.',
+  ko: '마이푸꾸옥은 푸꾸옥 선셋타운 현지 가이드입니다. 지도, 키스브릿지, 불꽃놀이·공연 시간표, 호텔, 맛집, 버기 투어를 한곳에서 확인하세요.',
+  zh: 'My Phu Quoc 富国岛日落小镇本地指南：地图、亲吻桥、烟花与演出时间、酒店、美食与观光车游览，一站查看。',
+  ru: 'My Phu Quoc — местный гид по Сансет Таун Фукуок: карта, Мост поцелуев, время салюта и шоу, отели, рестораны и багги-туры.',
+  ja: 'My Phu Quocはフーコック サンセットタウンの現地ガイド。地図、キスブリッジ、花火・ショーの時間、ホテル、グルメ、バギーツアーをまとめて紹介。',
+  hi: 'My Phu Quoc सनसेट टाउन फू क्वोक की लोकल गाइड: नक्शा, किस ब्रिज, आतिशबाजी और शो का समय, होटल, रेस्तरां और बग्गी टूर।',
+  vi: 'My Phu Quoc – cẩm nang Sunset Town Phú Quốc: bản đồ, Cầu Hôn (Kiss Bridge), giờ pháo hoa và show diễn, khách sạn, ăn uống và tour buggy.',
 }
 
 export const MAP_TITLE: L = {
   en: 'Sunset Town Phu Quoc Map – 12 Landmarks, Kiss Bridge & Cable Car | My Phu Quoc',
-  ko: '푸꾸옥 선셋타운 지도 – 12대 명소·키스브릿지·케이블카 | 마이 푸꾸옥',
+  ko: '푸꾸옥 선셋타운 지도 – 12대 명소·키스브릿지·케이블카 | 마이푸꾸옥',
   zh: '富国岛日落小镇地图 – 12大景点·亲吻桥·缆车 | My Phu Quoc',
   ru: 'Карта Сансет Таун Фукуок – 12 мест, Мост поцелуев | My Phu Quoc',
   ja: 'フーコック サンセットタウン地図 – 12大名所・キスブリッジ | My Phu Quoc',
@@ -114,7 +114,7 @@ export function withKeyword(desc: string, locale: Locale, max = 155): string {
 export const ZONE_TITLE: Record<'sunset-town' | 'khem-beach', L> = {
   'sunset-town': {
     en: 'Sunset Town Phu Quoc Guide – Kiss Bridge, Fireworks, Dining | My Phu Quoc',
-    ko: '푸꾸옥 선셋타운 가이드 – 키스브릿지·불꽃쇼·맛집 | 마이 푸꾸옥',
+    ko: '푸꾸옥 선셋타운 가이드 – 키스브릿지·불꽃쇼·맛집 | 마이푸꾸옥',
     zh: '富国岛日落小镇指南 – 亲吻桥·烟花·美食 | My Phu Quoc',
     ru: 'Сансет Таун Фукуок – Мост поцелуев, салют, кафе | My Phu Quoc',
     ja: 'フーコック サンセットタウン案内 – キスブリッジ・花火 | My Phu Quoc',
@@ -123,7 +123,7 @@ export const ZONE_TITLE: Record<'sunset-town' | 'khem-beach', L> = {
   },
   'khem-beach': {
     en: 'Khem Beach Phu Quoc Guide – Resorts, Beach & Dining | My Phu Quoc',
-    ko: '푸꾸옥 켐비치 가이드 – 리조트·해변·맛집 | 마이 푸꾸옥',
+    ko: '푸꾸옥 켐비치 가이드 – 리조트·해변·맛집 | 마이푸꾸옥',
     zh: '富国岛Khem海滩指南 – 度假村·海滩·美食 | My Phu Quoc',
     ru: 'Пляж Кхем Фукуок – курорты, пляж, кафе | My Phu Quoc',
     ja: 'フーコック ケムビーチ案内 – リゾート・ビーチ・グルメ | My Phu Quoc',
@@ -156,7 +156,7 @@ export function withZoneKeyword(desc: string, slug: 'sunset-town' | 'khem-beach'
 export const HOTELS_TITLE: Record<'sunset-town' | 'khem-beach', L> = {
   'sunset-town': {
     en: 'Sunset Town Phu Quoc Hotels & Resorts – Compare Stays | My Phu Quoc',
-    ko: '푸꾸옥 선셋타운 호텔·리조트 비교 | 마이 푸꾸옥',
+    ko: '푸꾸옥 선셋타운 호텔·리조트 비교 | 마이푸꾸옥',
     zh: '富国岛日落小镇酒店与度假村一览 | My Phu Quoc',
     ru: 'Отели и курорты Сансет Таун Фукуок – сравнение | My Phu Quoc',
     ja: 'フーコック サンセットタウンのホテル・リゾート比較 | My Phu Quoc',
@@ -165,7 +165,7 @@ export const HOTELS_TITLE: Record<'sunset-town' | 'khem-beach', L> = {
   },
   'khem-beach': {
     en: 'Khem Beach Phu Quoc Resorts & Hotels – Compare Stays | My Phu Quoc',
-    ko: '푸꾸옥 켐비치 리조트·호텔 비교 | 마이 푸꾸옥',
+    ko: '푸꾸옥 켐비치 리조트·호텔 비교 | 마이푸꾸옥',
     zh: '富国岛Khem海滩度假村与酒店一览 | My Phu Quoc',
     ru: 'Курорты и отели пляжа Кхем Фукуок – сравнение | My Phu Quoc',
     ja: 'フーコック ケムビーチのリゾート・ホテル比較 | My Phu Quoc',
@@ -177,7 +177,7 @@ export const HOTELS_TITLE: Record<'sunset-town' | 'khem-beach', L> = {
 export const TOUR_TITLE: Record<'buggy' | 'taxi', L> = {
   buggy: {
     en: 'Sunset Town Buggy Tour Phu Quoc – Fixed Courses | My Phu Quoc',
-    ko: '푸꾸옥 선셋타운 버기 투어 | 마이 푸꾸옥',
+    ko: '푸꾸옥 선셋타운 버기 투어 | 마이푸꾸옥',
     zh: '富国岛日落小镇观光电瓶车游览 | My Phu Quoc',
     ru: 'Багги-тур по Сансет Тауну, Фукуок | My Phu Quoc',
     ja: 'フーコック サンセットタウン バギーツアー | My Phu Quoc',
@@ -186,7 +186,7 @@ export const TOUR_TITLE: Record<'buggy' | 'taxi', L> = {
   },
   taxi: {
     en: 'Vehicle Tour Phu Quoc – Private Car & Custom Route | My Phu Quoc',
-    ko: '푸꾸옥 차량 투어 – 전용 차량·맞춤 코스 | 마이 푸꾸옥',
+    ko: '푸꾸옥 차량 투어 – 전용 차량·맞춤 코스 | 마이푸꾸옥',
     zh: '富国岛出租车包车游览 | My Phu Quoc',
     ru: 'Тур на такси по Фукуоку | My Phu Quoc',
     ja: 'フーコック タクシーツアー | My Phu Quoc',
@@ -198,7 +198,7 @@ export const TOUR_TITLE: Record<'buggy' | 'taxi', L> = {
 /** Directory list title: "{category} in Sunset Town Phu Quoc & Khem Beach | My Phu Quoc" per locale. */
 export function directoryTitle(label: string, locale: Locale): string {
   switch (locale) {
-    case 'ko': return `푸꾸옥 선셋타운·켐비치 ${label} | 마이 푸꾸옥`
+    case 'ko': return `푸꾸옥 선셋타운·켐비치 ${label} | 마이푸꾸옥`
     case 'zh': return `富国岛日落小镇·Khem海滩${label} | My Phu Quoc`
     case 'ru': return `${label}: Сансет Таун и Кхем, Фукуок | My Phu Quoc`
     case 'ja': return `フーコック サンセットタウン・ケムビーチの${label} | My Phu Quoc`
@@ -210,7 +210,7 @@ export function directoryTitle(label: string, locale: Locale): string {
 
 export const NEWS_TITLE: L = {
   en: 'Sunset Town Phu Quoc News, Events & Local Guides | My Phu Quoc',
-  ko: '푸꾸옥 선셋타운 뉴스·생활 가이드 | 마이 푸꾸옥',
+  ko: '푸꾸옥 선셋타운 뉴스·생활 가이드 | 마이푸꾸옥',
   zh: '富国岛日落小镇新闻与生活指南 | My Phu Quoc',
   ru: 'Сансет Таун Фукуок: новости и гиды | My Phu Quoc',
   ja: 'フーコック サンセットタウン ニュース・ガイド | My Phu Quoc',
@@ -220,7 +220,7 @@ export const NEWS_TITLE: L = {
 
 export const ACTIVITIES_TITLE: L = {
   en: 'Phu Quoc South Activities & Tours with Prices: Island Hopping, Yachts, Cable Car | My Phu Quoc',
-  ko: '푸꾸옥 남부 액티비티·투어 가격 비교: 호핑투어·요트·케이블카 | 마이 푸꾸옥',
+  ko: '푸꾸옥 남부 액티비티·투어 가격 비교: 호핑투어·요트·케이블카 | 마이푸꾸옥',
   zh: '富国岛南部活动与行程价格比较：跳岛游·游艇·跨海缆车 | My Phu Quoc',
   ru: 'Экскурсии и развлечения на юге Фукуока с ценами: острова, яхты, канатная дорога | My Phu Quoc',
   ja: 'フーコック南部アクティビティ・ツアー料金比較：ホッピング・ヨット・ケーブルカー | My Phu Quoc',
@@ -240,7 +240,7 @@ export const ACTIVITIES_DESCRIPTION: L = {
 
 export const EMERGENCY_TITLE: L = {
   en: 'Sunset Town Phu Quoc Hospitals, Pharmacies & Emergency Contacts | My Phu Quoc',
-  ko: '푸꾸옥 선셋타운 병원·약국·응급 연락처 안내 | 마이 푸꾸옥',
+  ko: '푸꾸옥 선셋타운 병원·약국·응급 연락처 안내 | 마이푸꾸옥',
   zh: '富国岛日落小镇医院·药房·紧急联系方式指南 | My Phu Quoc',
   ru: 'Больницы, аптеки и экстренные контакты в Сансет Таун Фукуок | My Phu Quoc',
   ja: 'フーコック サンセットタウンの病院・薬局・緊急連絡先案内 | My Phu Quoc',
@@ -273,11 +273,11 @@ export function businessTitle(name: string, category: string, locale: Locale, is
   const place = isKhem ? pick(ZONE_KEYWORD['khem-beach'], locale) : pick(SUNSET_KEYWORD, locale)
   // 업체명에 이미 지역명(선셋타운·켐비치)이 들어 있으면 반복하지 않는다.
   if (/sunset\s*town|선셋\s*타운|khem|켐\s*비치|bãi khem/i.test(name)) {
-    const brand = locale === 'ko' ? '마이 푸꾸옥' : 'My Phu Quoc'
+    const brand = locale === 'ko' ? '마이푸꾸옥' : 'My Phu Quoc'
     return `${name} – ${category} | ${brand}`
   }
   switch (locale) {
-    case 'ko': return `${name} – ${place} ${category} | 마이 푸꾸옥`
+    case 'ko': return `${name} – ${place} ${category} | 마이푸꾸옥`
     case 'zh': return `${name} – ${place}${category} | My Phu Quoc`
     case 'ru': return `${name} – ${category}, ${place} | My Phu Quoc`
     case 'ja': return `${name} – ${place}の${category} | My Phu Quoc`

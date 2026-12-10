@@ -59,8 +59,8 @@ function formatReviewLabel(count: number | null | undefined, locale?: Locale): s
    1. Unified Hotel Card Component (공통 호텔 카드 컴포넌트)
    - 모든 호텔(선셋타운 27곳 + 켐 비치 7곳)이 일관된 공통 컴포넌트 구조
    - 차이점:
-     - 탑 그레이드(라 페스타): '탑 그레이드' + '마이 푸꾸옥 추천 호텔' 배지 2개 노출
-     - 추천 호텔(더 룸 호텔): '마이 푸꾸옥 추천 호텔' 배지 1개 노출
+     - 탑 그레이드(라 페스타): '탑 그레이드' + '마이푸꾸옥 추천 호텔' 배지 2개 노출
+     - 추천 호텔(더 룸 호텔): '마이푸꾸옥 추천 호텔' 배지 1개 노출
      - 5성급: '5성급' 배지 노출 (미확인 성급은 비노출)
      - 켐 비치: '선셋타운 차량 15분' 배지 (케이블카 배지와 분리)
    ========================================================================= */
@@ -836,7 +836,7 @@ function HotelDetailModal({ hotel, t, locale, onClose }: HotelDetailModalProps) 
    - 2개 구역 탭 선택 (선셋타운 | 켐 비치) + 딥링크 (?area=sunset-town, ?area=khem-beach)
    - 선셋타운:
      ① 탑 그레이드(라 페스타 힐튼) 큰 카드 노출
-     ② 마이 푸꾸옥 추천 호텔(더 룸 호텔) 추천 칸 노출
+     ② 마이푸꾸옥 추천 호텔(더 룸 호텔) 추천 칸 노출
      ③ 일반 호텔(25곳) 평점 필터 및 거리순/평점순/후기순 정렬 독립 적용
    - 켐 비치:
      - 7곳 바이켐 럭셔리 리조트 & 부티크 호텔
@@ -950,7 +950,7 @@ function HotelsPageInner({ hotels: rawHotels, locale = 'en', initialArea }: Hote
     const priceLevel = (h: HotelItem) =>
       activeCategory === 'recommended' && h.priceFrom ? h.priceFrom.usd : getPriceTierLevel(h.priceRange) || 0
     list.sort((a, b) => {
-      // 3성급 호텔 탭: 더 룸 호텔(마이 푸꾸옥 추천)을 어떤 정렬에서도 맨 위에 고정
+      // 3성급 호텔 탭: 더 룸 호텔(마이푸꾸옥 추천)을 어떤 정렬에서도 맨 위에 고정
       if (activeCategory === 'boutique') {
         const pinA = a.slug === 'the-room-hotel' ? 0 : 1
         const pinB = b.slug === 'the-room-hotel' ? 0 : 1

@@ -25,7 +25,7 @@ export interface HotelCategoryDictionary {
 export const HOTEL_CATEGORY_LABELS: Record<Locale, HotelCategoryDictionary> = {
   ko: {
     categories: {
-      recommended: { name: '추천 호텔 모음', desc: '마이 푸꾸옥이 직접 확인해 추천하는 호텔 — 규모가 큰 호텔부터 차례로 소개합니다.', icon: '👑' },
+      recommended: { name: '추천 호텔 모음', desc: '마이푸꾸옥이 직접 확인해 추천하는 호텔 — 규모가 큰 호텔부터 차례로 소개합니다.', icon: '👑' },
       luxury: { name: '4성급 호텔', desc: '아고다 1박 요금 상위 등급($$$$ · $$$$$)의 4성급 호텔입니다.', icon: '🏆' },
       boutique: { name: '3성급 호텔', desc: '합리적인 가격($$ · $$$)의 3성급 호텔 — 선셋타운 숙소의 중심 등급입니다.', icon: '🏨' },
       guesthouse: { name: '게스트하우스', desc: '가장 실속 있는 가격($)의 소형 호텔·게스트하우스입니다.', icon: '🏠' },

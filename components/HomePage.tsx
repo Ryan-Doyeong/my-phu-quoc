@@ -522,7 +522,7 @@ export function HomePage({
 
   const heroImage = '/hero/02_kiss_bridge_aerial_1920.webp'
 
-  // 언어별 딕셔너리 정본 텍스트 적용 (마이 푸꾸옥 공식 브랜딩)
+  // 언어별 딕셔너리 정본 텍스트 적용 (마이푸꾸옥 공식 브랜딩)
   const heroTopline = dict.home.heroTopline
   const heroTitle = dict.home.heroTitle
   const heroSubtitle = dict.home.heroSubtitle

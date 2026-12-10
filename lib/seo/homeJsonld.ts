@@ -1,6 +1,7 @@
 import { MARMORIS_YACHT_TOURS } from '@/lib/activities/marmorisYacht'
 import { localeUrl, type Locale } from '@/lib/i18n/config'
 import { SITE_URL } from '@/lib/supabase/config'
+import { brandName } from '@/lib/seo/meta'
 import { graph, inLanguage, organizationJsonLd, websiteJsonLd, ORG_ID } from '@/lib/seo/jsonld'
 
 /** 홈 JSON-LD: Organization + WebSite + WebPage + 요금이 공개된 액티비티(Service/Offer) 목록. */
@@ -28,7 +29,7 @@ export function homeJsonLd(locale: Locale, description: string) {
       '@type': 'WebPage',
       '@id': `${localeUrl(locale, '/')}#webpage`,
       url: localeUrl(locale, '/'),
-      name: 'My Phu Quoc',
+      name: brandName(locale),
       description,
       inLanguage: inLanguage(locale),
       isPartOf: { '@id': `${SITE_URL}/#website` },

@@ -37,7 +37,7 @@ export interface BookingServiceCopy {
 export const BOOKING_SERVICE_COPY: Record<Locale, BookingServiceCopy> = {
   ko: {
     commonIntro: {
-      eyebrow: '마이 푸꾸옥 현지 안내 · 예약 도우미',
+      eyebrow: '마이푸꾸옥 현지 안내 · 예약 도우미',
       title: '여행 준비부터 현지에서 필요한 도움까지',
       body: '선셋타운 버기 투어, 차량 이동과 투어, 다양한 액티비티 예약을 도와드립니다. 원하시는 일정과 인원을 알려주시면 이용 가능한 프로그램과 요금, 진행 조건을 확인해 안내해 드립니다.',
     },
@@ -50,7 +50,7 @@ export const BOOKING_SERVICE_COPY: Record<Locale, BookingServiceCopy> = {
       zaloLabel: 'Zalo 문의',
       callLabel: '전화 문의',
       detailLabel: '상세 안내 보기',
-      prefillMessage: '안녕하세요! 마이 푸꾸옥을 보고 [버기 투어] 프로그램·요금 문의드립니다. (희망 날짜 / 시간대 / 인원): ',
+      prefillMessage: '안녕하세요! 마이푸꾸옥을 보고 [버기 투어] 프로그램·요금 문의드립니다. (희망 날짜 / 시간대 / 인원): ',
     },
     carTour: {
       tag: '차량 투어',
@@ -61,7 +61,7 @@ export const BOOKING_SERVICE_COPY: Record<Locale, BookingServiceCopy> = {
       zaloLabel: 'Zalo 문의',
       callLabel: '전화 문의',
       detailLabel: '상세 안내 보기',
-      prefillMessage: '안녕하세요! 마이 푸꾸옥을 보고 [차량 투어] 프로그램·요금 문의드립니다. (희망 날짜 / 방문 일정 / 인원): ',
+      prefillMessage: '안녕하세요! 마이푸꾸옥을 보고 [차량 투어] 프로그램·요금 문의드립니다. (희망 날짜 / 방문 일정 / 인원): ',
     },
     transfer: {
       tag: '택시·공항 이동',
@@ -72,7 +72,7 @@ export const BOOKING_SERVICE_COPY: Record<Locale, BookingServiceCopy> = {
       zaloLabel: 'Zalo 문의',
       callLabel: '전화 문의',
       detailLabel: '상세 안내 보기',
-      prefillMessage: '안녕하세요! 마이 푸꾸옥을 보고 [택시·공항 이동] 차량 요금·픽업 문의드립니다. (출발지 / 도착지 / 날짜·시간 / 인원·짐): ',
+      prefillMessage: '안녕하세요! 마이푸꾸옥을 보고 [택시·공항 이동] 차량 요금·픽업 문의드립니다. (출발지 / 도착지 / 날짜·시간 / 인원·짐): ',
     },
     activities: {
       tag: '액티비티',
@@ -83,16 +83,16 @@ export const BOOKING_SERVICE_COPY: Record<Locale, BookingServiceCopy> = {
       zaloLabel: 'Zalo 문의',
       callLabel: '전화 문의',
       detailLabel: '상세 안내 보기',
-      prefillMessage: '안녕하세요! 마이 푸꾸옥을 보고 [액티비티] 프로그램·요금 문의드립니다. (희망 액티비티 / 날짜 / 인원): ',
+      prefillMessage: '안녕하세요! 마이푸꾸옥을 보고 [액티비티] 프로그램·요금 문의드립니다. (희망 액티비티 / 날짜 / 인원): ',
     },
     commonHelp: {
-      eyebrow: '마이 푸꾸옥 현지 안내',
+      eyebrow: '마이푸꾸옥 현지 안내',
       title: '도움이 필요하시면 언제든 연락해 주세요.',
-      body: '예약이나 이동이 궁금할 때, 가까운 병원·약국을 찾기 어려울 때 마이 푸꾸옥에 연락해 주세요. 현지에서 필요한 정보를 확인하고 소통을 도와드리겠습니다.',
+      body: '예약이나 이동이 궁금할 때, 가까운 병원·약국을 찾기 어려울 때 마이푸꾸옥에 연락해 주세요. 현지에서 필요한 정보를 확인하고 소통을 도와드리겠습니다.',
       ctaLabel: '도움 요청하기',
       zaloLabel: 'Zalo로 연락하기',
       callLabel: '전화로 연락하기',
-      prefillMessage: '안녕하세요! 마이 푸꾸옥을 통해 현지 안내 및 소통 도움을 요청드립니다. (문의 내용): ',
+      prefillMessage: '안녕하세요! 마이푸꾸옥을 통해 현지 안내 및 소통 도움을 요청드립니다. (문의 내용): ',
     },
   },
   en: {

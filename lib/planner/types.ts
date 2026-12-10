@@ -35,7 +35,7 @@ export interface Product {
   id: string
   kind: ProductKind
   /**
-   * direct = 마이 푸꾸옥 직접 운영(수익 상품), partner = 제휴 업체 연결,
+   * direct = 마이푸꾸옥 직접 운영(수익 상품), partner = 제휴 업체 연결,
    * klook = 티켓은 Klook 제휴 링크로 안내 (우리 수익 없음 → 편의 제공)
    */
   operator: 'direct' | 'partner' | 'klook'

@@ -47,7 +47,16 @@ export const CONTENT_SIGNAL = 'search=yes, ai-input=yes, ai-train=no'
  * 공식 SNS·디렉터리 프로필 URL (JSON-LD sameAs).
  * 확인된 마이푸꾸옥 공식 계정만 넣을 것 — 미확인 URL을 추측해서 넣지 않는다.
  */
-export const SAME_AS_PROFILES: string[] = ['https://www.instagram.com/my_phu_quoc/']
+export const SAME_AS_PROFILES: string[] = [
+  'https://www.instagram.com/my_phu_quoc/',
+  'https://www.threads.com/@my_phu_quoc',
+  'https://www.facebook.com/1429924793537498',
+  'https://blog.naver.com/vietnamlife-411',
+  // YouTube: 공식 채널 URL 확인 후 추가
+]
+
+/** 브랜드 다른 표기 (JSON-LD alternateName). 한국어 검색(네이버·구글)의 붙여쓰기·띄어쓰기 모두 매칭. */
+export const BRAND_ALTERNATE_NAMES: string[] = ['마이푸꾸옥', '마이 푸꾸옥', 'MyPhuQuoc', 'myphuquoc.net']
 
 export const KEY_PAGES: { path: string; title: string; description: string }[] = [
   { path: '/', title: 'Home', description: 'Overview of Sunset Town and Khem Beach travel info' },

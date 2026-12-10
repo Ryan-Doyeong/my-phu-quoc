@@ -56,7 +56,7 @@ const UI = {
   added: { ko: '담김', en: 'Added' },
   priceAsk: { ko: '가격 문의', en: 'Price on request' },
   detail: { ko: '자세히', en: 'Details' },
-  direct: { ko: '마이 푸꾸옥 직접 운영', en: 'Run by My Phu Quoc' },
+  direct: { ko: '마이푸꾸옥 직접 운영', en: 'Run by My Phu Quoc' },
   partner: { ko: '제휴 업체 연결', en: 'Partner operator' },
   klook: { ko: 'Klook 제휴 예매', en: 'Book via Klook' },
   klookBtn: { ko: 'Klook에서 예매', en: 'Book on Klook' },
@@ -355,7 +355,7 @@ export function TripPlanner({ locale = 'ko' }: { locale?: Locale }) {
   const buildMessage = () => {
     const lines: string[] = []
     const ko = lang === 'ko'
-    lines.push(ko ? '[마이 푸꾸옥 일정·예약 문의]' : '[My Phu Quoc trip inquiry]')
+    lines.push(ko ? '[마이푸꾸옥 일정·예약 문의]' : '[My Phu Quoc trip inquiry]')
     if (name.trim()) lines.push(`${ko ? '이름' : 'Name'}: ${name.trim()}`)
     lines.push(`${ko ? '여행 형태' : 'Trip shape'}: ${tx(STAY_OPTIONS.find((o) => o.id === input.stayPlan)!.label)}`)
     lines.push(
