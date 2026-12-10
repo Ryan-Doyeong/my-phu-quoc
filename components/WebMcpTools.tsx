@@ -6,7 +6,7 @@ import { useEffect } from 'react'
  * 지원하지 않는 브라우저에서는 아무 일도 하지 않는다.
  */
 const CONTACT = {
-  email: 'ddunddun8484@gmail.com',
+  email: 'theroomhotelpos27@gmail.com',
   telephone: '+84907994188',
   whatsapp: 'https://wa.me/84907994188',
 }

@@ -9,7 +9,7 @@ export const SITE_NAME = 'My Phu Quoc'
 export const SITE_TAGLINE = 'Independent travel guide to Sunset Town & southern Phu Quoc, Vietnam'
 
 export const SITE_CONTACT = {
-  email: 'ddunddun8484@gmail.com',
+  email: 'theroomhotelpos27@gmail.com',
   telephone: '+84907994188', // E.164 (= CONTACT_CONFIG.phoneNumber 0907994188)
   telephoneDisplay: CONTACT_CONFIG.phoneFormatted,
   whatsappUrl: CONTACT_CONFIG.whatsappUrl,

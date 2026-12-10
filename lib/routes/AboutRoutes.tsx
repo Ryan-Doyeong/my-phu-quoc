@@ -60,8 +60,8 @@ const ABOUT_CONTENT: Record<
       '일부 액티비티는 고객 편의를 위해 연결한 예매 링크(Klook 예매 페이지)로 연결됩니다.',
     contactTitle: '제보 및 제휴 문의',
     contactText:
-      "정보 수정 제보, 업체 등록, 호텔·업체 제휴 관련 문의는 ddunddun8484@gmail.com으로 보내 주세요. 업체 등록은 '업체 등록 신청' 페이지에서도 가능합니다.",
-    contactEmail: 'ddunddun8484@gmail.com',
+      "정보 수정 제보, 업체 등록, 호텔·업체 제휴 관련 문의는 theroomhotelpos27@gmail.com으로 보내 주세요. 업체 등록은 '업체 등록 신청' 페이지에서도 가능합니다.",
+    contactEmail: 'theroomhotelpos27@gmail.com',
     partnerPageLabel: '업체 등록 신청 바로가기',
   },
   en: {
@@ -88,8 +88,8 @@ const ABOUT_CONTENT: Record<
       'Select activity links connect to Klook booking pages provided for visitor convenience.',
     contactTitle: 'Inquiries & Submissions',
     contactText:
-      'For information corrections, business listings, or partnership inquiries, please contact ddunddun8484@gmail.com. You can also submit business information via our partner registration page.',
-    contactEmail: 'ddunddun8484@gmail.com',
+      'For information corrections, business listings, or partnership inquiries, please contact theroomhotelpos27@gmail.com. You can also submit business information via our partner registration page.',
+    contactEmail: 'theroomhotelpos27@gmail.com',
     partnerPageLabel: 'Go to Partner Registration',
   },
   zh: {
@@ -115,8 +115,8 @@ const ABOUT_CONTENT: Record<
     bookingText: '部分游玩活动页面提供前往Klook的预订链接，旨在为游客提供便利的票务通道。',
     contactTitle: '合作与信息反馈',
     contactText:
-      '如需勘误、商家入驻或业务合作，请发送邮件至 ddunddun8484@gmail.com。您也可以通过“商家入驻申请”页面提交信息。',
-    contactEmail: 'ddunddun8484@gmail.com',
+      '如需勘误、商家入驻或业务合作，请发送邮件至 theroomhotelpos27@gmail.com。您也可以通过“商家入驻申请”页面提交信息。',
+    contactEmail: 'theroomhotelpos27@gmail.com',
     partnerPageLabel: '前往商家入驻申请',
   },
   ru: {
@@ -143,8 +143,8 @@ const ABOUT_CONTENT: Record<
       'Ссылки на некоторые активности ведут на платформу Klook исключительно для удобства гостей при оформлении билетов.',
     contactTitle: 'Контакты и сотрудничество',
     contactText:
-      'Для уточнений информации, добавления заведений или сотрудничества пишите на ddunddun8484@gmail.com.',
-    contactEmail: 'ddunddun8484@gmail.com',
+      'Для уточнений информации, добавления заведений или сотрудничества пишите на theroomhotelpos27@gmail.com.',
+    contactEmail: 'theroomhotelpos27@gmail.com',
     partnerPageLabel: 'Подать заявку на регистрацию объекта',
   },
   ja: {
@@ -172,8 +172,8 @@ const ABOUT_CONTENT: Record<
       '一部のアクティビティには、お客様の利便性のためにKlookの予約ページへのリンクを設置しています。',
     contactTitle: 'お問い合わせ・掲載依頼',
     contactText:
-      '情報の修正依頼、店舗掲載、提携に関するお問い合わせは ddunddun8484@gmail.com までご連絡ください。',
-    contactEmail: 'ddunddun8484@gmail.com',
+      '情報の修正依頼、店舗掲載、提携に関するお問い合わせは theroomhotelpos27@gmail.com までご連絡ください。',
+    contactEmail: 'theroomhotelpos27@gmail.com',
     partnerPageLabel: '店舗掲載の申請ページへ',
   },
   hi: {
@@ -201,8 +201,8 @@ const ABOUT_CONTENT: Record<
       'कुछ गतिविधियों के लिए आगंतुकों की सुविधा हेतु Klook बुकिंग लिंक जोड़े गए हैं।',
     contactTitle: 'संपर्क और सहयोग',
     contactText:
-      'जानकारी संशोधन, व्यापार पंजीकरण या साझेदारी के लिए कृपया ddunddun8484@gmail.com पर संपर्क करें।',
-    contactEmail: 'ddunddun8484@gmail.com',
+      'जानकारी संशोधन, व्यापार पंजीकरण या साझेदारी के लिए कृपया theroomhotelpos27@gmail.com पर संपर्क करें।',
+    contactEmail: 'theroomhotelpos27@gmail.com',
     partnerPageLabel: 'व्यवसाय पंजीकरण पृष्ठ पर जाएं',
   },
   vi: {
@@ -228,8 +228,8 @@ const ABOUT_CONTENT: Record<
     bookingText:
       'Một số hoạt động có liên kết đặt vé qua Klook nhằm tạo thuận tiện cho du khách.',
     contactTitle: 'Liên hệ',
-    contactText: 'Mọi thông tin liên hệ xin gửi về ddunddun8484@gmail.com.',
-    contactEmail: 'ddunddun8484@gmail.com',
+    contactText: 'Mọi thông tin liên hệ xin gửi về theroomhotelpos27@gmail.com.',
+    contactEmail: 'theroomhotelpos27@gmail.com',
     partnerPageLabel: 'Đăng ký doanh nghiệp',
   },
 }
