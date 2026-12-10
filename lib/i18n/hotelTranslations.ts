@@ -848,6 +848,7 @@ const HOTEL_TEXT_EN: Record<string, string> = {
   "D2-7 Sun Grand City New An Thoi, Bai Khem, An Thới, Phú Quốc, Vietnam (바이켐 숍하우스)": "D2-7 Sun Grand City New An Thoi, Bai Khem, An Thới, Phú Quốc, Vietnam (Bai Khem Shophouses)",
   "D141 - D143 Sun Grand City New An Thoi, Bai Khem, An Thới, Phú Quốc, Vietnam (바이켐 숍하우스)": "D141 - D143 Sun Grand City New An Thoi, Bai Khem, An Thới, Phú Quốc, Vietnam (Bai Khem Shophouses)",
   "마이푸꾸옥 추천 호텔": "My Phu Quoc Recommended Hotel",
+  "마이 푸꾸옥 추천 호텔": "My Phu Quoc Recommended Hotel",
   "혼똔섬 케이블카": "Hon Thom Island Cable Car",
   "선셋타운 야시장": "Sunset Town Night Market",
   "스타벅스 선셋타운": "Starbucks Sunset Town",
