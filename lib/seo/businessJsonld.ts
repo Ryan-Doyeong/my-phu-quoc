@@ -1,5 +1,6 @@
 import { localeUrl, type Locale } from '@/lib/i18n/config'
 import { absUrl, breadcrumbJsonLd, clean, graph, inLanguage } from '@/lib/seo/jsonld'
+import { buildGoogleMapsUrl, isValidGooglePlaceId } from '@/lib/mapsLink'
 
 const CUISINE: Record<string, string> = {
   korean: 'Korean',
@@ -165,7 +166,10 @@ export function businessJsonLd(opts: {
     address: buildPostalAddress(b.address),
     geo: hasGeo ? { '@type': 'GeoCoordinates', latitude: lat, longitude: lng } : undefined,
     priceRange,
-    hasMap: typeof b.google_maps_url === 'string' && /^https?:\/\//i.test(b.google_maps_url) ? b.google_maps_url : undefined,
+    // place_id가 확인된 업체는 화면의 지도 버튼과 같은 링크를 쓴다(DB의 옛 지도 주소가 다른 매장을 가리키는 경우 방지)
+    hasMap: isValidGooglePlaceId(b.google_place_id)
+      ? buildGoogleMapsUrl(b) ?? undefined
+      : typeof b.google_maps_url === 'string' && /^https?:\/\//i.test(b.google_maps_url) ? b.google_maps_url : undefined,
     openingHours,
     servesCuisine: cuisine,
     sameAs,
