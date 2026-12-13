@@ -67,14 +67,11 @@ const nextConfig: NextConfig = {
         destination: '/directory/wellness',
         statusCode: 301,
       },
-      // P1-FIX-A (2026-12-13): 동일 업체 구 슬러그 → 정식 슬러그 1:1 301 (6종, 언어 유지, /tw/ → /zh/)
+      // P1-FIX-A (2026-12-13): 동일 업체 구 슬러그 → 정식 슬러그 1:1 301 (3종, 언어 유지, /tw/ → /zh/). 메종 카이저(지점 2곳, PR #173)·루미 스파(주소 다름)는 제외
       ...[
-        ['maison-kayser-phu-quoc', 'maison-kayser-sunset-town'],
-        ['eric-kayser-vietnam', 'maison-kayser-sunset-town'],
         ['maharaja-lounge-100-pure-veg-authentic-indian-restaurant-sunset-town', 'maharaja-lounge-sunset-town'],
         ['nha-thuoc-fpt-long-chau', 'fpt-long-chau-an-thoi'],
         ['pharmacy-amalfi-67-sunset-town-phuong-an-thoi-dac-khu-phu-quoc', 'pharmacy-amalfi-67-sunset-town'],
-        ['lumi-spa-massage', 'lumi-spa-massage-2-foot-massage-sunset-town'],
       ].flatMap(([oldSlug, newSlug]) => [
         {
           source: `/business/${oldSlug}`,
