@@ -7,7 +7,7 @@ import {
   getRegistryBusinessBySlug,
   HIDDEN_BUSINESS_SLUGS,
 } from '@/lib/directory'
-import { PUBLISHED_EVENTS } from '@/lib/eventSamples'
+import { NOINDEX_EVENT_SLUGS, PUBLISHED_EVENTS } from '@/lib/eventSamples'
 import { businessAvailableLocales } from '@/lib/i18n/businessTranslation'
 import { storyAvailableLocales } from '@/lib/i18n/dictionaries'
 import { LOCALES, buildAlternates, localeUrl, type Locale } from '@/lib/i18n/config'
@@ -215,7 +215,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     if (allStories.length > 0) {
       allStories.forEach((s: any) => {
-        if (DELETED_SLUGS.has(s.slug)) return
+        if (DELETED_SLUGS.has(s.slug) || NOINDEX_EVENT_SLUGS.has(s.slug)) return
         if (s.slug) {
           const barePath = `${s.content_type === 'event' ? '/events' : '/news'}/${s.slug}`
           const lastModified = s.updated_at

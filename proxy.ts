@@ -69,15 +69,39 @@ export async function proxy(request: NextRequest) {
     }
   }
 
-  // 0-b) Slug typos -> 301 Permanent Redirect
+  // 0-b) Broken redirect chains & slug typos -> single-hop 301 Permanent Redirect to 200 destination
   if (pathname.includes('sunset-house-phu-quoc-buggy-sevices')) {
     const url = request.nextUrl.clone()
-    url.pathname = pathname.replace('sunset-house-phu-quoc-buggy-sevices', 'sunset-house-phu-quoc-buggy-services')
+    if (pathname.startsWith('/tw/')) {
+      url.pathname = '/zh/taxi-tour'
+    } else if (pathname.startsWith('/vi/') || pathname.startsWith('/en/')) {
+      url.pathname = '/taxi-tour'
+    } else {
+      const { locale: targetLocale } = stripLocalePrefix(pathname)
+      url.pathname = localePath(targetLocale, '/taxi-tour')
+    }
     return NextResponse.redirect(url, 301)
   }
   if (pathname.includes('l-a-hillside-aparment-sunset-town-phu-quoc')) {
     const url = request.nextUrl.clone()
-    url.pathname = pathname.replace('l-a-hillside-aparment-sunset-town-phu-quoc', 'l-a-hillside-apartment-sunset-town-phu-quoc')
+    if (pathname.startsWith('/tw/')) {
+      url.pathname = '/zh/hotels'
+    } else if (pathname.startsWith('/vi/') || pathname.startsWith('/en/')) {
+      url.pathname = '/hotels'
+    } else {
+      const { locale: targetLocale } = stripLocalePrefix(pathname)
+      url.pathname = localePath(targetLocale, '/hotels')
+    }
+    return NextResponse.redirect(url, 301)
+  }
+  if (pathname === '/vi/business/mia-phu-quoc' || pathname === '/vi/business/mia-phu-quoc/') {
+    const url = request.nextUrl.clone()
+    url.pathname = '/directory/bars'
+    return NextResponse.redirect(url, 301)
+  }
+  if (pathname === '/vi/business/coconut-spa-cafe' || pathname === '/vi/business/coconut-spa-cafe/') {
+    const url = request.nextUrl.clone()
+    url.pathname = '/directory/wellness'
     return NextResponse.redirect(url, 301)
   }
   if (pathname === '/business/sunset-place-9' || pathname.endsWith('/business/sunset-place-9')) {

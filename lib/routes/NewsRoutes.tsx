@@ -13,6 +13,7 @@ import { ContentCategoryTabs } from '@/components/ContentCategoryTabs'
 import { type ContentCategory } from '@/lib/contentCategories'
 import { imageUrl } from '@/lib/imageUrl'
 import {
+  NOINDEX_EVENT_SLUGS,
   PUBLISHED_EVENTS,
   SAMPLE_EVENTS,
   getEventProgressStatus,
@@ -60,6 +61,7 @@ const EVENT_LD_EXTRAS: Record<string, { organizer?: any; performer?: any; offers
 const NON_EVENT_LD_SLUGS = new Set([
   'sun-world-spa-anniversary-offers-november-2026',
   'phu-quoc-halloween-sunset-town-hon-thom', // 2026-10-31 종료
+  'dinh-cau-festival-2026', // 2026-11-24 종료
   'symphony-of-the-sea-season-3-new-touchpoints', // 공연 날짜·시간 미기재 소식 글 (Article만 유지)
 ])
 
@@ -179,9 +181,11 @@ export async function generateArticleMetadata(
   const alternates = buildAlternates(barePath, availableLocales)
   const isUntranslatedFallback = x.isUntranslatedFallback
   const isSample = Boolean(raw.is_sample || isSampleEventSlug(slug))
+  const isNoindexEvent = NOINDEX_EVENT_SLUGS.has(slug)
 
   // For untranslated fallback pages on /vi/news/[slug] or /ko/news/[slug],
   // set robots: noindex, follow and use self-referencing canonical (Alternative 1).
+  // For ended events listed in NOINDEX_EVENT_SLUGS, set robots: noindex, follow.
   // For sample posts, strictly block indexing and following (noindex, nofollow).
   const canonicalUrl = localeUrl(locale, barePath)
 
@@ -200,7 +204,7 @@ export async function generateArticleMetadata(
           follow: false,
           googleBot: { index: false, follow: false },
         }
-      : isUntranslatedFallback
+      : isUntranslatedFallback || isNoindexEvent
       ? { index: false, follow: true }
       : { index: true, follow: true },
     openGraph: {
