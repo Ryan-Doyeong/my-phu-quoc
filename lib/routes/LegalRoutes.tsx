@@ -6,6 +6,7 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { buildAlternates, localePath, localeUrl, ogLocaleFor, type Locale } from '@/lib/i18n/config'
 import { SITE_CONTACT, SITE_DESK, SITE_DESK_ADDRESS_LINE } from '@/lib/siteAgent'
 import { JsonLd } from '@/components/JsonLd'
+import { TRAVEL_TRADE_PATH, travelTradeNavLabel } from '@/lib/travelTradeNav'
 import { graph, travelDeskJsonLd } from '@/lib/seo/jsonld'
 
 type Page = 'contact' | 'terms'
@@ -95,6 +96,7 @@ export function renderLegalRoute(page: Page, locale: Locale = 'en') {
           <>
             <h1>{all.contact.title}</h1>
             <p>{all.contact.intro}</p>
+            <p><Link href={localePath(locale, TRAVEL_TRADE_PATH)}>{travelTradeNavLabel(locale)} →</Link></p>
             <ul>
               <li>{all.contact.email}: <a href={`mailto:${SITE_CONTACT.email}`}>{SITE_CONTACT.email}</a></li>
               <li>{all.contact.phone}: <a href={`tel:${SITE_CONTACT.telephone}`}>{SITE_CONTACT.telephoneDisplay}</a></li>

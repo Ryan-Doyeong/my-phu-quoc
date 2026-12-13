@@ -4,6 +4,7 @@ import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 import { PillMenu, type PillMenuGroup } from '@/components/PillMenu'
 import { DIRECTORY_CATEGORY_KEYS, getCategoryPublishedCount, categoryLabel } from '@/lib/directory'
 import { localePath, type Locale } from '@/lib/i18n/config'
+import { TRAVEL_TRADE_PATH, travelTradeNavLabel } from '@/lib/travelTradeNav'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 import {
   QUICK_CARD_ACTIVITIES,
@@ -75,6 +76,7 @@ export function SiteHeader({ locale = 'en' }: { locale?: Locale }) {
         { href: P('/itineraries'), label: pick(QUICK_CARD_ITINERARIES, locale) },
         { href: P('/directory/banking'), label: pick(QUICK_CARD_EXCHANGE, locale) },
         { href: P('/emergency'), label: pick(QUICK_CARD_EMERGENCY, locale) },
+        { href: P(TRAVEL_TRADE_PATH), label: travelTradeNavLabel(locale) },
       ],
     },
     {

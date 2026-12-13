@@ -6,6 +6,7 @@ import { DIRECTORY_CATEGORY_KEYS, getCategoryPublishedCount, categoryLabel } fro
 import { localePath, stripLocalePrefix } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 import { tUi } from '@/lib/i18n/uiStrings'
+import { TRAVEL_TRADE_PATH, travelTradeNavLabel } from '@/lib/travelTradeNav'
 import { SITE_CONTACT, SITE_DESK, SITE_DESK_ADDRESS_LINE } from '@/lib/siteAgent'
 
 const SHOWS_LABEL: Record<string, string> = {
@@ -53,6 +54,7 @@ export function SiteFooter() {
         <Link href={localePath(locale, '/sunset-town-shows')}>{SHOWS_LABEL[locale] || SHOWS_LABEL.en}</Link>
         <Link href={locale === 'ko' ? localePath('ko', '/faq') : '/faq'}>{locale === 'ko' ? '자주 묻는 질문' : 'Travel FAQ'}</Link>
         <Link href={localePath(locale, '/about')}>{dict.nav.about || 'About'}</Link>
+        <Link href={localePath(locale, TRAVEL_TRADE_PATH)}>{travelTradeNavLabel(locale)}</Link>
         <Link href={localePath(locale, '/contact')}>{locale === 'ko' ? '문의하기' : 'Contact'}</Link>
         <Link href={localePath(locale, '/terms')}>{locale === 'ko' ? '이용약관' : 'Terms'}</Link>
       </nav>
