@@ -15,27 +15,88 @@ const nextConfig: NextConfig = {
         destination: 'https://myphuquoc.net/:path*',
         permanent: true,
       },
-      // Ryan 지시 (2026-10-26 2단계): 슬러그 오탈자 301 영구 리다이렉트
+      // P1-FIX-A (2026-12-13): 깨진 리디렉션 체인 교정 (오탈자 대상 자체가 비공개 404 → 최종 200 허브로 단일 301)
       {
         source: '/business/sunset-house-phu-quoc-buggy-sevices',
-        destination: '/business/sunset-house-phu-quoc-buggy-services',
-        permanent: true,
+        destination: '/taxi-tour',
+        statusCode: 301,
+      },
+      {
+        source: '/:locale(en|vi)/business/sunset-house-phu-quoc-buggy-sevices',
+        destination: '/taxi-tour',
+        statusCode: 301,
+      },
+      {
+        source: '/tw/business/sunset-house-phu-quoc-buggy-sevices',
+        destination: '/zh/taxi-tour',
+        statusCode: 301,
       },
       {
         source: '/:locale(ko|zh|ru|ja|hi)/business/sunset-house-phu-quoc-buggy-sevices',
-        destination: '/:locale/business/sunset-house-phu-quoc-buggy-services',
-        permanent: true,
+        destination: '/:locale/taxi-tour',
+        statusCode: 301,
       },
       {
         source: '/business/l-a-hillside-aparment-sunset-town-phu-quoc',
-        destination: '/business/l-a-hillside-apartment-sunset-town-phu-quoc',
-        permanent: true,
+        destination: '/hotels',
+        statusCode: 301,
       },
       {
-        source: '/:locale(ko|zh|ru|ja|hi|vi)/business/l-a-hillside-aparment-sunset-town-phu-quoc',
-        destination: '/:locale/business/l-a-hillside-apartment-sunset-town-phu-quoc',
-        permanent: true,
+        source: '/:locale(en|vi)/business/l-a-hillside-aparment-sunset-town-phu-quoc',
+        destination: '/hotels',
+        statusCode: 301,
       },
+      {
+        source: '/tw/business/l-a-hillside-aparment-sunset-town-phu-quoc',
+        destination: '/zh/hotels',
+        statusCode: 301,
+      },
+      {
+        source: '/:locale(ko|zh|ru|ja|hi)/business/l-a-hillside-aparment-sunset-town-phu-quoc',
+        destination: '/:locale/hotels',
+        statusCode: 301,
+      },
+      // P1-FIX-A (2026-12-13): /vi/ 비공개 업체 체인 오류 교정 (단일 301 → 영문 카테고리 허브 200)
+      {
+        source: '/vi/business/mia-phu-quoc',
+        destination: '/directory/bars',
+        statusCode: 301,
+      },
+      {
+        source: '/vi/business/coconut-spa-cafe',
+        destination: '/directory/wellness',
+        statusCode: 301,
+      },
+      // P1-FIX-A (2026-12-13): 동일 업체 구 슬러그 → 정식 슬러그 1:1 301 (6종, 언어 유지, /tw/ → /zh/)
+      ...[
+        ['maison-kayser-phu-quoc', 'maison-kayser-sunset-town'],
+        ['eric-kayser-vietnam', 'maison-kayser-sunset-town'],
+        ['maharaja-lounge-100-pure-veg-authentic-indian-restaurant-sunset-town', 'maharaja-lounge-sunset-town'],
+        ['nha-thuoc-fpt-long-chau', 'fpt-long-chau-an-thoi'],
+        ['pharmacy-amalfi-67-sunset-town-phuong-an-thoi-dac-khu-phu-quoc', 'pharmacy-amalfi-67-sunset-town'],
+        ['lumi-spa-massage', 'lumi-spa-massage-2-foot-massage-sunset-town'],
+      ].flatMap(([oldSlug, newSlug]) => [
+        {
+          source: `/business/${oldSlug}`,
+          destination: `/business/${newSlug}`,
+          statusCode: 301 as const,
+        },
+        {
+          source: `/:locale(en|vi)/business/${oldSlug}`,
+          destination: `/business/${newSlug}`,
+          statusCode: 301 as const,
+        },
+        {
+          source: `/tw/business/${oldSlug}`,
+          destination: `/zh/business/${newSlug}`,
+          statusCode: 301 as const,
+        },
+        {
+          source: `/:locale(ko|zh|ru|ja|hi)/business/${oldSlug}`,
+          destination: `/:locale/business/${newSlug}`,
+          statusCode: 301 as const,
+        },
+      ]),
       // 시맨틱 슬러그 전환 (2026-11-15): SOLANA Spa Sunset Town Phú Quốc 임시 슬러그 -> 정식 슬러그 301 영구 리다이렉트
       {
         source: '/business/sunset-place-9',

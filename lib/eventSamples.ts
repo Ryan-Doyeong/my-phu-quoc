@@ -1423,6 +1423,10 @@ Sự kiện mẫu này có ngày kết thúc trong quá khứ (\`2026-10-10\`) �
   },
 ]
 
+export const NOINDEX_EVENT_SLUGS = new Set<string>([
+  'dinh-cau-festival-2026', // 2026-11-24 종료 행사 — 사이트맵 제외 + noindex,follow
+])
+
 export function isSampleEventsEnabled(): boolean {
   return process.env.NEXT_PUBLIC_SHOW_SAMPLE_EVENTS === 'true'
 }
