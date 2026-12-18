@@ -3888,7 +3888,16 @@
       }
     ],
     "description_vi": "Nằm tại số 81 đường Positano, NamBo Kitchen mang đến hương vị cơm nhà miền Nam Việt Nam chuẩn vị trong không gian máy lạnh sạch sẽ, thoáng mát với mức giá hợp lý. Thực đơn nổi bật gồm bánh xèo miền Tây giòn rụm, phở bò nước dùng đậm đà, bún chả nướng và các món hải sản Phú Quốc xào tươi ngon.",
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "opening_hours": {
+      "Mo": "07:30-23:00",
+      "Tu": "07:30-23:00",
+      "We": "07:30-23:00",
+      "Th": "07:30-23:00",
+      "Fr": "07:30-23:00",
+      "Sa": "07:30-23:00",
+      "Su": "07:30-23:00"
+    }
   },
   {
     "id": "local-sunset-93",
@@ -5783,7 +5792,16 @@
       "하이산캉 푸꾸옥",
       "Hải Sản Cảng"
     ],
-    "description_vi": "Chỉ cách nhà ga cáp treo Hòn Thơm vài bước chân tại căn Ven45 đường Venice, Hải Sản Cảng phục vụ hải sản địa phương tươi ngon với mức giá dễ chịu. Thực đơn được yêu thích gồm tôm sú sốt bơ tỏi, ghẹ rang ớt, mực nướng mọi và ốc móng tay xào ăn kèm bia mát lạnh trước hoặc sau chuyến cáp treo."
+    "description_vi": "Chỉ cách nhà ga cáp treo Hòn Thơm vài bước chân tại căn Ven45 đường Venice, Hải Sản Cảng phục vụ hải sản địa phương tươi ngon với mức giá dễ chịu. Thực đơn được yêu thích gồm tôm sú sốt bơ tỏi, ghẹ rang ớt, mực nướng mọi và ốc móng tay xào ăn kèm bia mát lạnh trước hoặc sau chuyến cáp treo.",
+    "opening_hours": {
+      "Mo": "10:00-22:00",
+      "Tu": "10:00-22:00",
+      "We": "10:00-22:00",
+      "Th": "10:00-22:00",
+      "Fr": "10:00-22:00",
+      "Sa": "10:00-22:00",
+      "Su": "10:00-22:00"
+    }
   },
   {
     "id": "local-sunset-110",
@@ -7899,7 +7917,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJHWzLNQCXpzER8C174EPH8Fs"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "11:00-23:00",
+      "Tu": "11:00-23:00",
+      "We": "11:00-23:00",
+      "Th": "11:00-23:00",
+      "Fr": "11:00-23:00",
+      "Sa": "11:00-23:00",
+      "Su": "11:00-23:00"
+    }
   },
   {
     "id": "local-sunset-132",
@@ -8184,7 +8211,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJqSNX-FuLpzERVHIK_K9q4ac"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "14:00-22:00",
+      "Tu": "14:00-22:00",
+      "We": "14:00-22:00",
+      "Th": "14:00-22:00",
+      "Fr": "14:00-22:00",
+      "Sa": "14:00-22:00",
+      "Su": "14:00-22:00"
+    }
   },
   {
     "id": "local-sunset-134",
@@ -11392,7 +11428,16 @@
     "description_ru": "La isla Bistro & coffee — бистро, кафе и винный бар полного дня по адресу H3 0105 The Hill на улице Milan в Сансет-Тауне на Фукуоке. Здесь подают завтраки, кофе, блюда азиатско-европейской кухни, пиццу, пасту, стейки на гриле, свиные рёбрышки BBQ, бургеры, местные морепродукты, а также вино и коктейли.",
     "description_ja": "La isla Bistro & coffeeは、フーコック島のサンセットタウン、Milan通りのH3 0105 The Hillにあるオールデイ・ビストロ、カフェ＆ワインバーです。朝食、コーヒー、アジア・ヨーロッパ料理、ピザ、パスタ、グリルステーキ、BBQポークリブ、バーガー、地元シーフードのほか、ワインやカクテルを提供しています。",
     "description_hi": "La isla Bistro & coffee फू क्वोक के सनसेट टाउन में Milan स्ट्रीट पर H3 0105 The Hill में स्थित एक ऑल-डे बिस्ट्रो, कैफ़े और वाइन बार है। यह वाइन और कॉकटेल के साथ ब्रेकफ़ास्ट, कॉफ़ी, एशियाई-यूरोपीय व्यंजन, पिज़्ज़ा, पास्ता, ग्रिल्ड स्टेक, BBQ पोर्क रिब्स, बर्गर और स्थानीय सीफ़ूड परोसता है।",
-    "description_vi": "La isla Bistro & coffee là nhà hàng bistro, quán cà phê và wine bar phục vụ cả ngày tại H3 0105 The Hill trên đường Milan, Thị trấn Hoàng Hôn, Phú Quốc. Quán phục vụ bữa sáng, cà phê, các món Á-Âu, pizza, mì Ý, bít tết nướng, sườn heo nướng BBQ, burger, hải sản địa phương cùng rượu vang và cocktail."
+    "description_vi": "La isla Bistro & coffee là nhà hàng bistro, quán cà phê và wine bar phục vụ cả ngày tại H3 0105 The Hill trên đường Milan, Thị trấn Hoàng Hôn, Phú Quốc. Quán phục vụ bữa sáng, cà phê, các món Á-Âu, pizza, mì Ý, bít tết nướng, sườn heo nướng BBQ, burger, hải sản địa phương cùng rượu vang và cocktail.",
+    "opening_hours": {
+      "Mo": "07:00-23:30",
+      "Tu": "07:00-23:00",
+      "We": "07:00-23:00",
+      "Th": "07:00-23:00",
+      "Fr": "07:00-23:00",
+      "Sa": "07:30-23:00",
+      "Su": "07:00-23:00"
+    }
   },
   {
     "id": "local-sunset-169",
@@ -16157,7 +16202,16 @@
       "딥 릴렉싱 발 마사지",
       "아로마 전신 마사지 (승합차 픽드랍 지원)"
     ],
-    "listing_checked_at": "2026-12-06"
+    "listing_checked_at": "2026-12-06",
+    "opening_hours": {
+      "Mo": "10:00-23:00",
+      "Tu": "10:00-23:00",
+      "We": "10:00-23:00",
+      "Th": "10:00-23:00",
+      "Fr": "10:00-23:00",
+      "Sa": "10:00-23:00",
+      "Su": "10:00-23:00"
+    }
   },
   {
     "id": "local-sunset-237",
@@ -20508,7 +20562,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Maa+Indian+100%25+Vegetarian+Restaurant+-+Indian+Restaurant+in+Sunset+Town/@10.0303872,104.0066568,17z/data=!3m1!4b1!4m6!3m5!1s0x31a79533365a55e1:0xdcb3a43b6ad9bd1e!8m2!3d10.0303872!4d104.0066568!16s%2Fg%2F11z4f5vx0_?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "09:00-00:30",
+      "Tu": "09:00-00:30",
+      "We": "09:00-00:30",
+      "Th": "09:00-00:30",
+      "Fr": "09:00-00:30",
+      "Sa": "09:00-00:30",
+      "Su": "09:00-00:30"
+    }
   },
   {
     "id": "local-sunset-302",
@@ -20575,7 +20638,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Swad+Kitchen+-3/@10.0322639,104.0054858,17z/data=!3m1!4b1!4m6!3m5!1s0x31a795006b12d357:0x59f470849037495e!8m2!3d10.0322639!4d104.0054858!16s%2Fg%2F11mrlhrz0r?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "11:00-00:00",
+      "Tu": "11:00-00:00",
+      "We": "11:00-00:00",
+      "Th": "11:00-00:00",
+      "Fr": "11:00-00:00",
+      "Sa": "11:00-00:00",
+      "Su": "11:00-00:00"
+    }
   },
   {
     "id": "local-sunset-303",
@@ -20642,7 +20714,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/APNAA+INDIAN+DHABA+BISTRO/@10.0319717,104.0060593,17z/data=!3m1!4b1!4m6!3m5!1s0x31a7976ae65b4249:0x1c0508d28a8bf7cf!8m2!3d10.0319717!4d104.0060593!16s%2Fg%2F11yyl7b5xc?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "12:00-23:55",
+      "Tu": "12:00-23:55",
+      "We": "12:00-23:55",
+      "Th": "12:00-23:55",
+      "Fr": "12:00-23:55",
+      "Sa": "12:00-23:55",
+      "Su": "12:00-23:55"
+    }
   },
   {
     "id": "local-sunset-304",
@@ -20704,7 +20785,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJR4_RrzuVpzERTNZI9HaezLk"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "11:30-23:30",
+      "Tu": "11:30-23:30",
+      "We": "11:30-23:30",
+      "Th": "11:30-23:30",
+      "Fr": "11:30-23:30",
+      "Sa": "11:30-23:30",
+      "Su": "11:30-23:30"
+    }
   },
   {
     "id": "local-sunset-305",
@@ -20772,7 +20862,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/Lord+of+the+Bao+-+Dimsum+%26+Baozi/@10.0355412,104.0028694,17z/data=!3m1!4b1!4m6!3m5!1s0x31a795e0699cbb3f:0x86e76b6ebbe39b84!8m2!3d10.0355412!4d104.0028694!16s%2Fg%2F11w1xzvl1v?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "16:00-23:00",
+      "Tu": "16:00-23:00",
+      "We": "16:00-23:00",
+      "Th": "16:00-23:00",
+      "Fr": "16:00-23:00",
+      "Sa": "16:00-23:00",
+      "Su": "16:00-23:00"
+    }
   },
   {
     "id": "local-sunset-306",
@@ -21050,7 +21149,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/N%C6%B0%E1%BB%9Bc+M%E1%BA%AFm+Ph%E1%BB%A5ng+H%C6%B0ng+-+Ph%C3%BA+Qu%E1%BB%91c/@10.0448818,104.0169601,17z/data=!3m1!4b1!4m6!3m5!1s0x31a796adbb9a553f:0xb42b88ca64b6714c!8m2!3d10.0448818!4d104.0169601!16s%2Fg%2F11b6hsqh6p?hl=en&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "08:00-17:30",
+      "Tu": "08:00-17:30",
+      "We": "08:00-17:30",
+      "Th": "08:00-17:30",
+      "Fr": "08:00-17:30",
+      "Sa": "08:00-17:30",
+      "Su": "08:00-17:30"
+    }
   },
   {
     "id": "local-sunset-310",
@@ -21245,7 +21353,16 @@
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJgeZqD5SVpzERoy7NGQ43Sy8"
       }
     ],
-    "hours_raw": "08:00–23:00"
+    "hours_raw": "08:00–23:00",
+    "opening_hours": {
+      "Mo": "06:30-23:30",
+      "Tu": "06:30-23:30",
+      "We": "06:30-23:30",
+      "Th": "06:30-23:30",
+      "Fr": "06:30-23:30",
+      "Sa": "06:30-23:30",
+      "Su": "06:30-23:30"
+    }
   },
   {
     "id": "local-sunset-313",
@@ -21321,7 +21438,16 @@
         "credit_text": "Google Maps",
         "source_page_url": "https://www.google.com/maps/place/?q=place_id:ChIJY5o0asSXpzERJEewEY1Dy9U"
       }
-    ]
+    ],
+    "opening_hours": {
+      "Mo": "06:00-21:00",
+      "Tu": "06:00-21:00",
+      "We": "06:00-21:00",
+      "Th": "06:00-21:00",
+      "Fr": "06:00-21:00",
+      "Sa": "06:00-21:00",
+      "Su": "06:00-21:00"
+    }
   },
   {
     "id": "local-sunset-314",
@@ -21812,9 +21938,9 @@
     "category": "bars",
     "subcategory": "cafe",
     "google_place_id": null,
-    "description_en": "Cafe and souvenir shop at 89–91–93 Amalfi Street (Sa Pa Building) in Sunset Town, An Thoi. Combines a coffee stop serving highland coffee, traditional Vietnamese drinks, flower and milk teas, and Shan Tuyet tea with a retail corner offering Vietnamese regional specialties and gifts. Open daily 07:00–20:00.",
-    "description_ko": "안토이 선셋타운 아말피 거리 89–91–93번지(사파 빌딩)에 있는 카페 겸 기념품 매장입니다. 고산지대 커피, 베트남 전통 음료, 꽃차·밀크티, 산투옛(Shan Tuyet) 차를 제공하며 베트남 지역 특산품과 기념품을 함께 판매합니다. 매일 07:00~20:00 영업합니다.",
-    "description_vi": "Quán cà phê kết hợp cửa hàng quà lưu niệm tại 89–91–93 đường Amalfi (Tòa nhà Sa Pa), Thị trấn Hoàng Hôn, An Thới. Nơi đây kết hợp điểm dừng chân thưởng thức cà phê vùng cao, đồ uống truyền thống Việt Nam, trà hoa, trà sữa và trà Shan Tuyết cùng gian hàng bán đặc sản vùng miền và quà tặng Việt Nam. Mở cửa hằng ngày 07:00–20:00.",
+    "description_en": "Cafe and souvenir shop at 89–91–93 Amalfi Street (Sa Pa Building) in Sunset Town, An Thoi. Combines a coffee stop serving highland coffee, traditional Vietnamese drinks, flower and milk teas, and Shan Tuyet tea with a retail corner offering Vietnamese regional specialties and gifts. Open daily 09:00–20:00.",
+    "description_ko": "안토이 선셋타운 아말피 거리 89–91–93번지(사파 빌딩)에 있는 카페 겸 기념품 매장입니다. 고산지대 커피, 베트남 전통 음료, 꽃차·밀크티, 산투옛(Shan Tuyet) 차를 제공하며 베트남 지역 특산품과 기념품을 함께 판매합니다. 매일 09:00~20:00 영업합니다.",
+    "description_vi": "Quán cà phê kết hợp cửa hàng quà lưu niệm tại 89–91–93 đường Amalfi (Tòa nhà Sa Pa), Thị trấn Hoàng Hôn, An Thới. Nơi đây kết hợp điểm dừng chân thưởng thức cà phê vùng cao, đồ uống truyền thống Việt Nam, trà hoa, trà sữa và trà Shan Tuyết cùng gian hàng bán đặc sản vùng miền và quà tặng Việt Nam. Mở cửa hằng ngày 09:00–20:00.",
     "address": "89-91-93 Đường Amalfi, Sunset Town, An Thới, Phú Quốc, An Giang, Vietnam",
     "google_maps_name": "Sa Pa Cafe & Souvenir",
     "google_maps_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3",
@@ -21863,10 +21989,19 @@
         "source_page_url": "https://www.google.com/maps/place/Sa+Pa+Cafe+%26+Souvenir/data=!4m2!3m1!1s0x31a795dda43f5549:0xbf096926185d17a3"
       }
     ],
-    "description_zh": "位于安泰日落小镇 Amalfi 街 89–91–93 号（Sa Pa 大楼）的咖啡馆兼纪念品店。集咖啡休憩与零售于一体，供应高山咖啡、越南传统饮品、花茶、奶茶和山雪茶（Shan Tuyet），同时出售越南各地特产与伴手礼。每日 07:00–20:00 营业。",
-    "description_ru": "Кафе и сувенирный магазин по адресу 89–91–93 Amalfi Street (здание Sa Pa Building) в Сансет-Тауне, Ан Тхой. Сочетает кофейню с высокогорным кофе, традиционными вьетнамскими напитками, цветочным и молочным чаем, а также чаем Шан Тует (Shan Tuyet) и торговый уголок с региональными вьетнамскими деликатесами и подарками. Открыто ежедневно 07:00–20:00.",
-    "description_ja": "アントイのサンセットタウン、Amalfi通り89–91–93番地（Sa Paビル）にあるカフェ兼お土産ショップです。高地コーヒー、伝統的なベトナム飲料、フラワーティー、ミルクティー、シャントゥエット（Shan Tuyet）茶を提供するカフェと、ベトナム各地の特産品やギフトを扱う売場を併設しています。毎日07:00–20:00営業。",
-    "description_hi": "अन थोई के सनसेट टाउन में 89–91–93 Amalfi स्ट्रीट (Sa Pa बिल्डिंग) पर स्थित कैफ़े और सोवेनियर शॉप। इसमें हाईलैंड कॉफ़ी, पारंपरिक वियतनामी पेय, फ़्लावर व मिल्क टी और शान तुयेत (Shan Tuyet) चाय परोसने वाले कॉफ़ी स्टॉप के साथ वियतनामी क्षेत्रीय विशेषताएँ और उपहार बेचने वाला रिटेल कॉर्नर शामिल है। प्रतिदिन 07:00–20:00 बजे तक खुला।"
+    "description_zh": "位于安泰日落小镇 Amalfi 街 89–91–93 号（Sa Pa 大楼）的咖啡馆兼纪念品店。集咖啡休憩与零售于一体，供应高山咖啡、越南传统饮品、花茶、奶茶和山雪茶（Shan Tuyet），同时出售越南各地特产与伴手礼。每日 09:00–20:00 营业。",
+    "description_ru": "Кафе и сувенирный магазин по адресу 89–91–93 Amalfi Street (здание Sa Pa Building) в Сансет-Тауне, Ан Тхой. Сочетает кофейню с высокогорным кофе, традиционными вьетнамскими напитками, цветочным и молочным чаем, а также чаем Шан Тует (Shan Tuyet) и торговый уголок с региональными вьетнамскими деликатесами и подарками. Открыто ежедневно 09:00–20:00.",
+    "description_ja": "アントイのサンセットタウン、Amalfi通り89–91–93番地（Sa Paビル）にあるカフェ兼お土産ショップです。高地コーヒー、伝統的なベトナム飲料、フラワーティー、ミルクティー、シャントゥエット（Shan Tuyet）茶を提供するカフェと、ベトナム各地の特産品やギフトを扱う売場を併設しています。毎日09:00–20:00営業。",
+    "description_hi": "अन थोई के सनसेट टाउन में 89–91–93 Amalfi स्ट्रीट (Sa Pa बिल्डिंग) पर स्थित कैफ़े और सोवेनियर शॉप। इसमें हाईलैंड कॉफ़ी, पारंपरिक वियतनामी पेय, फ़्लावर व मिल्क टी और शान तुयेत (Shan Tuyet) चाय परोसने वाले कॉफ़ी स्टॉप के साथ वियतनामी क्षेत्रीय विशेषताएँ और उपहार बेचने वाला रिटेल कॉर्नर शामिल है। प्रतिदिन 09:00–20:00 बजे तक खुला।",
+    "opening_hours": {
+      "Mo": "09:00-20:00",
+      "Tu": "09:00-20:00",
+      "We": "09:00-20:00",
+      "Th": "09:00-20:00",
+      "Fr": "09:00-20:00",
+      "Sa": "09:00-20:00",
+      "Su": "09:00-20:00"
+    }
   },
   {
     "id": "local-sunset-322",
