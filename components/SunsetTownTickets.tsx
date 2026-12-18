@@ -2,6 +2,7 @@ import React from 'react'
 import type { Locale } from '@/lib/i18n/config'
 import { SUNSET_TOWN_TICKETS } from '@/lib/tickets'
 import { tUi } from '@/lib/i18n/uiStrings'
+import { AFFILIATE_NOTE, pick } from '@/lib/trustCopy'
 
 interface SunsetTownTicketsProps {
   locale?: Locale
@@ -224,7 +225,7 @@ export function SunsetTownTickets({ locale = 'en' }: SunsetTownTicketsProps) {
                     <a
                       href={ticket.klookUrl}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener noreferrer sponsored"
                       style={{
                         flex: 2,
                         textAlign: 'center',
@@ -271,6 +272,9 @@ export function SunsetTownTickets({ locale = 'en' }: SunsetTownTicketsProps) {
           : locale === 'vi'
           ? 'ℹ️ ※ Giá vé, lịch hoạt động và các dịch vụ đi kèm có thể thay đổi theo chính sách của Sun World và các đối tác. Đã xác minh tháng 10/2026.'
           : tUi('ℹ️  ※ Gate prices, operating schedules, and bundle inclusions are subject to change by Sun World and operating partners. Verified October 2026.', locale)}
+      </p>
+      <p style={{ marginTop: 8, textAlign: 'center', fontSize: '0.8rem', color: '#64748B', lineHeight: 1.5 }}>
+        {pick(AFFILIATE_NOTE, locale)}
       </p>
     </section>
   )
