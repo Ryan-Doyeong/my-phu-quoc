@@ -92,7 +92,7 @@ const KO_PILLAR: SunsetTownPillarContent = {
       heading: '키스브릿지',
       paragraphs: [
         '키스브릿지(Cầu Hôn)는 선셋타운 해안 위로 뻗은 두 다리 끝단이 약 30cm 간격을 두고 마주 서도록 설계된 상징적인 보행교입니다. 선셋타운 거리 자체는 무료로 걸을 수 있지만, 키스브릿지 상부 데크에 입장하려면 유료 티켓이 필요하며 신장 100cm 미만 어린이는 무료입니다.',
-        '단독 입장료는 2026년 공개 출처마다 시간대·권종 기준이 다르게 안내됩니다. Pullman 푸꾸옥(2026-10) 및 마이푸꾸옥 티켓 안내 기준으로는 16:00 이전·19:00 이후 50,000 VND, 16:00~19:00 일몰 시간대 100,000 VND로 표기되어 있으며, 2026년 5월 Sun World 공식 가이드에서는 성인(140cm 이상) 200,000 VND·어린이(100~140cm) 150,000 VND, Sun Paradise Land 가이드에서는 일반 약 100,000 VND 및 일몰·공연 특화권 약 660,000 VND로 안내된 바 있습니다. 또한 Kiss of the Sea 쇼 티켓이나 혼똔 케이블카 당일 티켓에 키스브릿지 입장이 증정·포함되는 프로모션이 운영되므로, 이미 쇼나 케이블카를 예매할 계획이라면 단독권을 중복 구매하기 전에 포함 혜택을 먼저 확인하세요.',
+        '단독 입장료는 2026년 공개 출처마다 시간대·권종 기준이 다르게 안내됩니다. 선월드 공식 예매 사이트에서는 2026-12-19 기준 100,000 VND부터 판매되고 있습니다. 그 밖에 Pullman 푸꾸옥(2026-10)은 16:00 이전·19:00 이후 50,000 VND, 16:00~19:00 일몰 시간대 100,000 VND로, 2026년 5월 Sun World 공식 가이드에서는 성인(140cm 이상) 200,000 VND·어린이(100~140cm) 150,000 VND, Sun Paradise Land 가이드에서는 일반 약 100,000 VND 및 일몰·공연 특화권 약 660,000 VND로 안내된 바 있습니다. 또한 Kiss of the Sea 쇼 티켓이나 혼똔 케이블카 당일 티켓에 키스브릿지 입장이 증정·포함되는 프로모션이 운영되므로, 이미 쇼나 케이블카를 예매할 계획이라면 단독권을 중복 구매하기 전에 포함 혜택을 먼저 확인하세요.',
         '운영 시간은 매일 07:00~23:00이며 화요일에도 다리 자체는 정상 개방됩니다. 단, 야간 공연 준비와 안전 통제로 인해 남쪽 날개(South wing)는 20:40~21:45 사이에 일시 폐쇄됩니다(북쪽 날개는 07:00~23:00 개방, Pullman 2026-10 기준). 일몰 사진이 목적이라면 16:30~18:30 사이에 여유 있게 입장하는 것이 가장 안정적입니다.',
       ],
       links: [
@@ -261,7 +261,7 @@ const EN_PILLAR: SunsetTownPillarContent = {
       heading: 'Kiss Bridge (Cầu Hôn): Tickets, Sunset Views & Show Closures',
       paragraphs: [
         'Kiss Bridge is Sunset Town’s iconic pedestrian bridge made of two sweeping spans that nearly meet over the sea, separated by a 30 cm gap. While Sunset Town’s streets are free, stepping onto the bridge deck requires a paid ticket (free for children under 100 cm tall).',
-        'Standalone ticket pricing differs across recent 2026 sources—ranging from 50,000 VND (off-peak before 16:00 and after 19:00) and 100,000 VND (16:00–19:00 sunset slot) per Pullman Phu Quoc and our ticket summary, up to 200,000 VND for adults and 150,000 VND for children in Sun World’s May 2026 guide. However, official Sun World guides note that Kiss Bridge admission is frequently bundled or gifted with Kiss of the Sea or same-day Hon Thom Cable Car tickets, so check your combo inclusions before buying separately.',
+        'Standalone ticket pricing differs across recent 2026 sources—the official Sun World booking site sells it from 100,000 VND (checked 2026-12-19), Pullman Phu Quoc (October 2026) lists 50,000 VND off-peak (before 16:00 and after 19:00) and 100,000 VND for the 16:00–19:00 sunset slot, and Sun World’s May 2026 guide lists 200,000 VND for adults and 150,000 VND for children. However, official Sun World guides note that Kiss Bridge admission is frequently bundled or gifted with Kiss of the Sea or same-day Hon Thom Cable Car tickets, so check your combo inclusions before buying separately.',
         'Kiss Bridge opens daily from 07:00 to 23:00, including Tuesdays. During evening show preparations, the North wing stays open 07:00–23:00, while the South wing closes temporarily from 20:40 to 21:45 (per Pullman’s October 2026 guide). Arrive between 16:30 and 18:30 for the clearest sunset light.',
       ],
       links: [
