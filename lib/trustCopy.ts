@@ -2,8 +2,8 @@ import type { Locale } from '@/lib/i18n/config'
 
 /**
  * Trust copy shared by business pages, booking blocks and the About page (2026-12-18).
- * Goal: every listing says how (and whether) My Phu Quoc checked it, and every paid
- * booking link is disclosed. Non-EN/KO strings are AI translations — send to ChatGPT QA.
+ * Goal: every listing says how (and whether) My Phu Quoc checked it, and booking links
+ * state that the site earns no commission. Non-EN/KO strings are AI translations — send to ChatGPT QA.
  */
 
 type L10n = Record<Locale, string>
@@ -74,15 +74,15 @@ export const CHECKED_ON: L10n = {
   vi: 'Ngày kiểm tra',
 }
 
-/** Shown next to every paid booking link block. */
+/** Shown next to booking link blocks. Ryan 2026-12-19: My Phu Quoc earns no commission from any booking link. */
 export const AFFILIATE_NOTE: L10n = {
-  en: 'Some booking links are affiliate links: My Phu Quoc may earn a commission when you book, at no extra cost to you. This never decides what we list or recommend.',
-  ko: '일부 예약 링크는 제휴 링크입니다. 이 링크로 예약하면 마이푸꾸옥이 수수료를 받을 수 있으며, 고객이 내는 금액은 같습니다. 수수료는 게재·추천 여부에 영향을 주지 않습니다.',
-  zh: '部分预订链接为联盟链接：通过链接预订时，My Phu Quoc 可能获得佣金，您支付的价格不变。佣金不会影响我们收录或推荐的内容。',
-  ru: 'Некоторые ссылки на бронирование партнёрские: при бронировании My Phu Quoc может получить комиссию, для вас цена не меняется. Это никогда не влияет на то, что мы публикуем и рекомендуем.',
-  ja: '一部の予約リンクはアフィリエイトリンクです。リンク経由で予約すると My Phu Quoc が手数料を受け取る場合がありますが、お客様の料金は変わりません。掲載や推薦の判断には影響しません。',
-  hi: 'कुछ बुकिंग लिंक एफ़िलिएट लिंक हैं: इनसे बुक करने पर My Phu Quoc को कमीशन मिल सकता है, आपकी कीमत वही रहती है। इससे यह तय नहीं होता कि हम क्या दिखाते या सुझाते हैं।',
-  vi: 'Một số liên kết đặt chỗ là liên kết liên kết (affiliate): My Phu Quoc có thể nhận hoa hồng khi bạn đặt, giá của bạn không đổi. Điều này không quyết định nội dung chúng tôi đăng hay giới thiệu.',
+  en: 'My Phu Quoc receives no commission from any booking link. Links go to the provider’s own booking page for your convenience, and no business pays to be listed or recommended.',
+  ko: '마이푸꾸옥은 어떤 예약 링크에서도 수수료를 받지 않습니다. 링크는 편의를 위해 업체의 예약 페이지로 연결할 뿐이며, 돈을 받고 게재하거나 추천하는 업체는 없습니다.',
+  zh: 'My Phu Quoc 不从任何预订链接收取佣金。链接仅为方便您直接前往服务商的预订页面，也没有商家付费获得收录或推荐。',
+  ru: 'My Phu Quoc не получает комиссию ни с одной ссылки на бронирование. Ссылки ведут на страницу бронирования поставщика для вашего удобства, и ни одно заведение не платит за размещение или рекомендацию.',
+  ja: 'My Phu Quoc はどの予約リンクからも手数料を受け取っていません。リンクは便宜上、事業者の予約ページへ案内するだけで、料金を払って掲載・推薦されている店舗はありません。',
+  hi: 'My Phu Quoc किसी भी बुकिंग लिंक से कमीशन नहीं लेता। लिंक आपकी सुविधा के लिए सेवा प्रदाता के बुकिंग पेज पर ले जाते हैं, और कोई भी व्यवसाय सूची में आने या सुझाए जाने के लिए भुगतान नहीं करता।',
+  vi: 'My Phu Quoc không nhận hoa hồng từ bất kỳ liên kết đặt chỗ nào. Liên kết chỉ dẫn đến trang đặt chỗ của nhà cung cấp cho tiện, và không cơ sở nào trả tiền để được đăng hay giới thiệu.',
 }
 
 /** About page: "How we check listings" section. */

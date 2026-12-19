@@ -225,7 +225,7 @@ export function SunsetTownTickets({ locale = 'en' }: SunsetTownTicketsProps) {
                     <a
                       href={ticket.klookUrl}
                       target="_blank"
-                      rel="noopener noreferrer sponsored"
+                      rel="noopener noreferrer"
                       style={{
                         flex: 2,
                         textAlign: 'center',

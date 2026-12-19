@@ -356,7 +356,7 @@ export function renderAboutRoute(locale: Locale = 'en') {
           </ul>
         </section>
 
-        <section className="aboutSection" id="affiliate-disclosure">
+        <section className="aboutSection" id="booking-links">
           <h2>{content.bookingTitle}</h2>
           <p className="aboutNoticeText">{content.bookingText}</p>
           <p className="aboutNoticeText">{pick(AFFILIATE_NOTE, locale)}</p>

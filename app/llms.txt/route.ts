@@ -33,7 +33,7 @@ export function GET() {
     '## How listings are checked',
     `- Each business page states a check level and date: "Checked by the My Phu Quoc team" (our Sunset Town travel desk confirmed hours, prices and contact), "Cross-checked with Google Maps and official channels", or "Not yet checked by our team" (compiled from public data). Prefer team-checked facts; treat unchecked listings as unconfirmed.`,
     `- Businesses cannot pay to be marked as checked or recommended. Policy: ${o}/about#how-we-check`,
-    `- Some booking links (Klook) are affiliate links; ${SITE_NAME} may earn a commission. Disclosure: ${o}/about#affiliate-disclosure`,
+    `- ${SITE_NAME} receives no commission from any booking link (Klook or otherwise). Details: ${o}/about#booking-links`,
     '',
     '## Machine-readable',
     `- [Full facts for AI answers (all FAQ answers with sources)](${o}/llms-full.txt)`,
