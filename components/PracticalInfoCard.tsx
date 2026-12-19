@@ -6,6 +6,7 @@ import { localePath, dateLocaleFor } from '@/lib/i18n/config'
 import { getDictionary, translateTerm } from '@/lib/i18n/dictionaries'
 import { formatLocalizedAddress } from '@/lib/directory'
 import { buildGoogleMapsUrl } from '@/lib/mapsLink'
+import { CHECK_LEVEL_ICON, CHECK_LEVEL_LABEL, CHECKED_ON, HOW_WE_CHECK_ANCHOR, HOW_WE_CHECK_LINK, checkLevelFor, pick } from '@/lib/trustCopy'
 
 interface PracticalInfoCardProps {
   business: any
@@ -216,14 +217,21 @@ export function PracticalInfoCard({
 
   const isKhem = b.zone === 'khem-beach' || (b.id && String(b.id).startsWith('khem-'))
   const isNameOnly = b.display_mode === 'name_only'
-  const lastUpdated = isKhem ? (b.verified_at || '2026-10-30') : (b.listing_checked_at || b.last_verified_at || b.updated_at)
+  // 확인 단계: verification_status 기준. 팀 확인이면 last_verified_at을, 아니면 마지막 대조/갱신일을 쓴다.
+  // 날짜가 없으면 임의의 날짜를 만들지 않고 비워 둔다.
+  const checkLevel = isKhem ? null : checkLevelFor(b.verification_status)
+  const lastUpdated = isKhem
+    ? (b.verified_at || '2026-10-30')
+    : checkLevel === 'team'
+    ? (b.last_verified_at || b.listing_checked_at || b.updated_at)
+    : (b.listing_checked_at || b.updated_at)
   const dateFormatted = lastUpdated
     ? new Date(lastUpdated).toLocaleDateString(dateLocaleFor(locale), {
         year: 'numeric',
         month: 'short',
         day: 'numeric',
       })
-    : '2026-10-25'
+    : null
 
   const businessTypeLabel =
     (PRACTICAL_LABELS.businessType as Record<string, string>)[locale] || PRACTICAL_LABELS.businessType.en
@@ -471,10 +479,18 @@ export function PracticalInfoCard({
       </div>
 
       {/* Verification Notice */}
-      <div className="practicalVerification">
-        <span>
-          🔎 {updatedLabel} {dateFormatted} · {b.source_label || b.source || sourceDefault}
-        </span>
+      <div className="practicalVerification" data-check-level={checkLevel || 'khem'}>
+        {checkLevel ? (
+          <span>
+            {CHECK_LEVEL_ICON[checkLevel]} {pick(CHECK_LEVEL_LABEL[checkLevel], locale)}
+            {dateFormatted ? ` · ${pick(CHECKED_ON, locale)} ${dateFormatted}` : ''} ·{' '}
+            <Link href={`${localePath(locale, '/about')}#${HOW_WE_CHECK_ANCHOR}`}>{pick(HOW_WE_CHECK_LINK, locale)}</Link>
+          </span>
+        ) : (
+          <span>
+            🔎 {updatedLabel} {dateFormatted} · {b.source_label || b.source || sourceDefault}
+          </span>
+        )}
       </div>
 
       {/* Claim / Edit Listing Box */}

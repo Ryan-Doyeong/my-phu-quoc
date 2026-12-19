@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { CONTACT_CONFIG } from '@/lib/contactConfig'
+import { AFFILIATE_NOTE, pick } from '@/lib/trustCopy'
 import { buildWhatsAppLink } from '@/lib/contactLinks'
 import { localePath, type Locale } from '@/lib/i18n/config'
 import { PRODUCTS, REGION_LABEL, TIER_DESC, TIER_LABEL } from '@/lib/planner/catalog'
@@ -625,6 +626,9 @@ export function TripPlanner({ locale = 'ko' }: { locale?: Locale }) {
                   plan.days.some((day) => day.items.some((item) => item.productId === 'kiss_ticket')) && (
                     <li>{SHOW_SCHEDULES['kiss-of-the-sea'].offDayNotice[lang]}</li>
                   )}
+                {plan.days.some((day) => day.items.some((item) => !!item.productId && PRODUCTS[item.productId]?.operator === 'klook')) && (
+                  <li>{pick(AFFILIATE_NOTE, locale)}</li>
+                )}
               </ul>
             </details>
 

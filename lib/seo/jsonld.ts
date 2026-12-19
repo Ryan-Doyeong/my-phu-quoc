@@ -88,6 +88,10 @@ export function organizationJsonLd(): Json {
     address: deskPostalAddress(),
     areaServed: { '@type': 'Place', name: 'Sunset Town, Phu Quoc, Vietnam' },
     knowsLanguage: SUPPORTED_LANGUAGES,
+    // 확인 원칙·제휴 공개 (2026-12-18): AI와 검색엔진이 편집 원칙을 찾을 수 있게
+    publishingPrinciples: `${SITE_URL}/about#how-we-check`,
+    correctionsPolicy: `${SITE_URL}/about#how-we-check`,
+    ownershipFundingInfo: `${SITE_URL}/about#booking-links`,
     sameAs: SAME_AS_PROFILES,
     contactPoint: {
       '@type': 'ContactPoint',
