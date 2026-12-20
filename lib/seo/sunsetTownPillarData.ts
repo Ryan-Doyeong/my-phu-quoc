@@ -33,12 +33,12 @@ export const SUNSET_TOWN_SEO: Partial<Record<Locale, { title: string; descriptio
   ko: {
     title: '푸꾸옥 선셋타운 완벽 가이드: 불꽃놀이 시간·키스브릿지·케이블카·맛집·숙소 | 마이푸꾸옥',
     description:
-      '푸꾸옥 선셋타운 완벽 가이드: 불꽃놀이·공연 시간(19:45·21:00), 키스브릿지, 혼똔 케이블카 요금·운행시간, 맛집 12곳, 숙소, 환전·ATM, 부이페스트 야시장과 반나절·하루 동선 총정리.',
+      '푸꾸옥 선셋타운 완벽 가이드: 불꽃놀이·공연 시간(19:30·21:00), 키스브릿지, 혼똔 케이블카 요금·운행시간, 맛집 12곳, 숙소, 환전·ATM, 부이페스트 야시장과 반나절·하루 동선 총정리.',
   },
   en: {
     title: 'Sunset Town Phu Quoc Guide: Fireworks Time, Kiss Bridge, Cable Car, Food & Hotels',
     description:
-      'Complete Sunset Town Phu Quoc guide: fireworks and show times (19:45 & 21:00), Kiss Bridge, Hon Thom Cable Car tickets and hours, dining, hotels, exchange and ATMs, VUI-Fest night market, and itineraries.',
+      'Complete Sunset Town Phu Quoc guide: fireworks and show times (19:30 & 21:00), Kiss Bridge, Hon Thom Cable Car tickets and hours, dining, hotels, exchange and ATMs, VUI-Fest night market, and itineraries.',
   },
 }
 
@@ -73,12 +73,12 @@ const KO_PILLAR: SunsetTownPillarContent = {
       id: 'fireworks-shows',
       heading: '불꽃놀이·공연 시간',
       paragraphs: [
-        '선셋타운을 저녁에 방문해야 하는 가장 큰 이유는 바다 위에서 펼쳐지는 두 가지 야간 공연과 불꽃놀이입니다. 2026-11-07 공식 안내 기준으로 첫 번째 공연인 심포니 오브 더 씨(Symphony of the Sea)는 선셋 비치 관람석에서 매일 19:45~20:10에 진행됩니다. 이어서 멀티미디어 공연과 해상 불꽃놀이 피날레가 결합된 키스 오브 더 씨(Kiss of the Sea)가 21:00에 시작합니다(시설 안내 기준 21:00~21:30, 약 21:25경 해상 불꽃놀이 피날레).',
+        '선셋타운을 저녁에 방문해야 하는 가장 큰 이유는 바다 위에서 펼쳐지는 두 가지 야간 공연과 불꽃놀이입니다. 2026-11-07 공식 안내 기준으로 첫 번째 공연인 심포니 오브 더 씨(Symphony of the Sea)는 선셋 비치 관람석에서 매일 19:30~20:10에 진행됩니다. 이어서 멀티미디어 공연과 해상 불꽃놀이 피날레가 결합된 키스 오브 더 씨(Kiss of the Sea)가 21:00에 시작합니다(시설 안내 기준 21:00~21:30, 약 21:25경 해상 불꽃놀이 피날레).',
         '두 공연 사이에는 약 50분의 간격(20:10~21:00)이 있어 한 저녁에 두 쇼를 모두 관람하거나, 중간 시간에 가볍게 저녁 식사와 부이페스트 야시장 산책을 끼워 넣기 좋습니다. 다만 키스 오브 더 씨는 매주 화요일 정기 휴연(공식 확인 기준)이므로 화요일 일정을 잡을 때는 반드시 날짜별 운영 여부를 확인해야 합니다.',
         '공연 티켓 기준 가격은 공식 안내상 심포니 오브 더 씨 예매 포털 온라인가 640,000 VND(정가 660,000 VND, 2026-11-06 확인), 키스 오브 더 씨 단품 950,000 VND(현장 정가 1,000,000 VND, 신장 100cm 미만 무료) 수준입니다. 여행자 후기에서는 공연 시작 30분 전 미리 도착해 자리를 잡고, 소리나 조명에 민감하다면 맨 앞줄보다 중후반 중앙 약간 측면 좌석을 선택하는 팁이 반복적으로 언급됩니다. 공연 직후에는 택시·그랩 호출이 몰릴 수 있어 숙소 복귀 차량을 미리 조율해 두는 편이 수월합니다.',
       ],
       bullets: [
-        '심포니 오브 더 씨: 매일 19:45~20:10 (선셋 비치 관람석, 2026-11-07 공식 확인)',
+        '심포니 오브 더 씨: 매일 19:30~20:10 (선셋 비치 관람석, 2026-11-07 공식 확인)',
         '키스 오브 더 씨: 21:00 시작·불꽃놀이 포함 (매주 화요일 휴연, 2026-11-07 공식 확인)',
         '공연 시간은 시즌·운영상 변경될 수 있으므로 방문 당일 Sun World 공식 예매처에서 재확인하세요.',
       ],
@@ -169,7 +169,7 @@ const KO_PILLAR: SunsetTownPillarContent = {
       heading: '반나절·하루 동선',
       paragraphs: [
         '선셋타운은 낮 시간대(특히 한낮 12:00~15:30)에 문을 닫은 상점이 많고 햇볕이 강해 한적한 편입니다. 여행자 후기에서도 낮보다 오후 늦게부터 밤까지 집중하는 일정을 권장합니다. 시간 여유에 따라 아래 두 가지 기본 동선 중 하나를 선택해 일정을 조율해 보세요.',
-        '반나절 저녁 집중 동선(약 5~6시간): 16:00~16:30 선셋타운 도착 → 지중해풍 골목과 포토존을 빠르게 둘러보는 약 45분 선셋타운 버기 투어(콜로세움·개선문·드래곤 계단·밀란 스카이 게이트·진주 광장 등) 또는 도보 산책 → 17:15~18:15 키스브릿지 일몰 감상 → 18:15~19:30 해안 식당가 이른 저녁 → 19:45~20:10 심포니 오브 더 씨 → 20:10~20:50 부이페스트 야시장 산책·간식 → 21:00 키스 오브 더 씨 및 불꽃놀이(화요일 휴연 주의).',
+        '반나절 저녁 집중 동선(약 5~6시간): 16:00~16:30 선셋타운 도착 → 지중해풍 골목과 포토존을 빠르게 둘러보는 약 45분 선셋타운 버기 투어(콜로세움·개선문·드래곤 계단·밀란 스카이 게이트·진주 광장 등) 또는 도보 산책 → 17:15~18:15 키스브릿지 일몰 감상 → 18:15~19:15 해안 식당가 이른 저녁 → 19:30~20:10 심포니 오브 더 씨 → 20:10~20:50 부이페스트 야시장 산책·간식 → 21:00 키스 오브 더 씨 및 불꽃놀이(화요일 휴연 주의).',
         '하루 종일 남부 완전 정복 동선: 09:30~10:30 안터이역에서 혼똔 케이블카 탑승(11:30~13:30 점심 운행 중단 전 이동) → 혼똔섬 아쿠아토피아 워터파크·엑조티카 빌리지·해변 체험 → 15:30~16:15 하행 케이블카 복귀(최종 탑승 마감 17:00 전 여유 이동) → 선셋타운 카페·숙소 휴식 → 17:30 키스브릿지 일몰 → 저녁 식사 후 야간 공연과 불꽃놀이 관람. 물놀이 대신 해변 휴식을 원한다면 오전에 켐비치(차량 10분)에서 쉬고 16:30에 선셋타운으로 넘어오는 조합도 무리가 없습니다.',
       ],
       links: [
@@ -187,7 +187,7 @@ const KO_PILLAR: SunsetTownPillarContent = {
     },
     {
       q: '선셋타운 불꽃놀이는 몇 시에 하고 쉬는 날이 있나요?',
-      a: '2026-11-07 공식 안내 기준 심포니 오브 더 씨는 매일 19:45~20:10, 불꽃놀이가 포함된 키스 오브 더 씨는 21:00에 시작하며(시설 안내 기준 약 21:25경 해상 불꽃놀이 피날레) 매주 화요일은 휴연입니다. 운영 시간은 변경될 수 있으므로 방문 전 Sun World 공식 예매처에서 확인하세요.',
+      a: '2026-11-07 공식 안내 기준 심포니 오브 더 씨는 매일 19:30~20:10, 불꽃놀이가 포함된 키스 오브 더 씨는 21:00에 시작하며(시설 안내 기준 약 21:25경 해상 불꽃놀이 피날레) 매주 화요일은 휴연입니다. 운영 시간은 변경될 수 있으므로 방문 전 Sun World 공식 예매처에서 확인하세요.',
     },
     {
       q: '푸꾸옥 공항에서 선셋타운까지 직행 버스가 있나요?',
@@ -243,12 +243,12 @@ const EN_PILLAR: SunsetTownPillarContent = {
       id: 'fireworks-shows',
       heading: 'Fireworks Time & Nightly Show Schedule',
       paragraphs: [
-        'Sunset Town comes alive after dark with two major seaside productions. Based on official Sun World information last checked on 2026-11-07, Symphony of the Sea runs daily from 19:45 to 20:10 at the Sunset Beach seating area, while Kiss of the Sea—the signature multimedia show with a maritime fireworks finale—starts at 21:00 (21:00–21:30 with fireworks around 21:25 per our venue listing) and is closed every Tuesday.',
+        'Sunset Town comes alive after dark with two major seaside productions. Based on official Sun World information last checked on 2026-11-07, Symphony of the Sea runs daily from 19:30 to 20:10 at the Sunset Beach seating area, while Kiss of the Sea—the signature multimedia show with a maritime fireworks finale—starts at 21:00 (21:00–21:30 with fireworks around 21:25 per our venue listing) and is closed every Tuesday.',
         'Because there is roughly a 50-minute break between Symphony of the Sea (ending around 20:10) and Kiss of the Sea (starting at 21:00), you can easily watch both shows in one evening with time to grab dinner or stroll the night market in between. Published ticket benchmarks are 640,000 VND online (660,000 VND gate, checked 2026-11-06) for Symphony of the Sea and 950,000 VND in Sun World guides (1,000,000 VND gate, free under 100 cm) for Kiss of the Sea.',
         'Traveler reviews recommend arriving 30 minutes early, choosing middle-to-back rows slightly off-center if you are sensitive to loud audio or bright lights, and arranging return transport before the show ends since taxi and Grab demand spikes immediately afterward.',
       ],
       bullets: [
-        'Symphony of the Sea: 19:45–20:10 daily (Sunset Beach seating area; verified 2026-11-07)',
+        'Symphony of the Sea: 19:30–20:10 daily (Sunset Beach seating area; verified 2026-11-07)',
         'Kiss of the Sea + Fireworks: 21:00 start, closed every Tuesday (verified 2026-11-07)',
       ],
       links: [
@@ -338,7 +338,7 @@ const EN_PILLAR: SunsetTownPillarContent = {
       heading: 'Half-Day & Full-Day Sunset Town Itineraries',
       paragraphs: [
         'Because many Sunset Town shops stay quiet in midday heat and open fully toward late afternoon, traveler reviews consistently recommend centering your visit around sunset and evening.',
-        'Half-Day Evening Plan (~5–6 hours): Arrive around 16:00–16:30 → take a 45-minute Sunset Town Buggy Tour (covering An Thoi Roman Colosseum, Arc de Triomphe, Dragon Stairs, Milan Sky Gate, and Pearl Square) or explore the pastel alleys on foot → walk Kiss Bridge for sunset (17:00–18:30) → eat an early dinner (18:15–19:30) → watch Symphony of the Sea (19:45–20:10) → browse VUI-Fest Night Market (20:10–20:50) → finish with Kiss of the Sea and fireworks at 21:00 (closed Tuesdays).',
+        'Half-Day Evening Plan (~5–6 hours): Arrive around 16:00–16:30 → take a 45-minute Sunset Town Buggy Tour (covering An Thoi Roman Colosseum, Arc de Triomphe, Dragon Stairs, Milan Sky Gate, and Pearl Square) or explore the pastel alleys on foot → walk Kiss Bridge for sunset (17:00–18:30) → eat an early dinner (18:15–19:15) → watch Symphony of the Sea (19:30–20:10) → browse VUI-Fest Night Market (20:10–20:50) → finish with Kiss of the Sea and fireworks at 21:00 (closed Tuesdays).',
         'Full-Day South Island Plan: Board the Hon Thom Cable Car in the morning (09:30–11:30, before the 11:30–13:30 midday pause) → spend midday at Aquatopia Water Park and Exotica Village → take the return cable car around 15:30–16:15 (before the 17:00 final cutoff) → recharge at a Sunset Town cafe or hotel → enjoy Kiss Bridge at sunset, dinner, and both evening shows. Prefer a quiet beach morning instead? Spend the day at Khem Beach (10 minutes away) and head to Sunset Town by 16:30.',
       ],
       links: [
@@ -356,7 +356,7 @@ const EN_PILLAR: SunsetTownPillarContent = {
     },
     {
       q: 'What time are the fireworks in Sunset Town and are there any closed days?',
-      a: 'As of 2026-11-07 official information, Symphony of the Sea runs daily 19:45–20:10, and Kiss of the Sea (which includes the fireworks finale around 21:25 per venue details) starts at 21:00 and is closed every Tuesday. Always verify live schedules on Sun World before visiting.',
+      a: 'As of 2026-11-07 official information, Symphony of the Sea runs daily 19:30–20:10, and Kiss of the Sea (which includes the fireworks finale around 21:25 per venue details) starts at 21:00 and is closed every Tuesday. Always verify live schedules on Sun World before visiting.',
     },
     {
       q: 'Is there a direct bus from Phu Quoc Airport to Sunset Town?',
