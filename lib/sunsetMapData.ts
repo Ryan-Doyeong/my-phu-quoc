@@ -129,7 +129,7 @@ export const SUNSET_LANDMARKS: MapLandmark[] = [
     address: 'Sân khấu biển Sunset Town, Phường An Thới, Phú Quốc',
     image: '/tickets/kiss-of-the-sea.webp',
     ticketSlug: 'kiss-of-the-sea',
-    ticketUrl: 'https://www.klook.com/en-US/activity/81479-kiss-the-star-show-ticket/?aid=MYPHUQUOC',
+    ticketUrl: 'https://www.klook.com/en-US/activity/81479-kiss-the-star-show-ticket/',
     description: {
       ko: '해상 멀티미디어 쇼. 분수, 화염, 레이저, 음악과 불꽃놀이가 수~월요일 밤마다 펼쳐집니다 (화요일 휴무, 공연 일정은 공식 공지 확인).',
       en: 'The world\'s largest ocean multimedia show seating 5,000 guests. Features water jets, fire, lasers, music, and an astonishing fireworks finale (Wed–Mon; Tue dark).',
@@ -221,7 +221,7 @@ export const SUNSET_LANDMARKS: MapLandmark[] = [
     address: 'Ga Cáp treo Ánh Dương, Sunset Town, An Thới, Phú Quốc',
     image: '/tickets/hon-thom-cable-car.webp',
     ticketSlug: 'hon-thom-cable-car',
-    ticketUrl: 'https://www.klook.com/en-US/activity/20750-sun-world-hon-thom-cable-car-ticket/?aid=MYPHUQUOC',
+    ticketUrl: 'https://www.klook.com/en-US/activity/20750-sun-world-hon-thom-cable-car-ticket/',
     description: {
       ko: '혼똠섬으로 연결되는 7,899.9m 3선식 논스톱 해상 케이블카의 출발역. 로마 콜로세움을 모티브로 한 아치 건축과 폼페이 전사 동상이 있습니다.',
       en: "Non-stop 3-rope ocean cable car (7,899.9m). Architectural tribute to Rome's Colosseum with gladiator statues.",

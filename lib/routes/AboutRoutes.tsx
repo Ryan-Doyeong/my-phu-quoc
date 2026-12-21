@@ -14,6 +14,7 @@ import {
 } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 import { SITE_URL } from '@/lib/supabase/config'
+import { AFFILIATE_NOTE, HOW_WE_CHECK_ANCHOR, HOW_WE_CHECK_SECTION, pick } from '@/lib/trustCopy'
 import { inLanguage, organizationJsonLd, websiteJsonLd, ORG_ID, WEBSITE_ID } from '@/lib/seo/jsonld'
 
 const ABOUT_CONTENT: Record<
@@ -260,6 +261,7 @@ export async function generateAboutMetadata(locale: Locale = 'en'): Promise<Meta
 
 export function renderAboutRoute(locale: Locale = 'en') {
   const dict = getDictionary(locale)
+  const howWeCheck = HOW_WE_CHECK_SECTION[locale] || HOW_WE_CHECK_SECTION.en
   const content = ABOUT_CONTENT[locale] || ABOUT_CONTENT.en
   const barePath = '/about'
   const canonicalUrl = localeUrl(locale, barePath)
@@ -333,9 +335,31 @@ export function renderAboutRoute(locale: Locale = 'en') {
           </div>
         </section>
 
-        <section className="aboutSection">
+        <section className="aboutSection" id={HOW_WE_CHECK_ANCHOR}>
+          <h2>{howWeCheck.title}</h2>
+          <p className="aboutNoticeText">{howWeCheck.intro}</p>
+          <div className="aboutGrid">
+            {howWeCheck.levels.map(([label, text]) => (
+              <div key={label} className="aboutCard">
+                <p>
+                  <strong>{label}</strong>
+                  <br />
+                  {text}
+                </p>
+              </div>
+            ))}
+          </div>
+          <ul className="aboutNoticeText">
+            {howWeCheck.rules.map((r) => (
+              <li key={r}>{r}</li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="aboutSection" id="booking-links">
           <h2>{content.bookingTitle}</h2>
           <p className="aboutNoticeText">{content.bookingText}</p>
+          <p className="aboutNoticeText">{pick(AFFILIATE_NOTE, locale)}</p>
         </section>
 
         <section className="aboutSection contactSection">
